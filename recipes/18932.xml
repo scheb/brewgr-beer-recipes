@@ -1,0 +1,105 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Big Mistake Barleywine (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Browniebuck (https://brewgr.com/!/Browniebuck)</BREWER>
+    <BATCH_SIZE>11.356235351999999</BATCH_SIZE>
+    <BOIL_SIZE>18.92705892</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+What happens when you accidentally add 3.0 extra pounds of maris otter to a southern English Brown Ale?  You get barleywine.
+</NOTES>
+    <IBU_METHOD>Rager</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Northern Brewer </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.025231055</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.283495</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special Roast - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>50</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>200</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafa II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.056699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>412</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.056699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>English Barleywine</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>17</CATEGORY_NUMBER>
+      <STYLE_LETTER>D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.08</OG_MIN>
+      <OG_MAX>1.12</OG_MAX>
+      <FG_MIN>1.018</FG_MIN>
+      <FG_MAX>1.03</FG_MAX>
+      <IBU_MIN>35</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

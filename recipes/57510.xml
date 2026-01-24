@@ -1,0 +1,149 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Julius Brewmeister recipe (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>OkeeDokee (https://brewgr.com/!/OkeeDokee)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Julius | Tree House Brewing (approximation) Braumeister 20L
+-increased acidulated to 6oz
+-do simple single infusion mash at 150F
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Warrior </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>16</ALPHA>
+        <AMOUNT>0.0079378600000000014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.04989512</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.04989512</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.049611625</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.049611625</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.049611625</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.4971943199999997</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.99790240000000008</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.59874144000000007</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice Hulls - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.19958048</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Turbinado - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.24947560000000002</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.14968536000000002</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey Malt - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.09979024</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>25</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.170097</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London Ale III 1318</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,195 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Belgian Quad (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>BrewKing (https://brewgr.com/!/BrewKing)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>28.39058838</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+originally brewed from Northern Brewer Northy 12 Belgian Quad All Grain Kit.  Steps and water profile added for clarify and consistency
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Brewer's Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Styrian Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.3</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Belgian Pilsner</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.082328</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Pale Ale</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>D-180 Candi Syrup</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Molasses - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0907184</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Trappist High Gravity 3787</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>79</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Calcium Chloride (CaCl2)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0017251219999999997</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Calcium Carbonate</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0045346064</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Baking Soda NaHCO3</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.002218014</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Gypsum CaSO4</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.004436028</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Lactic Acid</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Calcium Chloride (CaCl2)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0017251219999999997</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Calcium Carbonate</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0045346064</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Baking Soda NaHCO3</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0019222788</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Gypsum CaSO4</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0033516656</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Lactic Acid</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.000985784</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Distilled Water - dilute mash/sparge</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>21.5768471688</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

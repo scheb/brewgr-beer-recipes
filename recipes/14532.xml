@@ -1,0 +1,96 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>The Innkeeper (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beasley (https://brewgr.com/!/Beasley)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+A fall-ternative to the pumpkin spice ale. Easy drinking, thirst quencher; perfect for tailgates and bonfires. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Nugget </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.3</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Target </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.082328</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Brown Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>65</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs London Ale WLP013</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>71</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Strong Bitter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>11</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.016</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>50</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>18</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

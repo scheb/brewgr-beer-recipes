@@ -1,0 +1,193 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>PTE 4.0 inspired (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>OkeeDokee (https://brewgr.com/!/OkeeDokee)</BREWER>
+    <BATCH_SIZE>21.766117758</BATCH_SIZE>
+    <BOIL_SIZE>29.336941325999998</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://www.bertusbrewery.com/2015/10/pliny-elder-40.html
+mash 60min at 154F 
+boil 90 min, should lose about 9L (2.4G) over that time assuming a bit less (2G)
+whirlpool for 15 min, recipe doesn't specify temp for WP -- hot ~180-200F is probably fine
+
+going with a bit more sugar to help dry out
+
+can't get RO water at the moment, need acid malt at ~3%
+
+removing the centennial, upping cascade instead
+
+whirlfloc
+yeast nutrient
+
+2 rounds of dry hop, one on about day 7-8 days the next on day 10, keg 14
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Warrior </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>16</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0093553350000000011</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.018710670000000002</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.6699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose) - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.170097</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale WLP001</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

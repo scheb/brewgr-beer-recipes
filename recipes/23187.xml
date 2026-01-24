@@ -1,0 +1,115 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Blondes Have More Fun (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 108936 (https://brewgr.com/!/Brewer 108936)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>22.712470703999998</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>73</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Belgian Trappist Single
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Northern Brewer </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Styrian Celeia </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Amber Candi Syrup - BE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>30</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Abbey Ale WLP530</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Calcium Carbonate</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Gypsum</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0086256099999999988</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Blond Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,127 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Saison Dupont (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DaveRussell (https://brewgr.com/!/DaveRussell)</BREWER>
+    <BATCH_SIZE>19</BATCH_SIZE>
+    <BOIL_SIZE>24</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>79</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brew No.26
+
+Do again? Yes. Yeast tricky compared to others. I miss the orange peel. Its definitely more sour than others. Brew club thumbs up, Richard thought the yeast was better than previous. 
+
+MM Kit
+
+7.5/10 - 5.6%
+
+Undershot OG. Bucket too full after sparge. Tested 1016 after 10 days at 27C. Went up to 30C for a day or two only, hit FG ok. Very carbonated. 
+
+Recipe note - Pitch at 27c hold for 10 days. Check FG as yeast is notorious for getting stuck at 1035. If so, either raise temp to at least 32C. or add another yeast. Too carbonated.
+
+Recipe OG: 1065  FG: 1012  ABV: 6.5%
+
+OG: 1056  FG: 1012. ABV: 5.6%
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Styrian Celeia </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Styrian Celeia </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>24480</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Golding</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.028</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Weyermann Premiere Pilsner Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Weyermann CaraMunich Type 1</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.227</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Weyermann Vienna Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.227</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crisp Pale Wheat Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.227</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Weyermann Munich Malt 1</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Belgian Saison 3724</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Saison</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.065</OG_MAX>
+      <FG_MIN>1.002</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>5</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

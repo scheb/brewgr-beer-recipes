@@ -1,0 +1,93 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>FLP clone (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>OkeeDokee (https://brewgr.com/!/OkeeDokee)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Fullers London Pride (BJCP Beer Style: Special/Best/Premium Bitter, category: English Pale Ale)
+
+    5 Gallon, 60 min boil
+    OG 1044, FG 1012
+    4.0% ABV
+    31 IBU
+    10? SRM (Gold to Lt Copper)
+    Ready to drink in 6-7 weeks
+
+Mash at 149F
+
+whirlfloc tab
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Target </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Challenger </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.018710670000000002</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Northdown</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>425</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London ESB Ale 1968</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>69</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

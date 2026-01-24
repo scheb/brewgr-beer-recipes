@@ -1,0 +1,81 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Clone Of Hefeweizen (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>DumbAzzGuard (https://brewgr.com/!/DumbAzzGuard)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Styrian Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.2</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Pilsen - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.4968536</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Bavarian wheat LME</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.4968536</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Hefeweizen Ale WLP300</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,130 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Beer for Breakfast (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>KyleYancey (https://brewgr.com/!/KyleYancey)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>60</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Ale brewed with biscuit malt, maple syrup, coffee, and spices to simulate a french toast &amp; coffee breakfast.  Initial coffee used was 30/30 Ethiopia Kochere (soft, blueberry, lemon, tart cherry notes).
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.1</ALPHA>
+        <AMOUNT>0.0226796</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rolled Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.06140528</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Maple Syrup - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>35</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Rye - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Thames Valley Ale II 1882</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Cinnamon Stick</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Nutmeg</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Vanilla Bean</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Coffee - 30/30 Ethiopia Kochere</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American Brown Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>19</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.045</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.016</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>18</COLOR_MIN>
+      <COLOR_MAX>35</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

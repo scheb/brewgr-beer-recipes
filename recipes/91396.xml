@@ -1,0 +1,97 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Traditional Semi-Sweet Mead (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Roberto (https://brewgr.com/!/Roberto)</BREWER>
+    <BATCH_SIZE>3.785411784</BATCH_SIZE>
+    <BOIL_SIZE>0</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Treat 1 gallon of warm tap water with one campden tablet, allow to sit for 1 hour prior to use. 
+
+In your primary fermenter add 4lbs of honey of your choice and just enough warm water to dissolve the honey. 
+
+Measure out Fermaid K and DAP, divide into 5 equal parts. 
+
+Rehydrate yeast sachet according to instructions. 
+
+Add 1 gallon of treated water to primary fermenter and mix well to aerate must. If desired obtain OG reading then pitch yeast. 
+
+Wait 3-5 hours then add 2 parts of the Fermaid K and DAP, stir must vigorously. 
+
+Over the next 3 days add 1 part each of Fermaid K and DAP, stirring must vigorously. 
+
+Wait minimum one month, no longer than 6, and rack mead to secondary fermentation vessel. Allow the mead to fall clear then either rack to another vessel or bottle (note this can take several months, allow the mead at least two months in secondary). 
+
+If you want sparkling mead follow traditional beer bottling steps, otherwise bottle as is. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Lalvin 71B-1122 (1 Sachet)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Campden Tablet</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+      <MISC>
+        <NAME>Fermaid K</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00369669</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+      <MISC>
+        <NAME>Diammonium Phosphate</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Semi-Sweet Mead</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>M1</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,90 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPL - 5 - Back at It (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.8704000656</BATCH_SIZE>
+    <BOIL_SIZE>14.19529419</BOIL_SIZE>
+    <BOIL_TIME>10</BOIL_TIME>
+    <EFFICIENCY>73</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Pitch T 11/1
+Dry
+Keg
+Tap
+
+Notes: all fine.
+
+OG 8.3
+FG 4.4
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 15 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>15</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

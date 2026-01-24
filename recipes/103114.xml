@@ -1,0 +1,91 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Cream Ale 11GB 2K22 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>apthomebrewer (https://brewgr.com/!/apthomebrewer)</BREWER>
+    <BATCH_SIZE>45.424941407999995</BATCH_SIZE>
+    <BOIL_SIZE>52.995764976</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+mash low, pitch two packets rehydrated, no need to aerate try to pitch at 75F, ferment at 65F test aeration though dont mill corn, adjust mill to 0.034
+use rice hulls in case mash seems to tight
+
+mash with 6.5G total, 3G of CT AW, rest RO water
+should collect 4G
+two batch sparge at 3.75G RO
+should collect total of ~11.5G, top kettle to 14G with RO
+try to make accurate measurement of boil rate with 220V kettle
+clean out 220V pump and tubing
+
+Cleaned air stone, aerated for 35 min at as full blast didnt seem to aerate well, but will do cals this week
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>First Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.2</ALPHA>
+        <AMOUNT>0.029766975</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Flaked Corn - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice Hulls - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Floor-Malted Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.443104</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale K-97</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Cream Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>01</CATEGORY_NUMBER>
+      <STYLE_LETTER>1C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.042</OG_MIN>
+      <OG_MAX>1.055</OG_MAX>
+      <FG_MIN>1.006</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>8</IBU_MIN>
+      <IBU_MAX>20</IBU_MAX>
+      <COLOR_MIN>2.5</COLOR_MIN>
+      <COLOR_MAX>5</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

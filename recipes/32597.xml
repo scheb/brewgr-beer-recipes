@@ -1,0 +1,120 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Westmalle Abbey Tripel -- Revised Hops (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Midnight-Skulker (https://brewgr.com/!/Midnight-Skulker)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>15.141647136</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Styrian Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.5</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.5</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.7690088</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Extra Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Trappist Ale WLP500</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>88</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Tripel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>4.5</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

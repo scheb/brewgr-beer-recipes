@@ -1,0 +1,79 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Pink Lemon Gose (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>brewman913 (https://brewgr.com/!/brewman913)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.8417648325</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsen</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.4947559999999998</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Lactobacillus</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>85</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Ringwood Ale</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Pink Lemon Rind</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.09922325</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Pink Lemon Rind (2 days)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.09922325</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

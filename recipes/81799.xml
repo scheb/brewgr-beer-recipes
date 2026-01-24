@@ -1,0 +1,99 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>M Vienna Lager (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 118688 (https://brewgr.com/!/Brewer 118688)</BREWER>
+    <BATCH_SIZE>15</BATCH_SIZE>
+    <BOIL_SIZE>28</BOIL_SIZE>
+    <BOIL_TIME>65</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Água para brasagem  - 12 lts
+Água para lavagem - 16 lts - corrigido pH para 5,5 (era 8,57 - água mineral)
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Vienna - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.8</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraHell - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager S-23</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

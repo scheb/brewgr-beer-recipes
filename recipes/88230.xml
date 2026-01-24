@@ -1,0 +1,103 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Prescription Pilsner (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>JF-ER (https://brewgr.com/!/JF-ER)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>80</BOIL_TIME>
+    <EFFICIENCY>69</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>77</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Pacifica</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Pacifica</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.4</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Red X Malt (BestMaltz)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.4019399999999997</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>13</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Floor-Malted Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - Dextrine Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>OSLO</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Vienna Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>07</CATEGORY_NUMBER>
+      <STYLE_LETTER>7A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.055</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>9</COLOR_MIN>
+      <COLOR_MAX>15</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

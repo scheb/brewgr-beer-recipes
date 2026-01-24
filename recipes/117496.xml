@@ -1,0 +1,79 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Apple Bite (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>stsorvi (https://brewgr.com/!/stsorvi)</BREWER>
+    <BATCH_SIZE>22.712470703999998</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>10</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Peeled and cored 2nds apples.</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>45.3592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>108.19232267278314</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Lallemand LalBrew Premium Series Nottingham (High Performance Ale Yeast)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Dark brown sugar</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Honey</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Anise</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Fruit and Spice Beer</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>29</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

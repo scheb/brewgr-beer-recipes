@@ -1,0 +1,91 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>German Hop Saison (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>USMCBrewer (https://brewgr.com/!/USMCBrewer)</BREWER>
+    <BATCH_SIZE>22.712470703999998</BATCH_SIZE>
+    <BOIL_SIZE>30.283294272</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Recipe from Craft Beer &amp; Brewing Magazine Summer 2014 Issue
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Polaris</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>21.3</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Polaris</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>21.3</ALPHA>
+        <AMOUNT>0.0051029099999999996</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau Blanc</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau Blanc</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.38867296</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.6123492</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.12246984000000001</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast French Saison 3711</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>88</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

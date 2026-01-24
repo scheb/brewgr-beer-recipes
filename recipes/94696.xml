@@ -1,0 +1,59 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>INSUMOS ATUALIZADOS (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 124159 (https://brewgr.com/!/Brewer 124159)</BREWER>
+    <BATCH_SIZE>5</BATCH_SIZE>
+    <BOIL_SIZE>2</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+LEVEDURAS
+- S-04 (0X) / WINDSOR (0X) / MUNICH (2X) / US-05 (1X) / NOTTINGHAM (0X) / SAFCIDER (1X) / VERDANT IPA (0X) / BF16 (1X) / W 34/70 (2X) / WHIRLFLOC (7X)  / M66- IPA mangrove (0x) / M21 - Belgium mangrove (2x)
+
+GRAOS
+- CEVADA EM FLOCOS (280g) / TRIGO CLARO EM  GRAOS (950mg) / CEVADA TORRADA (300mg) / CARAMELO 130 (90Kg) / PALE ALE (3Kg) / PILSEN (5Kg) / MARISOTTER (710mg) / MUNICH LIGHT (0mg) / SPECIAL B (0g) / CENTEIO CLARO (0mg) / COOKIE (0mg) / TRIGO CARAMELO (200mg)  / RED ACTIVE (280Kg) / CARAMUNICH I (700g) / CARAMUNICH II (1Kg) CARAHELL (0g) / TRIGO BLANC (0mg) / BLACK CHOCOLATE (0mg) / TRIGO GRAOS (800mg) / AVEIA (1Kg)
+
+LUPULO
+- AMARILLO (0mg) / TARGET (60mg) / COLUMBUS (50mg) / CITRA (0mg) / CASCADE (100mg) / SORACHI ACE (100G) / MOSAIC (50mg) / FUGLE (0mg) / MAGNUM (0mg) / NELSON SAUVIN (0mg) / EastKentGolding (100g)
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Admiral</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.9</ALPHA>
+        <AMOUNT>0.001</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Siebel Inst. Bavarian Weizen BRY 235</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

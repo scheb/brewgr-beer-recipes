@@ -1,0 +1,73 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Opa 10lts (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Fabuel-Beer (https://brewgr.com/!/Fabuel-Beer)</BREWER>
+    <BATCH_SIZE>11</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Summit </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15.2</ALPHA>
+        <AMOUNT>0.01</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>40</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.15</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Melanoidin Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.15</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.18</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

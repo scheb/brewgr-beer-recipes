@@ -1,0 +1,120 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>NB Festivus Miracle Extract (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain Plus Extract</TYPE>
+    <BREWER>Brewer 128885 (https://brewgr.com/!/Brewer 128885)</BREWER>
+    <BATCH_SIZE>7.570823568</BATCH_SIZE>
+    <BOIL_SIZE>-1.892705892</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Amber - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.0886208</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5443104</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>De-Husked Caraf II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>418</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Soft Candi Sugar - Blond - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1814368</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>5</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Orange or Lemon peel</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0056699</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Mulling Spices</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00283495</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Old Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>17</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.055</OG_MIN>
+      <OG_MAX>1.088</OG_MAX>
+      <FG_MIN>1.015</FG_MIN>
+      <FG_MAX>1.022</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>60</IBU_MAX>
+      <COLOR_MIN>10</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

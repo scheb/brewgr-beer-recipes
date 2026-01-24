@@ -1,0 +1,122 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>The Search for Cherry Red 10l version (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>mostlystring (https://brewgr.com/!/mostlystring)</BREWER>
+    <BATCH_SIZE>10</BATCH_SIZE>
+    <BOIL_SIZE>14</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>55.000000000000007</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+(increase quantity of cherries?)
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Bramling Cross</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4</ALPHA>
+        <AMOUNT>0.016</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Golding (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.004</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Golding (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.004</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Golding (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.004</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Smoked Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 40 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.14</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Amber - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.14</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>27</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>86</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>cup cherries</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Specialty Fruit Beer</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>29</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

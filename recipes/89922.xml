@@ -1,0 +1,173 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Louisius Lignum pin (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>15</BATCH_SIZE>
+    <BOIL_SIZE>22</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Clone
+Belgian Golden Strong Ale
+
+8.5% / 17 ?P
+
+Volmout
+75% efficentie
+
+Batchvolume: 20 L
+
+Kooktijd: 60 min
+
+Maischwater: 12.00 L
+Totaal water: 27.00 L
+Kookvolume: 23.00 L
+SG voor koken: 1.039
+
+Kenmerken
+Begin SG: 1.070
+Eind SG: 1.005
+
+IBU (Tinseth): 28
+Kleur: 6.3 EBC 
+
+Maischen
+
+Temperatuur  65 °C  60 min
+Mash Out  78 °C  10 min
+
+12 liter maishwater
+15 liter spoelwater
+
+4 kg (75.1%)  The Swaen Pilsner Malt  Graan  3.8 EBC
+
+
+1.31 kg (25%)  Cane (Beet) Sugar  Suiker  0 EBC
+Overige (1.31 kg)
+
+Hop (90 g)
+30 g (14 IBU)  Saaz 3.5%  Koken  60 min
+60 g (14 IBU)  Saaz 3.5%  Koken  15 min
+
+Gist
+Wyeast Labs 1388 Belgian Strong Ale 76%
+Safale-33
+CMLB belgian ale
+
+
+Vergisten
+Hoofdvergisting  19.5 °C  3 dagen
+Navergisting  24 °C  4 dagen
+
+Carbonisatie: 2.8 CO2-vol
+
+===============================================================
+
+SG na maishen   1092
+SG na spoelen    1042
+22.5 liter bij begin kook
+17.5 liter spoelwater gebruikt.
+1060 na suiker
+Gebruikt Safale-33
+Begin sg 1063
+Eind sg 1010 =7% alc
+
+===============================================================
+
+Gebrouwen :   01-03-2021
+Gebotteld  :  17-03-2021
+10 gram hele koriander zaden toegevoegd op 10 min
+
+SG na maishen   1075
+SG na spoelen    1032
+23  liter bij begin kook
+15.5 liter in gistvat
+15 liter spoelwater gebruikt.
+1050 na suiker
+Gebruikt CMLB - Belgian Ale
+Begin sg 1072
+Eind sg 1010 = 8.1% alc   17-03-2021    (Spindel gaf aan SG 1006).
+45 x 33cl geboteld  17-03-2021
+95 gr bottelsuiker gebruikt.
+Na 1 week mooie schuimkraag 
+
+===============================================================
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.06</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.31</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Belgian Strong Ale 1388</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Coriander</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Blond Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

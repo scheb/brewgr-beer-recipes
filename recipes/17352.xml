@@ -1,0 +1,129 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Nelson Clone (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 106817 (https://brewgr.com/!/Brewer 106817)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>28.39058838</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>67</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Southern Cross</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.009000002367</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Nelson Sauvin</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.3</ALPHA>
+        <AMOUNT>0.006000001578</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Southern Cross</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.009000002367</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Nelson Sauvin</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.3</ALPHA>
+        <AMOUNT>0.017999976384500002</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Southern Cross</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.012000003156</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Nelson Sauvin</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.3</ALPHA>
+        <AMOUNT>0.065000017094999987</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>12960</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Southern Cross</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.05299995724</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>12960</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.772071072</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.774735136</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rye - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.1621027039999998</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - Dextrine Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.387367568</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.247661232</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale WLP001</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

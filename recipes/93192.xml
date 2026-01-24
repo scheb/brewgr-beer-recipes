@@ -1,0 +1,49 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Berliner weisse (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 121420 (https://brewgr.com/!/Brewer 121420)</BREWER>
+    <BATCH_SIZE>15.141647136</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>60</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Steep grains in starter to develop lacto culture
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.13398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs German Ale/Kölsch WLP029</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,129 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Winter Skal Ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>JamesHomeBrew (https://brewgr.com/!/JamesHomeBrew)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>22.712470703999998</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Influenced by Capital Brewery Winter Skal Lager. This is a clone of Winter Skal with the yeast switched out from a lager to an ale yeast.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Liberty </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Liberty </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.01984465</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.0239617863999997</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Vienna - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.13398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3779782136</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Dark 20L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1890117864</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey Malt - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3779782136</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>60.58770069675856</YIELD>
+        <COLOR>18</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Blackprinz - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0472642864</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale WLP001</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>White Labs California Ale V WLP051</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>whirlfloc</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American Amber Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>19</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.045</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.015</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>10</COLOR_MIN>
+      <COLOR_MAX>17</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

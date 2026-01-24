@@ -1,0 +1,108 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>rooks eye tmave pivo (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>christopherjams (https://brewgr.com/!/christopherjams)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>77</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+MT: 3.4gal@133F, 3g CaSO4, 2g NaCl, 2g CaCl. 1.2gal@152, 30', 10' mash out decoction
+HLT: 4.4gal@5.20pH
+BK: 7gal CU, 75' B, 15' WP
+KO:@52F, pitch gen 3 Bayern.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>1.7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tradition </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>1.7</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.83495</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Munich - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich III - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>57</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>De-Husked Caraf III - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>525</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Omega Yeast Labs Bayern Lager</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Czech Dark Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>03</CATEGORY_NUMBER>
+      <STYLE_LETTER>3D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.013</FG_MIN>
+      <FG_MAX>1.017</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>34</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>35</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

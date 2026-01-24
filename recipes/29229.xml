@@ -1,0 +1,51 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Apple Cider 2 using Mangrove Jack M-02 and Motts at 1.050 plus carbonation (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Shawn3997 (https://brewgr.com/!/Shawn3997)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>18.92705892</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Back-sweetened with 115 grams Equal and 25 grams Splenda (140 grams total).  Carbonated like a beer.  S.G. was 1.050, F.G. was 1.000.  Carbonation added 0.003 points to 1.050 making it 1.053.  ABV = 53 * 0.131 = 6.9%!  Probably very low in calories.  
+
+NOTES:  Fermented at room temperature (74F) for two to three weeks.  Temperature got up to 78F during fermentation.  Tastes ok but no apple flavor.  There is some sort of a fruity flavor, but overall it's a disappointment because of the lack of apple flavor.  I guess perhaps time will tell.  Will *maybe* do another one, perhaps just one gallon, to give the yeast another chance, but fermented in the low 60's this time.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.4493968</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose) - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jack Dry Cider Yeast (M-02) 9 grams (64-75F)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

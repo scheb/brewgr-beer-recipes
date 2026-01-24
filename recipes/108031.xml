@@ -1,0 +1,83 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>golden-mosaic-citrus-saison (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 131005 (https://brewgr.com/!/Brewer 131005)</BREWER>
+    <BATCH_SIZE>8.5</BATCH_SIZE>
+    <BOIL_SIZE>1</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brew temp 25-30C
+FG 1012-1014
+Add extra 250gr of Light Malt extract
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Extra Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.3</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Farmhouse Ale 3726</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>78</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Saison</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.065</OG_MAX>
+      <FG_MIN>1.002</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>5</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

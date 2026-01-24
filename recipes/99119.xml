@@ -1,0 +1,112 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>2021 Xmas Oatmeal stout (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>unclezoot (https://brewgr.com/!/unclezoot)</BREWER>
+    <BATCH_SIZE>13</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Challenger </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.04</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.005</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Vienna - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.75</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.75</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>46</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.15</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Brown Sugar - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rolled Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>62.751547150214222</YIELD>
+        <COLOR>550</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

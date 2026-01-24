@@ -1,0 +1,110 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>MARZEN - OCKTOBER FEST - KOLSCH YEAST (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 116502 (https://brewgr.com/!/Brewer 116502)</BREWER>
+    <BATCH_SIZE>9</BATCH_SIZE>
+    <BOIL_SIZE>11</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Mash at ~152?F for 60 minutes (4.75 gallons)
+ Sparge with 170?F water (4.5 gallons)
+ Chill to 56?F prior to pitching yeast starter
+ Ferment at 58?F for 4-5 days then ramp up to 65? over the next few days
+ Cold crash for 48  hours after FG is stable (10-14 days)
+ Package, carbonate, enjoy!
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Magnum </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.005</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.009</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.009</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Light - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Vienna - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 30L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.225</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>30</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs German Ale/Kölsch WLP029</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Märzen</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>06</CATEGORY_NUMBER>
+      <STYLE_LETTER>6A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.054</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>24</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>17</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

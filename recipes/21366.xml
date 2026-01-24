@@ -1,0 +1,39 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>3L starter (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>loleuxhot (https://brewgr.com/!/loleuxhot)</BREWER>
+    <BATCH_SIZE>3</BATCH_SIZE>
+    <BOIL_SIZE>2.9999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.325</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Trappist High Gravity 3787</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>68</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

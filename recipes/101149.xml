@@ -1,0 +1,147 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Belgium Honey pilsner 2.2 decoction (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 122013 (https://brewgr.com/!/Brewer 122013)</BREWER>
+    <BATCH_SIZE>23.000161999583998</BATCH_SIZE>
+    <BOIL_SIZE>28.39058838</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>89</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Decoction mash
+94% ro to carbon city at 5.53pH cold
+Start time 7:20am
+6:47 Ph warm 150c
+150 strike water
+Add grain
+10min ph sample 5.13
+Mash for 30 min
+Decoction at 7:50am, 6ltr
+Pull out 1/3 lb (6liters) and boil for 10 min, then put back in mash tun. 
+8:10 Check and record temp. 158 from 150
+Bring to mash-out temp 170 if not there already. 
+170 at 8:24 Record mash SG 1.056
+@ 8:34 Sparg to 29l for a 90min boil
+Record SG at 90 (1.054 wrong???) and 60 (1.047) current vol 28. 30min boiloff 1.1- 1.25l. 
+60 magnum .5 oz, Saaz .7 
+30 saaz 1.0. Sg reading 1.0495
+15 coil 
+10 tettnager .5 and worfloc 
+5  tettnanger .5
+
+24l wort final
+34c to fermenter/pitching escarpment premium pils. 
+
+
+Fg 1.0535
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Magnum </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.3</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.2</ALPHA>
+        <AMOUNT>0.01984465</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.2</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.2</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.2</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.082328</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafoam - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Escarpment Czech Pilsner</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Czech Premium Pale Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>03</CATEGORY_NUMBER>
+      <STYLE_LETTER>3B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.013</FG_MIN>
+      <FG_MAX>1.017</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>45</IBU_MAX>
+      <COLOR_MIN>3.5</COLOR_MIN>
+      <COLOR_MAX>6</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

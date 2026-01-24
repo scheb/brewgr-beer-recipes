@@ -1,0 +1,122 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Young Grasshopper Milk Stout (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>johara (https://brewgr.com/!/johara)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>11.356235351999999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Extract/steep recipe I developed for a couple of beginning homebrewers who are looking to start into the wonderful world of brewing.  They asked for a stout, and what better way to go than a great creamy milk stout.  Extract makes it simple enough for calculation purposes, while the steeping steps into the basics of a mash (without actually doing one or waiting an hour).
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.1</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.9</ALPHA>
+        <AMOUNT>0.00850485</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Dark - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>35</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>English Chocolate Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>51.932314882935906</YIELD>
+        <COLOR>350</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 40 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>300</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Dark - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.020582</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>35</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>lactose</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>93.0453974985935</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Sweet Stout</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>16</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.012</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>30</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

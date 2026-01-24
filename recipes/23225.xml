@@ -1,0 +1,136 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Clone Of Pride of the Highlands (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>reveilleboy (https://brewgr.com/!/reveilleboy)</BREWER>
+    <BATCH_SIZE>19.873411865999998</BATCH_SIZE>
+    <BOIL_SIZE>24.8731837503072</BOIL_SIZE>
+    <BOIL_TIME>80</BOIL_TIME>
+    <EFFICIENCY>72</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.1842844048</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Munich - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3455917448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraAmber - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3455917448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>27</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3455917448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>56</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Melanoidin Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3455917448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3455917448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Aromatic Malt - UK
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.259227828</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.17281855200000001</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Brown Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.17281855200000001</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>65</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.043181958400000005</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>62.751547150214222</YIELD>
+        <COLOR>550</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Scottish Ale 1728</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>71</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Clarity Ferm</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0043201983799999993</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Wee Heavy</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>17</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.07</OG_MIN>
+      <OG_MAX>1.13</OG_MAX>
+      <FG_MIN>1.018</FG_MIN>
+      <FG_MAX>1.04</FG_MAX>
+      <IBU_MIN>17</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>25</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

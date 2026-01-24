@@ -1,0 +1,107 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>All grain single malt Dojo IPA clone clone (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Loxter (https://brewgr.com/!/Loxter)</BREWER>
+    <BATCH_SIZE>3.785411784</BATCH_SIZE>
+    <BOIL_SIZE>5.6781176759999994</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Single malt all grain clone of a clone of Boulder Beer's Mojo IPA. The clone is called Dojo IPA. Boil size should probably be 1.7 gallons after the fact. Was exactly 16oz short of a gallon for the primary. Spgr 1.068 before adding the 16oz, so final spgr is probably 1.060. Original Dojo IPA recipe (5 gal) here https://www.homebrewtalk.com/threads/dojo-ipa-mojo-clone.205075/.
+My first all grain - wanted simplicity, but still wanted big hops. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.7</ALPHA>
+        <AMOUNT>0.0048194150000000005</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9.9</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9.9</ALPHA>
+        <AMOUNT>0.003685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.7</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.7</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>4320</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.0886208</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Starter from previous brew</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

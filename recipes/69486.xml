@@ -1,0 +1,162 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Llama party - Guava Sour ipa (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Deathcaps (https://brewgr.com/!/Deathcaps)</BREWER>
+    <BATCH_SIZE>11.356235351999999</BATCH_SIZE>
+    <BOIL_SIZE>17.034353027999998</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Mash @ 150*f for 60 mins boil for 60
+Do not add hops
+
+Cool to 100*f. Adjust ph to 4.4 
+Pitch Lactobacillus Keep temp @ 80-115*f until 3.3-3.4 ph
+
+Another option: Add Goodbelly mango drink instead of Lactobacillus 
+
+Once soured, transfer to boil and heat to 180*f 
+Flame out and hop stand for 30mins 
+
+Chill to 70*f and pitch Brett/sour blend (2pk or starter) 
+2-4 weeks 
+
+Dry hop at 5-7 days  
+
+Fruiting: 
+ 
+For Puree, Adding to boil will reduce sweetness and add a "wine" like fruit flavor through fermentation (also decrease color and cloudiness). Adding mid fermentation will keep some sweetness and add some wine like flavors. Adding at start of fermentation will make a more sour/farmhouse style. Drastically decreasing sweetness, color and cloudiness)
+Adding 1 week into initial fermentation and wait another week seems to be the way to go. 
+
+For fresh fruit, Clean, ripen, blend finely, freeze for 2-3 days, defrost and pitch 1 week into initial fermentation. wait 1-2 weeks. 
+
+Butterfly pea flour could enhance Pinkish purple color 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Lemon drop</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mandarina bavaria</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Heull Mellon</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Lemon drop</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.010205819999999999</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mandarina bavaria</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8</ALPHA>
+        <AMOUNT>0.010205819999999999</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Heull Mellon</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.010205819999999999</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.041164</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Wheat</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5443104</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5443104</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>The yeast bay - Funktown pale ale</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Lactic Acid</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00850485</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Mixed-Fermentation Sour Beer</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>28</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

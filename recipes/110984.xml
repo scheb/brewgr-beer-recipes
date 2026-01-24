@@ -1,0 +1,136 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Smithsonian Pre-Pro Lager (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>GrovertronBrewing (https://brewgr.com/!/GrovertronBrewing)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>28.39058838</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>68</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Lisa brewed 9/27/23
+
+15 ml LA, no other minerals - super soft profile
+
+Pitched 1L  of 34/70 slurry with vitality starter
+    Worried about yeast health - little activity in starter
+
+cooled overnight to 48, pitched in AM
+   Pretty long lag - no activity for more than 24 hours
+
+Started ferment at 48-50, bumped to 52 after a few days
+   Added 6oz sucrose after 8-9 days
+   Gravity already down to 1010-12
+
+
+
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>6-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.082328</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Rice - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.8164656</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Victory Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafoam - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.17236496</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>79</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Pre-Prohibition Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>27</CATEGORY_NUMBER>
+      <STYLE_LETTER>A-F</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.015</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>3</COLOR_MIN>
+      <COLOR_MAX>6</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

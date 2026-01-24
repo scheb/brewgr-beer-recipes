@@ -1,0 +1,136 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Summer Ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>RGttlb (https://brewgr.com/!/RGttlb)</BREWER>
+    <BATCH_SIZE>3.785411784</BATCH_SIZE>
+    <BOIL_SIZE>5.6781176759999994</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Magnum </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.00283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR HUELL MELON</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.1</ALPHA>
+        <AMOUNT>0.0094970825</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR MANDARINA BAVARIA</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.9</ALPHA>
+        <AMOUNT>0.00850485</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR HUELL MELON</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.1</ALPHA>
+        <AMOUNT>0.00907184</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR MANDARINA BAVARIA</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.9</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR HUELL MELON</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.3</ALPHA>
+        <AMOUNT>0.0113398</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>GR MANDARINA BAVARIA</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8</ALPHA>
+        <AMOUNT>0.0113398</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3061746</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3061746</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Maltodextrin - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0680388</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Bootleg Biology Aurora</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Blond Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

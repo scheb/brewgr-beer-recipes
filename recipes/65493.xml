@@ -1,0 +1,159 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Chewy Stout (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beerserked (https://brewgr.com/!/Beerserked)</BREWER>
+    <BATCH_SIZE>5</BATCH_SIZE>
+    <BOIL_SIZE>8</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://www.homebrewtalk.com/forum/threads/is-there-a-secret-to-making-a-big-chewy-stout.247561/#post-2954432
+
+Recipe Specifications
+--------------------------
+Batch Size: 11.00 gal 
+Boil Size: 13.25 gal
+Estimated OG: 1.074 SG
+Estimated Color: 50.2 SRM
+Estimated IBU: 73.9 IBU
+Brewhouse Efficiency: 70.00 %
+Boil Time: 90 Minutes
+
+Ingredients:
+------------
+Amount Item Type % or IBU 
+0.50 lb Rice Hulls (0.0 SRM) Adjunct 1.49 % 
+23.29 lb Pale Malt (2 Row) US (2.0 SRM) Grain 69.19 % 
+3.06 lb Black (Patent) Malt (500.0 SRM) Grain 9.08 % 
+2.35 lb Caramel/Crystal Malt - 80L (80.0 SRM) Grain 6.98 % 
+1.41 lb Cara-Pils/Dextrine (2.0 SRM) Grain 4.19 % 
+1.41 lb Munich Malt (9.0 SRM) Grain 4.19 % 
+1.41 lb Wheat, Flaked (1.6 SRM) Grain 4.19 % 
+0.24 lb Roasted Barley (300.0 SRM) Grain 0.70 % 
+2.00 oz Warrior [15.00 %] (90 min) Hops 57.8 IBU 
+2.00 oz Williamette [4.70 %] (30 min) Hops 9.2 IBU 
+2.00 oz Northern Brewer [10.60 %] (5 min) Hops 6.8 IBU 
+2 Pkgs English Ale (White Labs #WLP002) [Starter Yeast-Ale 
+
+
+Mash Schedule: Single Infusion, Light Body, No Mash Out
+Total Grain Weight: 33.67 lb
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Warrior </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15.4</ALPHA>
+        <AMOUNT>0.0085104000000000013</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.9</ALPHA>
+        <AMOUNT>0.0085104000000000013</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Northern Brewer </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.8</ALPHA>
+        <AMOUNT>0.0085104000000000013</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Malt (2 Row) US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.2685</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black Patent Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1667</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.128</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - Dextrine Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0768</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0768</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0768</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0131</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>300</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs English Ale WLP002</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Imperial Stout</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>20</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.115</OG_MAX>
+      <FG_MIN>1.018</FG_MIN>
+      <FG_MAX>1.03</FG_MAX>
+      <IBU_MIN>50</IBU_MIN>
+      <IBU_MAX>90</IBU_MAX>
+      <COLOR_MIN>30</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

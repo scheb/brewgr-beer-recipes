@@ -1,0 +1,107 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>23. Doppelbock - v.02 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Azurewrath (https://brewgr.com/!/Azurewrath)</BREWER>
+    <BATCH_SIZE>14</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brewed: 23.09.2017.
+Bottled: 06.10.2017.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Target </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.1</ALPHA>
+        <AMOUNT>0.01</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.6</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 120L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>120</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>260</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.7</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jacks M54 Californian Lager</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.05</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Doppelbock</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>09</CATEGORY_NUMBER>
+      <STYLE_LETTER>9A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.072</OG_MIN>
+      <OG_MAX>1.112</OG_MAX>
+      <FG_MIN>1.016</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>16</IBU_MIN>
+      <IBU_MAX>26</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>25</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,136 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA - 18 - Three Hop (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>71</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Blend of of the hops from the single hop series. Larger mash hop, more balanced water profile, first crystal 20, darkest beer I've made, more CaCl to enhance malt character, moving from 3% to 4.3% ABV. First time on stove top. 
+
+Pitch - T 3/1
+Day 3 - End temp F
+Day 4 - Dry hop S
+Day 6 - Dry hop M
+Day 8 - Cold crash W
+Day 9 - Keg (30psi, 12hr) R
+Day 9 - Reduce (6psi) R
+
+OG 10.4
+FG 4.9
+
+Missed the gravity likely due to the cooler mash temp. Didn't account for extra water lost by increasing beginning amount. Chill and hopstand went very smoothly. Cleanup super easy. Definitely a volume problem in the fermenter, which validates the concern. Using the siphon too was tough, seemed to leave a lot of liquid. Wort was super clear. Sprinkle yeast, ferm was going 10hr later. Swirl everyday during dry hop phase. Dry hops sinking with each Swirl so I added a third charge because the nose isn't where I want it to be. The most complex beer I've made. Very dank, sometimes seems sweet, sometimes more balanced, creamy mouthfeel, hazy, juicy. Def more malt presence too. This thing might be my best. Perfect balance, very orange juicy with 10 days in the keg. Dip tube is mega clogged. Need to filter going forward. Blew 3 weeks later, the whole time it had an orange juice kind of thing, and a noticeable malt presence. 
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Mash</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Mash</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Equinox</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Equinox</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 20 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>78</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

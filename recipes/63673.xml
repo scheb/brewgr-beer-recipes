@@ -1,0 +1,66 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>berliner ish 123 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>S13DRIFT (https://brewgr.com/!/S13DRIFT)</BREWER>
+    <BATCH_SIZE>37.85411784</BATCH_SIZE>
+    <BOIL_SIZE>47.3176473</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+2 shots good belly for 3 days at ambient temp, once ferm is done, 2 cucumbers sliced per 5g for 3 days, add 1/2lime juice and .1oz zest per 5g, .4g sea salt per 5g
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>idaho gem</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.1</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>idaho gem</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.1</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.443104</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.628736</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale WLP001</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

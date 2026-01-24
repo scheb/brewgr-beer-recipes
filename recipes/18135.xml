@@ -1,0 +1,75 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Weird Science (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>HawkeyeBrew (https://brewgr.com/!/HawkeyeBrew)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+An old Munton's Wheat Beer kit I found at a Going out of Business Sale at a LHBS for $10.  LME was really dark and this thing looks like a porter moreso than a Wheat Beer.  We'll see what happens.  Yeast was 2 years past the expiry date so I took a chance and dumped two different strains from two old sachet's I had around. It took a few days but it is bubbling away.  Beer ended at 1.014 but OG was 1.049 so ABV is very close.  Color lightened up over time.  Will be interesting once carbed and chilled.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Liberty </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Liberty </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.9937072</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew WB-06</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>86</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Muntons Muntons Standard Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0283495</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

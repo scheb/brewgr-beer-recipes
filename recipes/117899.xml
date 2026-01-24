@@ -1,0 +1,139 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Batch 20 Classic Sligo Steamer is clone of Batch 19 -- Danish-SF Perle Steamer (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>S-Bro (https://brewgr.com/!/S-Bro)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>65</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Instead of White Labs SF Lager yeast, I used Wyeast California Lager yeast; and 57-59 degree basement led to 47 day fermentation phase to level off gas production.
+Also, the Fuggles alpha-acids were 2-4 times higher concentration than most past Sligo Steamers.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Northern Brewer </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.6</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>50</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Northern Brewer </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.6</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>7</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.309124</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 40L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.283495</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast California Lager 2112</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>69</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Gypsum</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Sodium Chloride</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Epsom</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>California Common </NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>19</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.054</OG_MAX>
+      <FG_MIN>1.011</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>45</IBU_MAX>
+      <COLOR_MIN>10</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,98 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>UN soir de tempete (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 111016 (https://brewgr.com/!/Brewer 111016)</BREWER>
+    <BATCH_SIZE>15.1417</BATCH_SIZE>
+    <BOIL_SIZE>20.8198</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>50</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Première batch (UN). Méga-tempête, on chauffe quatre chaudron sur le four et mash dans la cuisine. On cuit dans la cabane de spa, cool dans la neige.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.0090009999999999986</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.0249986</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.0249986</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.075</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>4320</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>4320</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.536</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.9979</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London Ale III 1318</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,98 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Shuks Hucks split-batch kettle sour (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Aubrey (https://brewgr.com/!/Aubrey)</BREWER>
+    <BATCH_SIZE>17.034353027999998</BATCH_SIZE>
+    <BOIL_SIZE>18.92705892</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>52</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Shuk's Hucks will be split into 2 batches after primary fermentation. One will be racked onto 3.8 lbs of wild huckleberries picked on the slopes of Mt Shuksan. The other will be racked onto 3.3 lbs of apricot puree and 2 lbs of frozen apricots. Mashed at 148 degrees for 75 minutes. Kettle soured 44 hours with GoodBelly Lactobacillus Plantarum (4 lemon StraightShots). pH leveled off at 3.4. Boiled 1 hour (9/14/18). OG = 1.064
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Sterling </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.4</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Sorachi Ace </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>4</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Lemondrop</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>4</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Lemondrop</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.7</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Red Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

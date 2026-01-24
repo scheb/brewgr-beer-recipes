@@ -1,0 +1,128 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Cottage House saison (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>KillaBee2k5 (https://brewgr.com/!/KillaBee2k5)</BREWER>
+    <BATCH_SIZE>8.06292709992</BATCH_SIZE>
+    <BOIL_SIZE>11.848338883919999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Sorachi Ace </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.9</ALPHA>
+        <AMOUNT>0.0051029099999999996</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.2</ALPHA>
+        <AMOUNT>0.00623689</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.2</ALPHA>
+        <AMOUNT>0.00623689</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.2</ALPHA>
+        <AMOUNT>0.01247378</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.4931341456</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2634915928</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich I - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0878154112</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>39</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0878154112</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.17567618159999998</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast French Saison 3711</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Black Pepper</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.002863209628</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Saison</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.065</OG_MAX>
+      <FG_MIN>1.002</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>5</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,122 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Cherry Fever Stout (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain Plus Extract</TYPE>
+    <BREWER>ThatBreweryCA (https://brewgr.com/!/ThatBreweryCA)</BREWER>
+    <BATCH_SIZE>11.3</BATCH_SIZE>
+    <BOIL_SIZE>4.5</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+(from Papazian, Charlie. The New Complete Joy of Homebrewing. 1984.)  Used 7.5kg sweet cherries instead of 3lbs sour &amp; 2lbs choke cherries &amp; scaled to 3 gallons.  Used a little extra Roasted Barley ( 25g) to use up stock.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Sybilla</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.9</ALPHA>
+        <AMOUNT>0.038</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Spalter Select </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.5</ALPHA>
+        <AMOUNT>0.017</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>2</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Dark - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.68</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>30</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.36</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.227</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.161</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>300</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black Patent Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.136</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Sweet Cherries</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>7.5</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Gypsum</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>24000</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American Stout</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>20</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.05</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.022</FG_MAX>
+      <IBU_MIN>35</IBU_MIN>
+      <IBU_MAX>75</IBU_MAX>
+      <COLOR_MIN>30</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

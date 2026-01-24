@@ -1,0 +1,128 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Uncle Dunkel (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>BramanBrewer (https://brewgr.com/!/BramanBrewer)</BREWER>
+    <BATCH_SIZE>2053.58589282</BATCH_SIZE>
+    <BOIL_SIZE>2081.9764812</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>93</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>2.721552</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>1.360776</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>1.814368</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>2.721552</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>85</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>2.721552</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>85</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Munich - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>299.37072</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>99.79024</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafa II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>11.3398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>412</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>BSI- 3470 Lager</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Whirlfloc Tablet</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Munich Dunkel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>08</CATEGORY_NUMBER>
+      <STYLE_LETTER>8A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.056</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.016</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>28</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>28</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

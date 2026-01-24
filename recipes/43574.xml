@@ -1,0 +1,128 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Big 40 Porter (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>theCorner (https://brewgr.com/!/theCorner)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+August 2017:
+
+Mashed at about 152 degrees F for an hour.  Continuously recirculated the wort with a steelhead pump.  Mash temp did go up and down around 148-152 degrees.  One time dropped to about 145 for a couple minutes.  Adjusted the flame as necessary, but did get it to stabilize at about 151/152 later in the mash.
+Sparged with 175 degree F water for about 15 minutes. (Subsequent edit: I will no longer sparge this hot.  See comments below.  I just learned that sparging this hot can pull tannins out of the grains.)  Wanted to sparge more slowly (like for at least half an hour), but obviously I haven't yet really mastered my technique.
+Began boiling with about 6 gallons of volume.  Boiled down to about 4.5 gallons and near the end of the boil (within 15 minutes of flame out), I topped it back up to 5 gallons.
+Original gravity (after boil): 1.066
+Forgot to do a yeast starter the day before.  Made a yeast starter the night before so it had roughly 12-15 hours to cultivate (on a stir plate).  Worried about an inadequate yeast population, I pitched the small yeast starter that I had as well as another packet of yeast.  So I basically pitched 2  packets of yeast.
+I'm keeping the fermenter in a tub of water in a dark closet to hopefully mediate the temperature more evenly.  (I live in west Los Angeles and the house can get up to about 80 degrees in August.)
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - Dextrine Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>425</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.24947560000000002</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black Patent Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs English Ale WLP002</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American Porter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>20</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.05</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.012</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>50</IBU_MAX>
+      <COLOR_MIN>22</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

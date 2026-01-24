@@ -1,0 +1,80 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Spontaneously Fermented Turbid Mash (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Williamcory86 (https://brewgr.com/!/Williamcory86)</BREWER>
+    <BATCH_SIZE>4.5</BATCH_SIZE>
+    <BOIL_SIZE>8</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>69</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+I left this outside overnight. Then for a while to ferment. No drop in gravity, but souring took place.
+
+Pitched Mangrove Jacks Yeast to ferment it out. Checked FG a month later and was at 1.022 - probably acid / complex sugars unable to ferment with this conventional yeast.
+
+
+
+
+
+Water: https://www.brewersfriend.com/mash-chemistry-and-brewing-water-calculator/?id=8KVWXYS
+
+This is one to age for a while...
+
+Turbid Mash: 
+Dough in to 45C (0.7L/Kg) 0.88 L @ 61C
+Rest for 10 Mins at 45C
+Add boiling water to reach 56-59C (Try 145ml for ~1L/Kg ratio)
+5 min short rest
+Pull first turbid portion 225ml (4-5% of target brew volume)
+Heat this portion to at least 82C
+Main mash rests a bit longer at 56C - 5 mins
+Add more boiling water to reach 66c (as much a is needed to reach temp) - this is the main step, so rest 20 mins
+Stir often
+Second turbid portion pulled - 1 Litre - about 24% of target brew volume.
+Add more boiling water to raise temp to 72C (Enough to reach temp) - Rest for 20 mins
+Drain about 1.25 Litres of wort to pan or jug.
+Add turbid wort back to mash, this should raise temp to 75C.
+Hold for 10 minutes.
+Heat sparge water to 88C and sparge brew bag as normal by dipping.
+
+
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Torrified Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.375</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jack M44 West Coast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>67</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

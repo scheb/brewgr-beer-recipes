@@ -1,0 +1,126 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Key Lime Pie Berliner-- The Seaward (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>ArrestedDevelopment (https://brewgr.com/!/ArrestedDevelopment)</BREWER>
+    <BATCH_SIZE>11.356235351999999</BATCH_SIZE>
+    <BOIL_SIZE>12.4918588872</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+This is a split mash: 1. Sour mash the pils/wheat for 48 hours at 105 degrees. 2. Mash the biscuit malt/crushed graham crackers (once the first mash is soured to your liking) 3. After sparge of biscuit malt/graham crackers, add the soured pils/wheat wort and proceed to the boil.
+
+Lime Zest 5 min left in boil
+
+Toasted coconut soaks in marshmallow vodka for the 2 weeks of primary. That and key lime juice added for 7 days in secondary
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner (US)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat (US)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.56699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit (BE)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Key Lime Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.473176</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Graham Crackers</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2551455</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Lime Zest</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Toasted Coconut</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Marshmallow Vodka</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Berliner Weisse</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>23</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.028</OG_MIN>
+      <OG_MAX>1.032</OG_MAX>
+      <FG_MIN>1.003</FG_MIN>
+      <FG_MAX>1.006</FG_MAX>
+      <IBU_MIN>3</IBU_MIN>
+      <IBU_MAX>8</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>3</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

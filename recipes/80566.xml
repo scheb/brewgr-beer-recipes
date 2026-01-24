@@ -1,0 +1,92 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Martelis (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Dainis (https://brewgr.com/!/Dainis)</BREWER>
+    <BATCH_SIZE>15</BATCH_SIZE>
+    <BOIL_SIZE>22</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>69</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://learn.kegerator.com/festbier/
+Festbier is basically a more robust (in alcohol as well as body) Munich Helles with slightly more hop flavor. It trades the rich toasty maltiness of Marzën for a subtler character of lightly toasted bready dough and light sweetness, complements of a grain bill built around pilsner malt.
+
+Pitch the yeast, with a target fermentation temperature of 50°F (10°C). After about 10 days, bump up the temperature slightly (54°F/12°C or so), and wait another few days. At the 2-week mark, warm to 65°F (18°C) and hold for 2 days.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Styrian Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.027</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.4</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 40 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jack M 76</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>78</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Festbier</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>04</CATEGORY_NUMBER>
+      <STYLE_LETTER>4B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.054</OG_MIN>
+      <OG_MAX>1.057</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>25</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

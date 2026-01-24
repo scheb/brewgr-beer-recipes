@@ -1,0 +1,54 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>UFO attempt (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 107118 (https://brewgr.com/!/Brewer 107118)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>11.356235351999999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Added 2 1/4 pounds DME at start. Last pound at 10 minutes. FORGOT last pound at 10 minutes and cooled and figured out when FG was way off. Boiled and turned into a 5 gallon batch. Added 1 oz more orange zest but no more coriander. 
+
+Checked on 6/11 and FG is 1009. A little krausen on top so will allow one more day. Ended up not bottling til 6/17. 
+
+FG is 1008 or 1009. Taste is a little weak but could turn into a good summer beer. Gold caps
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Cluster </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.1</ALPHA>
+        <AMOUNT>0.01984465</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>90.88155104513784</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

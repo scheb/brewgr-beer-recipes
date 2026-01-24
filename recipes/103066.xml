@@ -1,0 +1,73 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Sage and Vanilla Cider (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>butterfunke (https://brewgr.com/!/butterfunke)</BREWER>
+    <BATCH_SIZE>10</BATCH_SIZE>
+    <BOIL_SIZE>10</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Cider yeast should be bringing this down to essentially 1.000 FG, don't know how low the T-58 will go. Hopefully a little bit less attenuated to retain some sweetness.
+
+Bring about 500 mL of the juice to a boil to add the fresh sage leaves &amp; vanilla extract paste, and boil for &lt; 5 minutes just to sterilise the sage. Add to the rest of the juice at room temperature in the fermenter then stir - should be a small enough boil that can pitch the yeast straight away.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Nudie Apple Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>10</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>12.983078720733976</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew T-58</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>85</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Vanilla Extract</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>15000</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Sage</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Cider w/ Herbs/Spices</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>C2</CATEGORY_NUMBER>
+      <STYLE_LETTER>E</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Cider</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

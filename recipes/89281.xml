@@ -1,0 +1,166 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Choco Cherry Baltic porter (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Dainis (https://brewgr.com/!/Dainis)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>25</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>69</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Alcohol% 7.8
+OG: 1,071 FG: 1,012
+IBU: 39
+Yeast: Enzyme SafAle US-05
+Hops: Columbus, Amarillo
+Garnishes: Candy Sugar brown, frozen sour cherries, roasted cocoa nibs
+
+To roast cacao nibs, pre-heat your oven to 150 C  Spread the nibs out on a cookie sheet and bake for 12 to 15 minutes.
+1.2 kg of cherries were cooked (caramelized) in the oven, rest of them blanched to sterilise them.
+
+Malt:
+Crisp Finest Maris Otter: 4.5 kg
+Château Cara Ruby: 0.5 kg
+Château Crystal 150: 0.6 kg
+Château Choclat: 0.3 kg
+Château Roasted Barley: 0.2 kg
+
+Mashing:
+1. Mixing @ 66 ° C 90 min
+2. Heating 72 ° C 10 min
+3. Heating 78 ° C 2 min
+
+Rinse 78 ° C
+
+Boiling:
+Cooking at 100 ° C for 60 min
+Add 300g of dark candy sugar
+15g Columbus hops are added at the beginning of the cooking
+15g Columbus hops are added 15 min before the end of cooking
+15g Amarillo hops are added 5 min before the end of cooking
+
+Fermentation at
+18-24 ° C
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cara Ruby</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>19</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Château Choclat</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>488</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Château Roasted Barley</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>432</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Château Crystal 150</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.6</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>150</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Candy Sugar brown</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>frozen sour cherries</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.8</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Roasted cocoa nibs</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Baltic Porter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>09</CATEGORY_NUMBER>
+      <STYLE_LETTER>9C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.06</OG_MIN>
+      <OG_MAX>1.09</OG_MAX>
+      <FG_MIN>1.016</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>17</COLOR_MIN>
+      <COLOR_MAX>30</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

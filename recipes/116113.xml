@@ -1,0 +1,111 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Czech Pilsner V4 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DaveRussell (https://brewgr.com/!/DaveRussell)</BREWER>
+    <BATCH_SIZE>17</BATCH_SIZE>
+    <BOIL_SIZE>21</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>68</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brew No.54
+
+Rate: 2/10  
+
+ABV: 5.4%
+Yeast: Mangrove Jack's Cali Lager M54
+Attenuation: 77-82%
+My attenuation: 68%
+Yeast aroma: Neutral
+Recommended IBU: 25  45 
+IBU achieved: 36
+Ferment: 18-20ºC
+
+Recipe: N/A
+Achieved: OG: 1059  FG: 1018 ABV: 5.4%
+
+Notes: 
+ Using Vienna this time
+ Added 100g Rice Hulls. 150g Torrified
+ Trying Mangrove Jacks M54 a lager yeast that has the ability to ferment at ale temperatures without the associated off flavours. Extended lagering periods are also not required.
+ 5kg grain takes 4C off mash water temp. 
+
+Do again: No. WAY TOO SOUR. Dont know why. Yeast?
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Styrian Celeia </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.035</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Weyermann Floor Malted Bohemian Pilsner</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Weyermann Vienna Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.25</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jack's Californian Lager M54</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Czech Pale Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>03</CATEGORY_NUMBER>
+      <STYLE_LETTER>3A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.028</OG_MIN>
+      <OG_MAX>1.044</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>3</COLOR_MIN>
+      <COLOR_MAX>6</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,112 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>O Davey Irish Red Ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 121528 (https://brewgr.com/!/Brewer 121528)</BREWER>
+    <BATCH_SIZE>4.99674355488</BATCH_SIZE>
+    <BOIL_SIZE>10.67486123088</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Batch size: 5.25 gal (20 l) into fermentor
+OG: 1.056
+FG: 1.013
+IBUs: 26
+ABV: 5.7%
+
+10 lb (4.5 kg) Malting Company of Ireland Stout Malt (1.8?L)
+6 oz (170 g) Simpsons Light Crystal Malt (35?L)
+4 oz (113 g) Simpsons Dark Crystal Malt (75?L)
+2 oz (57 g) Simpsons Extra Dark Crystal Malt (160?L)
+2 oz (57 g) Crisp Roasted Barley (550?L)
+1 oz (28 g) Willamette (6.0 % AA) at 60 minutes
+1 oz (28 g) East Kent Goldings (4.7 % AA) at 10 minutes
+Dry: Danstar Nottingham (1 sachet)
+Liquid: White Labs WLP004 Irish Ale (1 vial) or Wyeast 1084 Irish Ale (1 pouch)
+Recipe based off 5.25 Gallon https://beerandbrewing.com/irish-red-ale/ 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.0071270643</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Golden Promise - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.1404663656</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 30L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0427737256</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>30</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.014242788799999998</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Extra Dark Crystal 160L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0071213943999999989</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>160</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0071213943999999989</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>62.751547150214222</YIELD>
+        <COLOR>550</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Danstar Nottingham</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Irish Red Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>15</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.036</OG_MIN>
+      <OG_MAX>1.046</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>28</IBU_MAX>
+      <COLOR_MIN>9</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

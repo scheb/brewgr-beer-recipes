@@ -1,0 +1,270 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Dinges (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain Plus Extract</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>15</BATCH_SIZE>
+    <BOIL_SIZE>19</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Moutstort:
+
+975gr   Munich  13-17 EBC
+85 gr Black  1200-1450 EBC
+195gr Aroma 100 MD  90-100 EBC
+1 KG  Special -B  260-320 EBC
+100gr Cara 120     120EBC
+1120gr Tarwe
+1552 gr Pils
+666 gr Pale
+
+Toegevoegd:
+470gr donkere basterd suiker
+400gr Candico siroop (1 fles).
+70gr Rietsuiker
+3gr zoethout
+
+Gewenst begin SG 1070
+Gewenst eind SG 1020
+Alcohol:  6,5%
+Kleur: .. EBC
+IBU:  ..
+
+
+14 liter maishwater 
+15 liter spoelwater (90C°)
+Aantal liters:  15 op vat
+-------------------------------------------------------------
+09-05-2022
+
+SG na maishen:  1035
+SG na spoelen: 10 na 15 liter gespoeld 1035
+SG na Suikers en andere toevoegingen : 1050
+SG na koken: 1060
+Begin SG: 1070
+Eind SG:  1020
+ABV%  6,5%
+
+14 liter maishwater opgewarmd naar 90°C kwam na stort precies uit op 69°C 
+
+Maishwater:  14 liter
+Spoelwater 15 liter
+
+10 liter op gistvat
+Begin SG 1070
+Eind SG 1020 na 27 dagen 
+-  ABV%  6.5%
+
+Na 10 dagen SG 1040 
+Gelagerd naar schoon vat en 10 gr US-05  toegevoegd
+======================
+Botteldatum:  5-06-2022
+
+Begin SG 1070
+Eind SG 1020 na 27 dagen 
+-  ABV%  6.5%
+91 gram bottelsuiker
+23 x 0,5L
+
+
+
+------------------------------------------------------------------------------------------------------------------------
+2e spoeling met 10 literspoelwater 90°C
+9 liter voor de kook SG 1015
+
+Toegevoegd:
+794 gr Kristal suiker
+500 gr rietsuiker
+30 gram Cascade 2021 op 60 min
+20 gram Cascade 2021 op 10 miin
+
+6 gram US-04 gist
+9 liter op  gistvat.
+Na 27 dagen nog volle vergisting.
+
+
+Gebotteld:  15-06-2022
+
+Begin SG:  1085
+Eind SG 0980 na 37 dagen
+ABV%  13.9%
+Meting bij benadering SG meter zonk bijna helemaal tot op twee cm boven de 1000 schaal.
+
+40 gram bottelsuiker gebruikt
+
+11 x 33cl  beugelfles
+1 x 50cl beugelfles
+4 x 30cl euro
+
+Totaal 5,33 liter
+
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Brewer's Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Brewer's Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.975</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>De-Bittered Black - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.58</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Aromatic - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.195</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>32</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 120 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>120</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.12</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Ale - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.666</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Amber Candi Syrup - BE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Donkere Basterdsuiker</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.47</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian D2 Candi Syrup - BE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>160</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.07</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew T-58</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Licorice</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Dark Strong Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.11</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>12</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,112 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>109b - Festbier (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>poohbearzeccola (https://brewgr.com/!/poohbearzeccola)</BREWER>
+    <BATCH_SIZE>16.088000082</BATCH_SIZE>
+    <BOIL_SIZE>22.712470703999998</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Based off of this (with some modifications): https://www.brewersfriend.com/homebrew/recipe/view/530533/04b1-festbier
+
+
+
+Yeast Options: Saflager W-34/70 Lager Dry Yeast (ideally ferments at 53.6-59F)
+Yeast Estimates for 3 gallon batch. 
+Dry yeast: just 2 packs of  dry yeast
+Liquid yeast: (0.015 pack per gallon per gravity point) x (3.25 gal) x (55)= 2.68 packs of liquid yeast 
+
+Preboil 1.042 at 68 F with 5.5 gallons
+Post boil 4.25 gallons @ 1.054 around 90F. Do the math to check this out
+
+
+Split the beer into 3 gallon of Lager and 1.25 of side batch and used safale WB-06 for this in the glass carboy. (ended up dumping this before bottling because it tasted sour. Fermented down to 1.010)
+
+Used 2 packets of dry yeast rehydrated in 78F water
+Started Fermentation on 10/10/2020
+Set Temp of fermenter to to 60 degrees on day 0. Lowered to 57 after 1 days. 
+
+Day 6-10: Went home to Rochester on 10/15/2020 and returned on 10/22/2020 to find the temp of the beer to be at 65F. Not sure what happened or when it went our of range. Added ice to the water bath and brought it back down to 60 degrees. 
+
+Day 12: set temp down to 55F
+
+Day 13: set temp down to 52F
+
+On 10/25/2020 (day 14):
+- SG at 1.012 with a little bit of an off taste, but overall pretty good flavor, close to what we were going for. 
+- Transferred beer into 3 gallon keg for lagering. Left the pressure value open to avoid pressure build up during lagering. 
+
+Plan to  cold condition for 3 weeks. Will be done and ready to pressurize on 11/15/2020. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Vienna - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Dark - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>15</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.855532</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager S-23</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0147868</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

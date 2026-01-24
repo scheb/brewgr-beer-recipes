@@ -1,0 +1,91 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA - 13 - Pils (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>73</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+100% Pilsner malt, first time without a crystal malt in awhile, first Notty yeast
+
+Pitch - M 12/28
+Day 3 - End temp R 12/31
+Day 5 - Dry Hop S 1/2
+Day 9 - Swirl W 1/6
+Day 12 - Bottle S 1/9
+Day 22 - Drink T 1/19
+Ferm 2
+
+OG 7.6
+FG 3.7
+
+2 Vanilla (6 &amp; 8ml tincture) 
+2 Lime (6 &amp; 8ml tincture)
+
+Somehow the pH is extremely low. I calibrated the machine and it's accurate. Maybe I put too much acid in by accident? The acid is close to the end, gonna use a new tube. Rehydrated 15m. Terrible sulphur / rotten egg smell in ferm on day 4, drew sample, ended up tasting decent and gravity was on point. Grassy at bottling, but no sign of issues. Tastes ok at week 6, when it warms there is a slight rotting veg note that might be DMS, or may be a developing infection. Could also be the tincture or oxidation. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.063786375</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Equinox</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.063786375</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Danstar Nottingham</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Hop Tea</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

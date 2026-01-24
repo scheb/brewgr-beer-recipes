@@ -1,0 +1,171 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Rice Beer (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Davenbob (https://brewgr.com/!/Davenbob)</BREWER>
+    <BATCH_SIZE>26</BATCH_SIZE>
+    <BOIL_SIZE>30</BOIL_SIZE>
+    <BOIL_TIME>65</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+~21L strike - ~2L absorbed    11L sparge = ~30L boil
+
+~30L boil - ~4L evap = 26L batch (incl trub)
+
+2kg dry cooked rice, hot (plus absorbed water). Rice was rinsed and soaked overnight.
+
+Striked at 159F (3:40pm). Vigorous stir. Added 2tsp amylase.
+
+Mash temp at 154F (3:51pm)
+
+Mash temp at 149F (4:10pm)
+
+Mash temp at 145F (4:23PM)
+
+Mash temp at 140F (4:42pm)
+
+Mash temp at 140F (4:50pm)
+
+Mash time 1hr 10 min
+
+Heated kettle on medium flame again while stirring. For last five minutes, prior to removing grain for sparge.
+
+Completed sparge in 5 minutes. Mixed vigorously all the while. Wort tastes mild, flavourful, but not too sweet.
+
+Heart turned up, aiming for boil. Temp 132F (5:03pm). Very light rain is now starting. Lid is on. Color looking good. Like yellow grass. Very full kettle (funny maxed). Need to boil a few litres off.
+
+Temp 176F (5:26pm)
+
+Temp 189F (5:36pm)
+
+Temp 200F (5:42pm)
+
+Temp 212F (5:48pm) Boil start. Had to remove 16 ounces wort from kettle, temporarily. Needed to make room for roiling (lost a few drops overboil).
+
+Hops half ounces eyeballed, not measured. 
+
+First hops added at 6:05pm (48min mark after 17 min boil).
+
+Replaced 16 ounces wort periodically. Wort is back in tact by 6:15pm. Evaporation made some room.
+
+Second hops added at 6:38pm (15 minute mark).
+
+Final hops added at 6:49pm (4 minute mark).
+
+Flameout at 6:53pm.
+
+OG  (as calculated below I think. 1.045? Measured but not written down
+December 13, 2020
+
+FG 1.01
+January 1, 2021
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Sorachi Ace </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Sorachi Ace </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>4</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Motueka </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>48</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Motueka </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.014</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Flaked Rice - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>83</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Amylase Enzyme</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>International Pale Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>02</CATEGORY_NUMBER>
+      <STYLE_LETTER>2A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.042</OG_MIN>
+      <OG_MAX>1.05</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>25</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>6</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

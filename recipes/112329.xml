@@ -1,0 +1,77 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Mead 2.2 honey pom 13.5 percent (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>7.39</BATCH_SIZE>
+    <BOIL_SIZE>8</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Voss Kveik yeast, Vejpong Natural Honey, 760ml glass bottle
+
+Add to fermentor in order:
+- 2L: juice
+- 2.4L: 3x 800ml water
+- 2.14L 2x 1070g honey
+- 200ml water, rinse 2 honey bottles, each with 100ml water
+- 600ml water from previous bottle
+STIR
+-100g: 1.055-1.045 active starter (portion from 400g water, 90g honey, OG: 1.055)
+
+Refract:
+1/8, OG=1.115
+
+Hydro:
+1/8, OG=1.115
+1/9, SG= , thick kreusen top-cropped
+1/23, SG=1.080, added yeast
+1/26, added nutes
+1/30, SG=1.070
+2/20, SG=1.045
+2/28, SG=1.042
+
+Bottling:
+2/28, 6x 700ml whiskey screw-top bottles, 2x 800ml plastic bottles
+
+Tasting notes:
+2/28, a bit sweet, but otherwise great
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.14</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>93.0453974985935</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Apple Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>10.819232267278315</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Voss Kveik Ale Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>64</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

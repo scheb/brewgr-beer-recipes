@@ -1,0 +1,89 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Hard Seltzer (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 104249 (https://brewgr.com/!/Brewer 104249)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>9.46352946</BOIL_SIZE>
+    <BOIL_TIME>10</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+White Claw Clone. Using filtered well water.
+
+After 9 days in primary fermentation SG was stuck at 1.028. Racked to secondary carboy and added another packet of EC-118 yeast and 0.5tsp yeast nutrient. FG Reached after additional 5 days of fermentation.
+
+5mL Biofine Clear added to fermentation vessel 2 days before racking to keg, stored at room temperature.  
+
+At kegging an additional 5mL of Biofine Clear was added in addition to 4tsp LorAnn Black Cherry and 1tsp of LorAnn Cherry.
+
+Keg was pressurized to 20 PSI and stored at 34F for 5 days (continuous carbonation) when three 7 ounce samples were taken to remove sediment from keg. Clarity improved with each pour, however cloudiness and sediment still present when final 1 ounce sample was taken. 
+
+Additional 5mL of Biofine clear was added. Keg was re-pressurized to 20-psi and then disconnected from the CO2 line. Stored at 34F for 2 additional days.
+
+Do not recommend using LorAnn Cherry in future batches due to strong candy flavor. Black Cherry tastes good.
+
+Recommend reducing LorAnn flavoring from 5tsp to 4tsp. Flavor was too strong @ 1tsp/gal concentration. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose) - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Lalvin EC-1118</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>LorAnn Super Strength Flavoring Oil</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>bottling</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

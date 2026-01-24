@@ -1,0 +1,87 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA - 11 - West Coast (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>74</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Go-to NW style recipe tryout, trying no chill again but with Whirlfloc. Smaller dry hop.
+
+0 - Pitch T 12/15
+72 - End temp F 12/19
+Day 5 - Dry Hop U 12/20
+Day 9 - Swirl R 12/24
+Day 10 - Bottle U 12/25
+Day 20 - Drink W 1/4
+Ferm 2
+
+OG 7.7
+FG 4.0
+
+Brew night, 35 degrees. WF worked even doing no chill. Pitched after 16 minutes. All very normal. Experimenting with cane sugar priming.4 bottles with a half teaspoon of cane sugar, the rest with the usual tabs. Hop flavor at bottling was very intense. Bottling pH dead on. Wow this is a very clean beer. Nice hop flavor aroma on the first bottle is a bit muted, but nice to drink. Firm mouthfeel, maybe due to the NaCl? Def has that nutty thing again, that note is def the Pale Ale malt. The cane sugar priming bottle opened after 9 days had the cider note on the nose at first, but is was gone quickly and there is no residual flavor based on this sample. Had a bottle foam over due to an infection. Ferm 2 is suspected again. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.092135875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>2</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Victory Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

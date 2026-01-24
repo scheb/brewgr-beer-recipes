@@ -1,0 +1,81 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>I Just Want To Take Your Picture (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>TwistedTerrain (https://brewgr.com/!/TwistedTerrain)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Mash 2 qt./lb. at 149?F (65?C) for 90 minutes. Add ULTRA-FERM at the start of mash. The low mash temperature, enzyme, and rice really help dry out the beer. Target 5.2 mash pH. Increase to 168?F (76?C) for mash out and sparge. Boil 90 minutes, adding hops at 60 and 30 minutes. Chill to 50?F (10?C), oxygenate well, and pitch yeast starter. Ferment at 51?F (11?C) for 710 days. Let free rise to 62?F (17?C) for 5 days, then slowly cool to 32?F (0?C) over the next week. We are fanatical about limiting cold-side oxidation and use CO2-filled Mylar balloons to prevent airlock suck-back while chilling. (Thank you to Marshall at Br?losohphy for the balloon idea.) Closed-pressure transfer to CO2-purged kegs and force carbonate to 2.8 vol. (5.6 g/L) CO2. Lager for at least 3 weeks. Clean, sanitize, repeat. Cheers!
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0113398</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Rice - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5896696</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs American Lager WLP840</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American Light Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>01</CATEGORY_NUMBER>
+      <STYLE_LETTER>1A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.028</OG_MIN>
+      <OG_MAX>1.04</OG_MAX>
+      <FG_MIN>0.998</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>8</IBU_MIN>
+      <IBU_MAX>12</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>3</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

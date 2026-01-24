@@ -1,0 +1,67 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>B3 Rye 6-22-18 s0Ps1P B-style (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 115199 (https://brewgr.com/!/Brewer 115199)</BREWER>
+    <BATCH_SIZE>94.6352946</BATCH_SIZE>
+    <BOIL_SIZE>52.995764976</BOIL_SIZE>
+    <BOIL_TIME>120</BOIL_TIME>
+    <EFFICIENCY>66</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brya steyle. B2. 25 gal * 60% loss = 15 gal.  OG 1.066. FG1.028/1.003 (1.028=4.9?v, 1.003=8.5?v). striped with no backings to about one gal at 55?v. Spirit with spring water. This was bad. probably needed to be striped with 1 plate. threw it all in backings. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>9.07184</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rye - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>13.607759999999999</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice Hulls - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS />
+    <MISCS>
+      <MISC>
+        <NAME>Amylase Enzyme</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.044360399999999994</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Antifoam</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.007087375</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

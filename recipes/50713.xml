@@ -1,0 +1,82 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>2 Corn2P Beer 2-24-2018 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 115199 (https://brewgr.com/!/Brewer 115199)</BREWER>
+    <BATCH_SIZE>47.3176473</BATCH_SIZE>
+    <BOIL_SIZE>41.639529624</BOIL_SIZE>
+    <BOIL_TIME>120</BOIL_TIME>
+    <EFFICIENCY>26</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+OG was 1.082, yeast starter, SG of just the cornmeal was 1.050 then added the sugar and it brought it up to 1.080. started with 11 gal water. added another 2.5 gal.  lost around __ gal. from grains. Blended barley in a blender. 
+-Use 11 gal. of filtered water &amp; cook corn (use brew bag) at 190F for 2hr to gelatinize it (do an iodine test. proof of starches with really dark coloring). --add 2/6 row barley (blended/crushed) at 162 degrees (which will bring the temp down to 157 degrees) and take the ph to 5.7. (add Amylase Enzyme here if you feel the need.) for 90 min.---  take temp to 140 degrees and drop ph to 4.7. and add Beta Amylase. allow the temp to naturally drop to 104 dgress (this process should take 30 min. If not, hold temp for 30 min.). ---- Pull grains, press &amp; sparge them with enough water to get to 12.5 gal.(use a colander &amp; sparge (don't go over 12.5 gal of water). ----Check SG 1.050 ---------add sugar while wash is still warm until you hit the SG you want (1.082)(you might need to warm it up a little). ----chill to 70 degrees---aerate. (don't aerate warm). ----Bring temp to 75 degrees and pitch yeast starter (4 packets &amp; about a tbs more with 1 cup boiled water cooled down to 110 degrees. add about 2-3 tbs of cane sugar. put in warm dark place for 2 hrs. 1.040sg).  FG was .95. 17?v. Pennies
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Flaked Corn - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.53592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>8.618248</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rye - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Meal Flour</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.26796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>fleischmann yeast (2 packets per 5 gal)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>fleischmann yeast (2 packets per 5 gal)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

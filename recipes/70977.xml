@@ -1,0 +1,119 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Oak Aged Helles Lager 2020 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>GrovertronBrewing (https://brewgr.com/!/GrovertronBrewing)</BREWER>
+    <BATCH_SIZE>45.424941407999995</BATCH_SIZE>
+    <BOIL_SIZE>56.78117676</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>86</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Originally calculated with Pils extract so had to add 2# (from 14 to 16#) during the sparge. Shooting for 5.1-5.2 mash pH but reading across mash and both sparges were around 5.75 after 8ml of LA. Added 8 more ml to the second sparge to get down the pH and then 8ml more in the boil (4ml for each kettle). 
+
+Split boil. 2oz Mandarina Bavaria total at bittering (60 min). 2oz Tett (1oz in each kettle) at 20m and 5m for a total of 4oz across both kettles. Added 16mg more LA across both kettles to get down below 5.1 pH during the boil. Got it down to 4.98 halfway through the boil 
+
+Split the 12gal batch between two 6.5 gal carboys. Half with Imperial Harvest Lager (Augustiner) slurry, half with Safale-23 lager yeast (two dry satchels). Pitched around 60* with 20 sec of pure O2 and then chilled down to 48-50*. 
+
+Dropped it down to 48-50* over night. Started out fermentation at 51-53* for first few days, then 53-55* for days 5-10 ,55-57* for days 10-17. Up to 60-62* for days 17-21 (d-rest). Keg with 4oz of table sugar to naturally carb sitting at ambient for 3-5 days. Back in fridge to drop down to lagering temps over two weeks. 
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Mandarina Bavaria</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.1</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.1</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich I - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.24947560000000002</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>39</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>7.257472</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2041164</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs German Lager WLP830</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Munich Helles</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>04</CATEGORY_NUMBER>
+      <STYLE_LETTER>4A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.048</OG_MAX>
+      <FG_MIN>1.006</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>16</IBU_MIN>
+      <IBU_MAX>22</IBU_MAX>
+      <COLOR_MIN>3</COLOR_MIN>
+      <COLOR_MAX>5</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

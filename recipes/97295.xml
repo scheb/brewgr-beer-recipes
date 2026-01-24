@@ -1,0 +1,110 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Festbier - August 2021 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>GrovertronBrewing (https://brewgr.com/!/GrovertronBrewing)</BREWER>
+    <BATCH_SIZE>19.6841412768</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>78</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brewed Saturday 8/14/21 with Lisa
+
+Mashed at 147 - trying to get up in high 70s % AA. pH was about 5.4 before adding some LA and minerals. Hopped with 2018 Hallertauer. Cooled overnight, hit with 30 seconds O2, pitched 750ml of thick, active slurry. Pitched slurry from last Festbier - combination of S23 and Diamond Lager. 
+
+OG 1058
+
+Fermenting in less than 12 hours, started out in low 50s, dropped to around 50* for a few days. Raised up to 56-58 after a week or 10 days, raised up to room temp around two weeks. D-rest at 70* for 2 days, then dropped down to lagering temps over 3 days (starting 9/3). Lagered for 1.5 weeks until kegging on 9/14/21 - had to get it carb'd ahead of the DCHB meeting. 
+
+OG 1.014
+ABV 6%
+
+9/15 Nose is a bit off (funky/fruit), but it tastes great. Perceives drier than it is (1014). Hopefully it clears up a bit and smells/drinks a bit cleaner. 
+
+GOLD MEDAL WINNER AT THE 2021 DCHB GERMAN BEER COMPETITION!!
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.53592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.16329311999999999</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Vienna - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs German Lager WLP830</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Festbier</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>04</CATEGORY_NUMBER>
+      <STYLE_LETTER>4B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.054</OG_MIN>
+      <OG_MAX>1.057</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>25</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

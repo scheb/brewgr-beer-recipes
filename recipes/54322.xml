@@ -1,0 +1,120 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Hoppy Micro Kolsch 1 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>13.248941244</BATCH_SIZE>
+    <BOIL_SIZE>6.8137412112</BOIL_SIZE>
+    <BOIL_TIME>20</BOIL_TIME>
+    <EFFICIENCY>68</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Lowest ABV ever. 1.5 ABV target. 5 malts, most ever. Typical water profile and hopping schedule. Basically trying to get max flavor from all aspects (malt, hops, yeast). Higher expected efficiency because thinner mash, changed water addition amount for mash due to fewer grains. Strike temp 165, mash temp 160. More boil off than usual. Nailed gravity, pH slightly low. First dry hop was very much during active phase fermentation. Also the K was prominent but didn't blow off even with it being very full. Sample on 6/11 at 9p was 2.8 Brix, tasted clean and interesting. Still going. Second dry hop, still airlock activity. 2.8 Brix. Super low attenuation, this is basically a 1% beer. This is it. Super light at kegging, but good nose, interesting notes...
+
+2 gallons brewing, 2g Gyps, 1g CaCl 
+2 gallons cooling, 1g Gyps, 2g CaCl, 2g Eps 
+
+OG/pH: 4.1/5.04
+FG/pH: 2.8
+
+Pitch: 6/8 11p
+DH1: 6/11 11a (2.5 days post pitch) 
+DH2: 6/13
+Keg: 6/15
+
+
+
+</NOTES>
+    <IBU_METHOD>Rager</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Loral</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Galaxy</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.2</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Loral</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.56699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rye - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey Malt - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>25</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale K-97</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>53</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

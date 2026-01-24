@@ -1,0 +1,132 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>IRISH RED ALE - 50 litros - 09.05.2020 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 118172 (https://brewgr.com/!/Brewer 118172)</BREWER>
+    <BATCH_SIZE>50</BATCH_SIZE>
+    <BOIL_SIZE>51</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+                Ficha Tecnica
+
+- Data = 09.05.2020
+
+- Previsão de 50 litros na garrafa
+
+- Mostura = 12 kg x 3 = 35 litros de agua = 1a. Rampa a 66 graus por 75 min   =   teste iodo   2a. Rampa a 76 graus por 12 min   
+
+- PH na mostura 5,5
+
+- Lavagem = aquecer a 76 graus 40 litros 
+
+- Com controle do PH na lavagem = 6,5
+
+- Lavagem dos graos =  lavar os graos com agua a 76 graus ate completar para o inicio de fervura 60 litros
+
+- Apos lavagem antes do inicio de fervura  =  OG 1.045 com 76 graus
+
+- Fervura =  38 cm altura panela 45 = 60 litros inicial (-) 6 litros na evap. = 34  cm altura panela 45 = 54 litros(-) 2,5 litros no trub finaL de fervura (-) retração do mosto no resfriamento 1 litro = final com 50 litros
+
+- OG  =  1.048        e        FG = 1.011
+
+- Fermentacao = por 10 dias a temperatura ambiente (  18 graus )
+
+- Maturacao e cold = 10 dias 
+
+- Priming = 6,5 g por litro - previsto para o dia 31.05.2020
+
+- Carbonatacao = 7 dias na temperatura ambiente
+
+- Final =   47 litros na garrafa 
+
+- 1a. Degustação no dia 
+
+- Sensorial dos 2 baldes:
+  boa drincabilidade, ceva de salão para gosto no médio em geral, cor cobre escuro, levemente seca e com pouco residual de dulçor,  leve aroma de malte e lupulo. Sabor agradável.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.035</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>CaraMunich III - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>57</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - Dextrine Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Ale - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>10</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Irish Red Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>15</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.036</OG_MIN>
+      <OG_MAX>1.046</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>18</IBU_MIN>
+      <IBU_MAX>28</IBU_MAX>
+      <COLOR_MIN>9</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

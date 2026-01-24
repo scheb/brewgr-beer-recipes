@@ -1,0 +1,118 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Master Mandacca Saison (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>WhiteHausBrews (https://brewgr.com/!/WhiteHausBrews)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>29.336941325999998</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>63</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Recipe Inspiration:
+www.greatfermentations.com/session-season-saison-recipe/
+https://beerandbrewing.com/funkwerks-tropic-king-recipe/
+
+WATER
+Use 60% RO with 40% tap water (5G:3G)
+Volume: Mash 6G,  Sparge 2G - 1G loss to grain absorption - 1.25G loss to boiling/cooling - 0.25G loss to trub = 5G in fermenter
+
+MASH
+Volume: 6G
+Strike 154; Mash 147 (60-90min)
+Add 2g NaCl to mash to balance SO4:Cl ratio
+Add 0.8g MgCl to mash
+Add 5ml lactic acid to mash to target mash pH of 5.4
+
+SPARGE
+Dunk sparge 2G @170 (or room temp if not convenient)
+Add 1.3ml/2G lactic acid to sparge
+
+MASH #2
+Consider second mash of grains in 3G of water
+
+POST BOIL
+Split 5G into 2 fermenters
+#1 2G in 3G carboy (est OG 1.056 without sugar)
+#2 3G in Fermonster and dilute with 2.5G Boiled and cooled water (est OG 1.031 without sugar)
+?#3? Consider splitting off 2.5/3G of #2 into secondary if desired
+
+FERMENTATION
+Make a starter and split between both batches. Goal ~230Bil (#1 ~78 Bil #2 ~155Bil)
+Add corn sugar after peak krausen dissolved in boiled water. Can adjust amount of sugar and water to meet gravity needs (approx 8 oz in #1, 12 oz in #2)
+Dry hop #1 with 0.5 oz Mandarina   0.25 oz Azacca
+Dry hop #2 with 1 oz Mandarina   0.5 oz Azacca
+Consider adding 0.5oz orange zest and 0.25tsp chinese white pepper (or tincture of it) to #1
+Consider adding 1 lb/G Mango puree/chunks (Preservative free) to #2
+
+FG for #1 should fall around 1.009
+FG for #2 should fall around 1.005
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Azacca</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.3</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.628736</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Dark 20L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rye - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.56699</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs French Saison Ale WLP590</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>88</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Saison</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.065</OG_MAX>
+      <FG_MIN>1.002</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>5</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,216 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Enjoy By (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>TonyYates (https://brewgr.com/!/TonyYates)</BREWER>
+    <BATCH_SIZE>20.4412236336</BATCH_SIZE>
+    <BOIL_SIZE>29.9047530936</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+From http://www.bertusbrewery.com/2013/04/ipa-clone-series-stone-enjoy-by-ipa.html
+
+Brewed: 04-01-13 Dry Hopped: 04-09-13 Kegged: 04-16-13 OG: 1.082 FG: 1.012 ABV: 9.3% IBU: 90 6 Gallons
+
+8.25lbs English Pale Malt (3.5L) 
+8.25lbs 2-row 
+1lb Dextrose 
+
+Mash at 147* for 75min 
+
+Stone gives the exact hops they use. I substituted a few based on what I have, what I want to use up, and what I feel won't make a difference. 
+
+You'll see the hop Stone uses in parenthesis. 
+2oz Belma (Calypso) - Mash Hopped 
+10ml Hop Extract @ 90min 
+1oz ea. Simcoe, Belma (Delta), Northern Brewer(Target), Amarillo @ 15 
+1.25oz ea. Citra, Cascade, Centennial (Motueka) @ Flameout Whirlpool for 20min 
+
+WLP007 - Dry English Ale Yeast (x4) 
+
+Dry Hop 1: 1.5oz ea Nelson Sauvin &amp; Galaxy 
+Dry Hop 2: 1.5oz ea Nelson Sauvin &amp; Galaxy
+
+WLP090 is very oxygen hungry, so hit the wort for a good 120sec with the O2 wand before pitching the yeast
+
+set fermentation fridge at 63ish (F)
+
+after 3 days, raise temp to 66F.
+
+after one more day, raise temp to 69F
+
+After 4-5 days est. FG (1.010),
+
+after 7 days rack to a CO2-purged keg for dry hopping.
+
+Since this beer only uses two dry hop additions - used my Stainless Dry Hopper thing.
+
+After 3 days, open keg and add the second dose of dry hops.
+
+On day 7 of the dry hop, crash the keg, pull out Dry Hopper and add gelatin and CO2.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Calypso (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.680388</AMOUNT>
+        <USE>Mash</USE>
+        <TIME>75</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hop Extract</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25</ALPHA>
+        <AMOUNT>0.00850485</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Target (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Delta</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.3</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Motueka (NZ)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra (US)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Galaxy (AU)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.2</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>17280</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Nelson Sauvin (NZ)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>17280</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Galaxy (AU)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.2</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Nelson Sauvin (NZ)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.5</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale Ale Malt</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.6999953031999997</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>American 2-Row</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.6999953031999997</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4500086232</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>San Diego Super Yeast WLP090</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>85</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Double IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>22</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.065</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>60</IBU_MIN>
+      <IBU_MAX>120</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

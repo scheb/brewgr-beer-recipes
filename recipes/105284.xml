@@ -1,0 +1,146 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Gouden Carolus Tripel (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>70</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+
+Naam recept	Gouden Carolus
+Bierstijl	Tripel
+Volume	20,0 l
+Begin SG	1,075 SG
+Berekende kleur (Morey)	10 EBC
+Berekende bitterheid (Tinseth)	22 IBU
+Brouwhulprendement	78,0 %
+Kooktijd	70 min.
+
+
+Water
+25,40 l	Maischwater
+12,58 l	Spoelwater
+
+Vergistbare ingredienten
+Hoeveelheid	Naam	Mouterij	Kleur	%
+4,55 kg	Pilsmout	Weyermann	2 EBC	72,5 %
+0,91 kg	Tarwemout licht	Brewferm	3 EBC	14,5 %
+0,45 kg	Cara 20	Dingemans	20 EBC	7,2 %
+0,36 kg	Witte suiker	Supermarkt	0 EBC	5,8 %
+
+
+Maischschema
+Omschrijving	Temperatuur	Rust tijd	Beslagdikte
+Beta-amylaserust	62,0 ?C	45 min.	4,3 l/kg
+Alfa-amylaserust	72,0 ?C	15 min.	4,3 l/kg
+Uitmaischen	78,0 ?C	5 min.	4,3 l/kg
+
+
+Hop
+Hoeveelheid	Naam	Type	% alfazuur	Kooktijd/toevoeging	IBU
+16.7 g	Spalt Select	pellets	5,0%	60 min.	10,3 IBU
+20,0 g	Hallertau Tradition	pellets	4,5%	20 min.	6,7 IBU
+30,0 g	Saaz	pellets	3,6%	10 min.	4,9 IBU
+
+
+Gist
+Gouden Carolus @ 0.6 miln gistcellen/ml/?P (bovengist)
+
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Spalter Select </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.0167</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.55</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.91</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 20 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.45</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.36</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Kweek uit fles</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Tripel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>4.5</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,137 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>The Chief - Partygile (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain Plus Extract</TYPE>
+    <BREWER>DasKorn (https://brewgr.com/!/DasKorn)</BREWER>
+    <BATCH_SIZE>7.570823568</BATCH_SIZE>
+    <BOIL_SIZE>14.19529419</BOIL_SIZE>
+    <BOIL_TIME>70</BOIL_TIME>
+    <EFFICIENCY>72</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Added 1/8tsp Calcium Chloride
+Hit the perfect volume for collection.  Calculated out the volumes for mash tun and sparge perfectly.  Get that whisky.
+Mini-me hop addition started at 60 min, not 75 min like RIS.
+Added 0.5 lbs of DME to bring to 1.104
+
+Partygile to produce The Chief (RIS) and Mini-me (low gravity stout)
+
+Hop additions on this page are for the RIS ONLY! Cut hop weights in half and continue with same addition times for Mini-me.  Boil time for Mini-me is 60 mins.
+
+Additional Notes: 
+
+Used Morebeer.com/brewtechniques to estimate:
+The entire OG of ~1.083
+RIS OG = 1.110
+RIS Pre boil OG ~ 1.054
+Mini-me OG = 1.055
+Mini-me Pre boil OG ~ 1.033
+
+Techinque will be to create this one large batch, and using the first runnings and probably a small amount of the sparge to create the RIS.  Rest of the sparge will create Mini-me.  RIS to be boiled in 5gal pot, Mini-me in normal 1gal pot.  Mini-me will be first to start and finish.  RIS will follow and be cooled the same.  Before pitching, aerate the wort with O2 kit for both brews.  RIS will need 1.5 packets of the yeast, Mini-me will have 0.5.
+
+2 gal kettle evaporation rate: 0.625 gal/hr using 23 total cups (to the bottom of the rivets)
+5 gal kettle evaporation rate: 0.792 gal/hr using 32 total cups (2 gals)
+
+Runoff is 4 gals total
+Sparge with 3 gals
+Mash with 2.4 gals
+
+Mash temp at 0min = 152F
+Mash temp at 30min = 151.8F
+Mash temp at 60min = missed
+Mash temp at 90min =  149
+
+RIS Pre Boil OG Measured = 1.052 at 81F
+RIS OG before addition of DME = 1.084
+RIS OG = 1.104
+RIS FG = 1.052
+
+Mini-me OG = 1.034
+Mini-me Pre boil OG = 1.024
+Mini-me FG = 1.016
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.4947559999999998</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>46</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>300</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice Hulls - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Dark - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>18</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London Ale 1028</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Imperial Stout</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>20</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.115</OG_MAX>
+      <FG_MIN>1.018</FG_MIN>
+      <FG_MAX>1.03</FG_MAX>
+      <IBU_MIN>50</IBU_MIN>
+      <IBU_MAX>90</IBU_MAX>
+      <COLOR_MIN>30</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

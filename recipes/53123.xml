@@ -1,0 +1,154 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>WAPA Wittja American Pale Ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Stefan69 (https://brewgr.com/!/Stefan69)</BREWER>
+    <BATCH_SIZE>22</BATCH_SIZE>
+    <BOIL_SIZE>29</BOIL_SIZE>
+    <BOIL_TIME>45</BOIL_TIME>
+    <EFFICIENCY>68</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Clone of Justin Rawleighs awardwinning APA.
+Changes from original recipe: batch size 22 liters (instead of19); 4,5 kg Pale ale malt (instead of 4,1); 0,5 kg Munich (instead of 0,4 kg);  20 l mash water (instead of 16); 25g Centennial (instead of 15g) and other changes according to notes below.
+1. Mash in (20 liters of water) at 67 degrees C for 60 min.
+2. Mash out at 76 C for 10 minutes (we forgot that in the virgin brew...)
+3. Sparge slow with 12 liters of water at 78 C up to 29 liters of wort.
+4. Boil for 45 min and add hops acc to recipe. Add 10g Irish Moss and 1/2 teaspoon yeast nutricient at  15 min. The whirlpool hops (0 min) are added at flameout, stirred, and allowed to steep for 10 minutes before chilling (original recipe 17 minutes steep). We used hop bags for the zeros in virgin brew and didnt do any whirlpool.
+5. Chill to 40 C and start racking it over to sanitized vessel (keep chilling meanwhile doing this).
+6. Measure OG (we only got OG 1053 in virgin brew, perhaps because we forgot the mash-out...)
+7. When below 30 C (not lower than 20 C)  - Pitch in the dry yeast, close lid and oxygenize by shaking/rotating vessel. (Original Imperial Yeast A24 is changed to Mangrove Jacks M44 in recipe).
+8. Start fermentation and keep it at 20 C - 22 C until fermentation is complete (ca 9-12 days).
+9. Add Mosaic &amp; Simcoe dry hops 5 days before bottling. (Original recipe = dry hop after the fermentation has started).
+10. Before bottling: Cold crasch in 2-8 C for 8 hrs (at least) or over night.
+On bottling day: 
+1. Make a hop-tea with 50g Simcoe in 1 liter of 85 C water and let it chill to at least 37 C. (Hop-tea is instead of Original recipe The final dry hop of Simcoe is added when fermentation is complete).
+2. Add hop-tea and sugar syrup in a new sanitized bucket before racking over the condition. (Syrup = 5g table sugar / liter wort). Be sure of not get to much oxygen in the condition when racking.
+3. Bottle and store in 20 C for 2 weeks. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.1</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.4</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.8</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.4</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>7200</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.8</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>7200</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.8</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jacks M44</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Irish Moss   nutricient 15min</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>10</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American Pale Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>18</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.045</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.015</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>50</IBU_MAX>
+      <COLOR_MIN>5</COLOR_MIN>
+      <COLOR_MAX>10</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

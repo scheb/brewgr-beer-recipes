@@ -1,0 +1,136 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>CPB 001 - Low Carb Smash DIPA 0.1 DME Sugar (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>5</BATCH_SIZE>
+    <BOIL_SIZE>5.875</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>94</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+4.5 .75 = 5.25 L water (7 bottles 750ml RO water)
+preboil SG: 1.078
+1g amylase while warming mash
+stove @ 140c, oops
+10:00 60c
+10:20 75c (too hot)
+10:30 SG: 1083, stove @ 1600w
+10:45 boil, pitch hops, 1200w for gentile boil
+11:10 Hydrometer 1.093
+11:15 flame out, hops, whirlpool, lid on, rest
+11:30 water bath
+11:45 40c
+12:00 5L into fermenter
+1:00 Dry hop @ 40c
+2:00 Pitched 2ml finished starter @ 36c, 1g Amylase
+3:00 33c
+
+7/14, Hydrometer OG: 1.090
+7/15, Refractometer SG: 1.091, 30c, thick krausen
+7/16, Refractometer SG: 1.084, 30c, thick krausen
+7/17, Refractometer SG: 1.072, 30c, thick krausen
+7/18, Refractometer SG: 1.060, 30c, thick krausen
+7/19, Refractometer SG: 1.054, 30c, thick krausen, activity slowing
+7/20, Refractometer SG: 1.049
+7/21, Refractometer SG: 1.048
+7/22, Refractometer SG: 1.046
+7/23, Refractometer SG: 1.046
+7/24, Refractometer SG: 1.046, cold crash, estimated FG: 1.016
+7/25, Refractometer SG: 1.046
+7/25, Hydrometer FG: 1.021
+7/25, Bottling
+50g simple syrup
+4l transferred to bucket
+6x 620ml bottles
+
+7/28, Hydrometer FG: 1.004
+
+Classic Pliny DIPA taste. Mild carbination, minimal head. Slightly dark and hazy.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25.3</ALPHA>
+        <AMOUNT>0.007</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25.3</ALPHA>
+        <AMOUNT>0.01</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>4320</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25.3</ALPHA>
+        <AMOUNT>0.011</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.75</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Amylase Enzyme</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1000</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Double IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>22</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.065</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>60</IBU_MIN>
+      <IBU_MAX>120</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

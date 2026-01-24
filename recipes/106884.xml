@@ -1,0 +1,151 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Vienna Gold (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>16</BATCH_SIZE>
+    <BOIL_SIZE>23</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+10-02-2023
+
+
+----------------------------------------------
+
+Gewenst begin SG 1074
+Gewenst eind SG 1012
+Alcohol: 8,1%
+Kleur:  EBC 20
+IBU:  
+Maishwater 12L van 80?C
+Spoelwater 16L van 90?C
+
+Moutstort:
+Chateau Vienna® 4.0-7.0 EBC
+Castle Malting Abbey mout 41-49 EBC
+Castle Malting Cara Gold mout 110-130 EBC
+
+Hop gift:
+60 gram Hallertau op 90 min
+70 gram Nothern Brewer op 10 min in zakjes
+
+Maishen:
+12 liter maishwater opgewarmd naar 80?
+Na moutstort kwam deze op 69?C
+Maishtijd 69?C    90 min
+ 
+Na 45 min vlam aan om op te warmen
+
+Spoelen:
+16 liter (volle pan) spoelwater naar 90?
+Spoelen tot 20 liter tot  SG10
+Aantal liters in kookpan:  23
+Aantal liters in gistvat  15 liter
+-------------------------------------------------------------
+
+SG Waarden:
+SG na maishen:  1080
+SG na spoelen: 1042
+
+SG begin kook: 1044   (60 minuten).
+SG na 1200 gram suiker 1064
+SG na 30 min koken: 1069
+SG na koken: 1077
+Begin SG: 1074
+Eind SG:  1012
+EBC  20
+ABV% 8.1  %
+-----------------------------------------------------
+02-03-2023
+13 liter 48x 30cl 
+Troebel. 
+104 gram bottelsuiker = 8gr per liter.
+Na 8 maanden prima biertje (lichte cusher beter filteren).
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Vienna - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3747</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cara gold</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1000</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>17</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Abbey Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>253</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>45</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1200</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew T-58</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Dark Strong Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.11</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>12</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

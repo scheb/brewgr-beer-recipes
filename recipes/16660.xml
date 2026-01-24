@@ -1,0 +1,90 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA - 12 - UK (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>76</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Another no chill effort, back to Equinox, doing some variants again. 
+
+0 - Pitch U 12/20
+72 - End temp W 12/23
+Day 4 - Dry Hop F 12/24
+Day 8 - Swirl M 12/28
+Day 9 - Bottle W 12/30
+Day 19 - Drink S 1/8
+Ferm 1
+
+OG 8.1
+FG 4.0
+
+2 Coconut (28g, 8hr)
+2 Coffee (14g, 8hr)
+
+Cold day, Equinox smell amazing in the bag, brew day was totally smooth. Down to 120 degrees after 90m. The beer is done after 3 days, no K and very clear, prob due to higher ferm temp. Probably earliest dry hop,and back to all in vs triple dry hop. Going for fastest turn around ever. Tastes amazing at bottling, crazy low pH though. Nose isn't really much, but does have a berry character. Tastes awesome! Great aftertaste. Not sure how to describe it. Took awhile to carb also. The coconut is nice, subtle in the finish, a little over carb, guessing extra sugars from the coconut being eaten up by yeast. This beer at 3 weeks is insane. REALLY good. The sugar carbed one especially. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.063786375</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.063786375</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Equinox</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Golden Promise - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Victory Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

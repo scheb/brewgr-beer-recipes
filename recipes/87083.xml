@@ -1,0 +1,72 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Rum Wash 001 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>15.25</BATCH_SIZE>
+    <BOIL_SIZE>15</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+4l AJ
+3kg sugar
+9l water (12x 750ml water bottles)
+minimal Voss G3 yeast
+
+8/13, Refract OG: 1.086
+8/15, Refract OG: 1.080, brix: 19.3, under pressure
+8/19, Refract OG: 1.074, brix: 17.5, release pressure
+8/20, Refract OG: 1.070, brix: 17
+8/21, Refract OG: 1.070, brix: 17
+8/22, Refract OG: 1.066, additional yeast added
+8/23, Refract OG: 1.066, brix: 16
+8/24, Refract OG: 1.064, brix: 15.7
+8/26, Refract OG: 1.062, brix: 15
+8/27, Refract OG: 1.058, brix: 14.3
+8/29, Refract OG: 1.058, brix: 14.3, still bubbling,  4g dry yeast
+8/30, Refract OG: 1.057, brix: 14
+8/31, Refract OG: 1.055, brix: 13.6
+9/1, Refract OG: 1.052, brix: 12.9
+9/3, Refract OG: 1.050, brix: 12.4
+9/7, Refract OG: 1.045, brix: 12.1
+9/12, Refract OG: 1.043
+9/23, Refract SG: 1.037, Hydro SG: 1.009
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Apple Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>10.819232267278315</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>WLP090 San Diego Super Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

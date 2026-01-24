@@ -1,0 +1,113 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Fosters Pilsner (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Arbe0 (https://brewgr.com/!/Arbe0)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://www.theflyingwombat.com.au/beer-recipes/fosters-lager-clone-but-better
+Starting gravity  1.042
+Final gravity 1.006
+ABV  4.7%
+Brewhouse Efficiency 82%
+IBU - 11
+
+27L (7.1 gal) strike water approx. 64°C (147°F)
+?Malts
+Total Grain Bill 5kg (11 4lb)
+Joe White Pilsner malt  3.16kg (7 lb)
+Crisp Light Munich Malt - 160g (5.6 oz)
+Mangrove Jakcs Corn Sugar (Dextrose) - 420g (14.8 oz)
+?Hops &amp; whirlfloc tablets  
+Pride of Ringwood
+10g (0.35 oz) - 60 minutes left in the boil
+30g (0.53 oz) - Flameout
+Whirlfloc 
+0.75g (0.026 oz) / 1 tablets  15 minutes left in the boil
+?Yeast options &amp; fermentation temperatures
+
+SafLager S-23   ferment at 14°C (57°F) 23g (0.41 oz) / (1 packets) - Fermented under 10 psi pressure (not necessary but a great option)
+Saflager W34-70  ferment at 14°C (57°F) 23g (0.41 oz) / (1 packets) - Fermented under 10 psi pressure (not necessary but a great option)
+
+Water Profile
+
+Ca2 22
+??Mg2  5
+?Na  15
+?Cl- 31
+??SO42- 30
+??HCO3- 57
+?
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Pride of Ringwood</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.022963095000000003</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Pride of Ringwood</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>83</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Australian Sparkling Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>12</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.038</OG_MIN>
+      <OG_MAX>1.05</OG_MAX>
+      <FG_MIN>1.004</FG_MIN>
+      <FG_MAX>1.006</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,65 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Session Mead Base (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>PurpleApeBrewing (https://brewgr.com/!/PurpleApeBrewing)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>22.712470703999998</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Ingredients
+7.1 lbs. (3.2 kg)  honey
+1.75 lbs. (0.8 kg)  honey (for backsweetening)
+15 g Lalvin 71B-1122 yeast
+18 g BSG Startup (yeast re-hydration)
+7.5 g BSG Superfood®
+2.5 g diammonium phosphate (DAP)
+1.6 g potassium metabisulfite
+3 g potassium sorbate
+1 Tbsp. Sparkalloid
+3/4 cup corn sugar (if priming)
+(24 oz juice for flavoring)
+
+Step by Step
+Place honey in a large fermenting bucket. Add 1.5 gallons (5.7 L) of hot water. Mix until the honey is well diluted. Top off to just shy of 5 gallons (19 L) with cold water and mix well. Mixing is the simplest form of aeration, but if you have a setup to aerate with forced oxygen this can also be used.
+
+Prepare your Startup or other yeast re-hydration agent in 12 oz. (340 g) of 110 °F (43 °C) water. Add the yeast when the temperature drops below 104 °F (40 °C). Let it sit for 10 minutes. Add 1 Tbsp. of the prepared must and stir in the yeast. Allow this to sit for another 10 minutes. Activity should be obvious a few minutes after mixing the last time.
+
+Once the temperature of the must and the rehydrating yeast are within 18 °F (10 °C) of each other the yeast can be pitched into the must and the bucket can be sealed with an airlock.
+
+One third of the BSG Superfood® and DAP should be added at 24, 48 and 72 hours after yeast was pitched. A vigorous degassing with a spoon/paddle should be performed before each nutrient addition.
+
+When the mead reaches terminal gravity, rack into a carboy and add the potassium metabisulfite and potassium sorbate. Allow this to sit for 12 days to ensure any active fermentation completes. Prepare Sparkalloid in 8 oz. (227 g) of boiled water for clarification purposes. Add the remaining honey (mix with a little hot water to liquefy), key lime juice, and Sparkalloid. Mix well. The gravity at this point should rise to about 1.010.
+
+Once the mead is clear, or as clear as desired, it can be kegged or bottled. Mead can be left still or carbonated to 23 volumes of CO2.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.2205032</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>15 g Lalvin 71B-1122 yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

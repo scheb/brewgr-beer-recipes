@@ -1,0 +1,87 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Embracing Sunset (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beerserked (https://brewgr.com/!/Beerserked)</BREWER>
+    <BATCH_SIZE>24</BATCH_SIZE>
+    <BOIL_SIZE>29.7511</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://www.homebrewersassociation.org/homebrew-recipe/embracing-sunset-lager/
+
+A step infusion mash is employed to mash the grains. Add 7.5 quarts (7.1 L) of 145° F (63° C) water to the crushed grain, stir, stabilize and hold the temperature at 132° F (53° C) for 30 minutes. Add 4 quarts (3.8 L) of boiling water and add heat to bring temperature up to 157° F (69.5° C) and hold for about 30 minutes. Then raise temperature to 167° F (75° C), lauter and sparge with 4.5 gallons (17 L) of 170° F (77° C) water. Collect about 6 gallons (23 L) of runoff and add 60 minute hops and bring to a full and vigorous boil.
+
+The total boil time will be 60 minutes or long enough to end up with 5.5 gallons (21 L) of wort. When 10 minutes remain, add Irish moss. When 10 minutes remain add 0.6 ounces of hops. After a total wort boil of at least 60 minutes (5.5 gallons should remain) turn off the heat and cool all the wort. Use an immersion cold water bath or heat exchanging coils. Then strain and sparge into a sanitized fermenter.
+
+Pitch a good dose of healthy active lager yeast when temperature of wort is about 70° F (21° C) , then primary ferment at temperatures at about 55° F (12.5° C); make sure that nearly all of the fermentation is completely before lagering. Rack from the primary to the secondary. Your net yield will be five gallons (19 L) to the secondary. Lager between 35-40° F (2-4.5° C) for four to six weeks. Prime with sugar and bottle or keg when lagering is complete.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.9</ALPHA>
+        <AMOUNT>0.038</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Crystal </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.1</ALPHA>
+        <AMOUNT>0.020288399999999998</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.85</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>7</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Aromatic - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2853</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>19</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jacks M76 Bavarian Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Amber Kellerbier</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>07</CATEGORY_NUMBER>
+      <STYLE_LETTER>7C-B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.054</OG_MAX>
+      <FG_MIN>1.012</FG_MIN>
+      <FG_MAX>1.016</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>7</COLOR_MIN>
+      <COLOR_MAX>17</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

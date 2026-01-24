@@ -1,0 +1,184 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>4 GRANEN BIER (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>16</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+10-05-2025
+----------------------------------------------
+
+Maishwater 14L van 80?C    5.5met KG mout is volle pan
+Spoelwater 16L van 90?C
+
+Maishen:
+14 liter maishwater opgewarmd naar 80?
+Na moutstort kwam deze op 69?C
+Maishtijd 69?C    90 min
+ 
+Na 45 min vlam aan om op te warmen
+
+Spoelen:
+16 liter (volle pan) spoelwater naar 90?
+Aantal liters in kookpan:  23
+Aantal liters in gistvat  17 liter
+
+SG Waarden:
+SG na maishen:  1067
+SG na spoelen: 10..      23liter in de pan
+SG begin kook: 1040     (60 minuten).
+SG na 30 min koken: 10..
+SG na koken: 10  
+Begin SG: 1067  
+Eind SG:  1010
+EBC  13
+ABV% 7.5  %
+
+Botteldatum:   29-05-2025
+15 liter
+48 x 33CL
+
+CH?TEAU PILSEN 2RS 3.0-4.0 EBC	02.720 kg
+CH?TEAU WHEAT BLANC? Max. 5.5 EBC	0.448 kg
+CH?TEAU SPELT MALT 3-7 EBC	0.912 kg       rogge gebruikt
+CH?TEAU OAT MALT Max. 5 EBC	0.448 kg
+Hop
+PERLE (DE) Pellets T90 (5KG)	0.011 kg
+CASCADE (FR) Hauts-de-France Pellets T90 (5kg)	0.016 kg
+ARAMIS (FR) Pellets T90 (5KG)	0.010 kg      vervangen door Tettnang
+SAAZ (CZ) Pellets T90 (5KG)	0.019 kg
+Gist
+SAFALE BE-256 (100G)	0.011 kg
+
+Origineel maishschema:
+Maisch-in op 63°C
+Rust 45min op 63°C
+Verhoog tot 72°C met 1°C/min
+Rust 20min op 72°C en doe de Jodiumtest
+Verhoog tot 78°C met 1°C/min
+Rust 2min op 78°C om uit te maischen
+
+Als het maischen klaar is, filtreer en spoel met water van 78°C
+STAP 2: KOKEN
+Kook gedurende 75min.
+Hop toevoeging 1: Na 15min voeg Perle toe.
+Hop toevoeging 2: Na 65min voeg Cascade, Saaz en Aramis toe.
+Whirlpool om de draft e verwijderen
+
+STAP 3: FERMENTATIE en RIJPING
+Koel het wort af tot 22°C en voeg de gist toe.
+Vergisting bij 22°C gedurende 2 dagen, daarna verhogen tot 25°C. Zodra de fermentatie is voltooid (FG bereikt en smaken verwijderd - ongeveer 7 dagen), verlaagt u de temperatuur tot 8 ° C en rust u 1 dag en verwijdert u vervolgens de gist. Verlaag de temperatuur tot 12°C en rust 2 dagen. Verlaag de temperatuur tot 2°C en rust 7 dagen.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>1.1E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>1.6E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Aramis</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>1E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>1.9E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.72</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Wheat - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Spelt Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.912</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Oat Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.448</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>60.58770069675856</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale BE-256</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Orange or Lemon peel</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Blond Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

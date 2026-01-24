@@ -1,0 +1,164 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Muifel 1357 dubbel (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>23</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Gewenst begin SG 1072
+Gewenst eind SG 1012
+Alcohol:  8,5%
+Kleur: 53 EBC
+IBU:  19
+
+Moutstort:
+Pilsmout Holland malt  3EBC 79%
+Special -B Dingemans 300EBC  9%
+Mrroost Dingemans  900EBC  1%
+Kristalsuiker                         11%
+
+
+
+Eventueel aanzuren water met bijvoorbeeld melkzuur.
+Maish PH: 5,4
+Koken PH: 5,2
+Spoelen PH: 5,6 
+
+
+10.8 liter maishwater 
+Spoelen tot 23 liter tot begin SG1072
+Aantal liters:  
+-------------------------------------------------------------
+25-02-2022
+
+SG na maishen:  1069
+SG na spoelen: 1038 na 8,5 liter gespoeld temperatuur na spoelen 59°C  15 liter in kookpan.
+SG na Suiker: 396gr  1054 na 400 gram is totaal 796 gram 1072
+SG na koken: 1076
+Begin SG: 1080
+Eind SG:  1020
+ABV%  7,9%
+
+13 liter a 0,5 gram koriander is 6,5 gram gemalen toegevoegd in kleine theezak.
+
+10,8 liter maishwater opgewarmd naar 77°C kwam na stort precies uit op 69°C 
+Na 45 minuten 3 minuten opgewarmd vlam aan.
+In 17 liter pan 16 liter spoelwater aangemaakt en opgewarmd naar 90°C in 39 minuten.
+
+Maishwater:  10,8 liter
+Spoelwater 8,5 liter
+796 gram suiker   (is te veel  700 is beter).
+6,5 gram gemalen koriander.
+10 liter op gistvat
+Begin SG 1080
+Eind SG 1020 na 21 dagen 
+-  ABV%  7,9%
+Botteldatum:   18-03-2022
+8 liter     64 gr bottelsuiker = 8 gr per liter
+26 x 30cl
+
+Goede kloon!
+
+--------------------------------------------------------------
+
+21-04-2023
+20 gram Centenial hop
+Begin SG 1082
+Eind SG 1013
+-  ABV%  9,4%
+17 EBC
+10 liter op gistvat.
+11-05-2023
+9 liter gebotteld
+75 gram suiker opgelost gekookt in wat water.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.844</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.324</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Mroost 900</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.036</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.396</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew T-58</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Coriander</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Dubbel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>25</IBU_MAX>
+      <COLOR_MIN>10</COLOR_MIN>
+      <COLOR_MAX>17</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,94 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Dunkelweizen (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beerserked (https://brewgr.com/!/Beerserked)</BREWER>
+    <BATCH_SIZE>13.5</BATCH_SIZE>
+    <BOIL_SIZE>19.1781</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+https://byo.com/bock/item/1964-dunkelweizen-style-profile
+Mill the grains and dough-in targeting a mash of around 1.5 quarts of water to 1 pound of grain (a liquor-to-grist ratio of about 3:1 by weight) and a temperature of 154 ?F (68 ?C). Hold the mash at 154 ?F (68 ?C) until enzymatic conversion is complete. Infuse the mash with near boiling water while stirring or with a recirculating mash system raise the temperature to mash out at 168 ?F (76 ?C). Sparge slowly with 170 ?F (77 ?C) water, collecting wort until the pre-boil kettle volume is around 6.5 gallons (24.4 L) and the gravity is 1.039 (9.7 ?P).
+
+The total wort boil time is 90 minutes, which helps reduce the S-methyl methionine (SMM) present in the lightly kilned pilsner malt and results in less dimethyl sulfide (DMS) in the finished beer. Add the bittering hops with 60 minutes remaining in the boil. I skip using kettle finings in this beer. Chill the wort rapidly to 62 ?F (17 ?C), let the break material settle, rack to the fermenter, pitch the yeast and aerate thoroughly. The proper pitch rate is 9 grams of properly rehydrated dry yeast, two packages of liquid yeast or one package of liquid yeast in a 1.5-liter starter.
+
+Ferment at 62 ?F (17 ?C) until the beer attenuates fully. With healthy yeast, fermentation should be complete in a week, but don't rush it. The cooler than average ale fermentation temperature can extend the time it takes for complete attenuation. Rack to a keg and force carbonate or rack to a bottling bucket, add priming sugar, and bottle. Target a carbonation level of 2.5 to 3 volumes.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0149635</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.9412</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.0677</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich III - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.178</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafa II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0526</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>430</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Weihenstephan Weizen 3068</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Dunkles Weissbier</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>10</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Wheat</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.056</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>10</IBU_MIN>
+      <IBU_MAX>18</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>23</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

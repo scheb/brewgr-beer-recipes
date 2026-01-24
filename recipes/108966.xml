@@ -1,0 +1,187 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Rackarns IPA - Pärlan (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Stefan69 (https://brewgr.com/!/Stefan69)</BREWER>
+    <BATCH_SIZE>24</BATCH_SIZE>
+    <BOIL_SIZE>29</BOIL_SIZE>
+    <BOIL_TIME>45</BOIL_TIME>
+    <EFFICIENCY>83</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Malt:
+Biscuit: lätt rostad maltsort. Bidrar med en något kakig eller kexig smak i kombination med en viss nötighet och lättrostade toner.
+Crystal 60L: karamelligt söt smak.
+
+Humle, arom:
+Phoenix: Bittergiva (ger ingen arom).
+Perle: Lite mint, tall och något kryddig.
+Citra: Citrus, passionsfrukt, tropisk frukt, grapefrukt och lime
+
+BREWING
+Equipment: Bulldog Master Brewer &amp; sparger
+SET 1: 67 C, 10 minutes (mash in), 2200W
+SET 2: 67 C, 50 minutes (mashing), 1800W
+SET 3: 76 C, 10 minutes (mash out), 2200W
+SET 4: 95 C, 15 minutes, (sparging), 2200W, 16 liters slowly 15-20 min up to 29 l of wort.
+OBS!! Close the inlet at the bottom before sparging!
+SET (1) 6: 105 C, 45 min (Rolling boil)
+SET separate alarm for total boil time, hops and yeast nutricient.
+
+INSTRUCTIONS
+The hops in the boil will be added in a hop spider (removed before whirlpool).
+OBS! Add 1/2 teaspoon of yeast nutricient at 15 minutes. SET SEPERATE ALARM!
+At flameout, take out the hop spider, put in the chillingspiral and keep pumping/circulating the wort slowly and let it chill down to 85 C. At 85 C - stop the pump, make a whirlpool and pitch in the zero hops.
+Let it steep for 10 minutes before starting the chilling.
+Chill down to 21 C and start racking over the wort to a sanitized bucket.
+Keep the chilling spiral in during the racking.
+
+DRY HOP
+After the major fermentation is done and bubbles is down at 2 BPM (2 bubble per minute) pitch in the dry hops. Let it stay in for 4-5 days intil fermentation is completed.
+
+BOTTLING DAY
+Sanitize a new bucket. Make a sugar syrup for priming. Measure FG !!
+Fill the new bucket with CO2.
+Pitch in the sugar syrup in the new bucket and start racking over the beer, making sure it mixes well with the sugar syrup (stir very slowly with a sanitized ladle (slev) without risking any oxygen entering the beer or dirt falls into the bucket (dont lean over the bucket and be sure your hand and arm are cleaned).
+Start bottling.
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Phoenix </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.6</ALPHA>
+        <AMOUNT>0.01</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.2</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.9</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.2</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.2</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>5760</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice shells</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>65</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>78</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

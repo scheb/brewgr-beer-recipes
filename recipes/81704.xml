@@ -1,0 +1,120 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Confinee - session ipa (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>AdriBrew (https://brewgr.com/!/AdriBrew)</BREWER>
+    <BATCH_SIZE>45</BATCH_SIZE>
+    <BOIL_SIZE>59.9999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>57.999999999999993</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+le mash a ete fait a 61deg. en decoction dans le fut bleu de 60L. j'avais 14kg de grain a 15deg dans le calcul.    
+dans le calcul d'eau de sparge water, j'avais mis 2deg de perte au transvasement. J'etait 4deg sous la cible donc mettre 6deg de perte la prochaine fois (ca ferait 79deg, soit pile la limite psychologique sous les 80deg...)
+Le rendement d'extraction est faible (58pourc!!!_apres coup, je me rend compte que le grain est pas assez moulu) je n'avais remue que 2 fois. Mettre une grille complete au dessus des grilles pour maintenir toutes les grilles ensemble plus efficacement pour simplifier la patouille. mettre en place un systeme d'arrosage plus simple pour pouvoir faire une meilleure decoction. 
+Sinon le process est assez efficace en temps, avec la gamelle en alu qui chauffe de l'eau de rincage
+ tout le houblon a ete mis en chaussettes qui commencent a etre fatiguees d'ailleurs
+35minutes apres ebullition, gros essorage des chaussettes a la main pour bien tout extraire. Journee venteuse, refroidit la biere en moins de 45 minutes apres.
+le brassin 1 contient beaucoup moins de 'hot beak material' et n'a pas ete filtre avec le petit filtre, donc moins oxyde a chaud. sinon ils sont parfaitement identique. Le brassin 2 a ete semi filtre, j'ai fait plusieurs whirpool. Clairement plus oxydee. j'ai jete 0.25l de fond de fut infiltrable 
+
+ le brassin 1 etait meme a 16def pour l'ensemencement. le 2 etait a 19deg, il a commence a buller 8h plus tard. (le second bullait le lendemain matin) refroidissent dans le grand fut de 200L dans l'eau de vaisselle. tres efficace.
+premier matin, odeur houblon, aprem odeur banane, surlendemain plus odeur.
+H 40: les fermenteurs ne bullent quasi plus. 2: 1020 1: 1020
+1 plus amère plus fleuri un peu de terre résine. Beau nez plus riche que 2. Moins oxyde. 
+ 2: amere mais pas trop fleurie, pas trop de nez, robe blonde trouble.
+a j7:  gravity 1016
+mise en bouteille de 2 le 11/04 de 1 le 12/04 fg:1014, sucre 6.5g/l  FV:45L
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.5</ALPHA>
+        <AMOUNT>0.08</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.5</ALPHA>
+        <AMOUNT>0.42</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.1</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>11.8</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Wheat - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Munich - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>38</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrov jack us west coast yeast m44</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>74</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

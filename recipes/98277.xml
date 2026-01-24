@@ -1,0 +1,80 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>GINGER BEER (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>TyrievTV (https://brewgr.com/!/TyrievTV)</BREWER>
+    <BATCH_SIZE>4</BATCH_SIZE>
+    <BOIL_SIZE>4</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+4 liter brew
+70-80 gram grated ginger
+1 chopped chili
+1 grated lemon peel
+850 g sugar
+
+
+- Hydrate yeast
+- Put grated ginger, chopped chili, lemon peel, sugar and 1/4 water in a pot, and boil for 2 minutes and take off heat, let cool to room temp.
+- Fill 1/4 of water into carboy. Then strain cooked ginger etc. into carboy and squeeze
+- Put yeast in
+- Shake the carboy to aerate
+- Fill up with water
+- Shake a little more
+- Take O.G. reading
+- Ferment until reached target sweetness.
+- Rack off lees to another vessel - degas for a bit
+- Take F.G.
+- Add 30 grams of sugar to the vessel of 4 liter brew and stir it in 
+- Bottle the ginger beer
+- Let sit for 3-5 days - then check the "pop".
+- When enough carbonation - pasteurize in a big kettle at 85 C for 10 minutes.
+- Let sit to cool to room temp.
+- Put in fridge.
+- Done.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.85</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Ginger</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Orange or Lemon peel</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

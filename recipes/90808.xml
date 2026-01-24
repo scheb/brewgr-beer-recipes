@@ -1,0 +1,120 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>017-M - 018-M HELLES - CASSELFORNIA HELL - WEDDING BREW (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>schubbi (https://brewgr.com/!/schubbi)</BREWER>
+    <BATCH_SIZE>44</BATCH_SIZE>
+    <BOIL_SIZE>55</BOIL_SIZE>
+    <BOIL_TIME>80</BOIL_TIME>
+    <EFFICIENCY>74</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Amarillo (Ersatz für Aramis)
+Amarillo ist eine Sorte der Virgil Gamache Farms in den USA. Genaueres über die Abstammung ist nicht bekannt. Im Vergleich mit den anderen Sorten ist das Aroma- und Geschmackspotential von Amariollo eher sanfter und lieblicher. Der Aromaschwerpunkt liegt hier auf süssen Früchten wie Aprikose, Pfirsich und Honigmelone abgerundet mit moderaten holzigen und würzigen Aromen. Auch Zitrusaromen sind von Bedeutung dominieren aber nicht den Gesamteindruck.
+Bei dieser Zuchtsorte stehen fruchtig kräftige Aromen von Aprikose, Pfirsich, Banane und Honigmelone im Mittelpunkt und verleihen ihr einen einzigartigen süßlichen Geschmack. Durch säuerliche Zitrusnoten von Grapefruit und Limette entsteht eine reizvolle Symbiose und rundet den Geschmack ab.
+
+Cluster 
+Cluster ist die ?lteste in den USA angebaute Hopfensorte. Ihre Namensgebung k?nnte mit der geb?ndelten Anordung der Fruchtst?nde zusammenh?ngen.
+Rohhopfen
+Erinnert an s??e Fr?chte wie Honigmelone, Banane und Aprikose mit roten Beeren und w?rzigen Noten.
+Kaltauszug*
+Im Vordergrund ein blumiger Charakter, gepaart mit Noten von Zitrus und Tee.
+
+
+Ein?mai?schen bei 63?C.
+45 Minu?ten Rast bei 62 ?C.
+30 Minu?ten Rast bei 71?C.
+10 Minu?ten Rast bei 78?C.
+Abmai?schen wenn Jod?nor?mal
+
+Hefe bei unter 18?C
+
+Nachguss: 9/11 L
+
+Lagerung mindestens 6 Wochen
+
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Cluster </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>50</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cluster </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.3</ALPHA>
+        <AMOUNT>0.013</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.4</ALPHA>
+        <AMOUNT>0.013</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.4</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs San Francisco Lager WLP810</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>68</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Munich Helles</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>04</CATEGORY_NUMBER>
+      <STYLE_LETTER>4A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.048</OG_MAX>
+      <FG_MIN>1.006</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>16</IBU_MIN>
+      <IBU_MAX>22</IBU_MAX>
+      <COLOR_MIN>3</COLOR_MIN>
+      <COLOR_MAX>5</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

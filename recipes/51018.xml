@@ -1,0 +1,41 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Honey Beer 4-4-18 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 115199 (https://brewgr.com/!/Brewer 115199)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>22.712470703999998</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>84</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+4 gal. water to 160 degrees. Add 1 gal. honey. Add 2.25 cold water. Chilled. OG 1.070. 2 packages of yeast. 2 tbs of Yeast Nutrient. Few drops of anti-foam. Needs to ferment for 1 month. Once ready. Then, age with oat chips and a tiny little bit of honey for 3 weeks.Taste great! You have to love honey beer. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.6699</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>90.88155104513784</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>fleischmann yeast (2 packets per 5 gal)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>69</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,79 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Catharina sour goiaba e maracuj (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Shamaluk (https://brewgr.com/!/Shamaluk)</BREWER>
+    <BATCH_SIZE>27.9999338838912</BATCH_SIZE>
+    <BOIL_SIZE>32.1199760695968</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>10</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Malte Pilsen</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.2000008416</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Malte ?cido</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1999887128</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>16</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Malte Carapils</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3999774256</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Fruit - Guava</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.4999833848000002</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>12.983078720733976</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Fruit - Passion fruit</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3999774256</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>12.983078720733976</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Malte de trigo</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.9999778464</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Safale American</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

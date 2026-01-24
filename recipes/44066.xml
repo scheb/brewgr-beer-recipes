@@ -1,0 +1,86 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>MTF - Berliner Weisse SNOB (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Betttehalfproduction (https://brewgr.com/!/Betttehalfproduction)</BREWER>
+    <BATCH_SIZE>15</BATCH_SIZE>
+    <BOIL_SIZE>18.0283</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>73</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+1.  1-2 days before brewing make a 1 liter starter of 1.040 wort, and add your vial of WLP644. Let it sit at room temperature until use. Also make 1 liter of 1.040 wort, and pour OYL-605 into the starter. Incubate 24-48 hours at room temperature to increase the cell count.
+
+2. Mash in at 145°f for 60 minutes; if hops have to be used, then make sure to add the hops to the mash.
+
+3. Sparge as normal.
+
+4. Bring the wort to a boil and then turn the heat off (no need to boil for more than a couple of minutes).
+
+5. Adjust PH ~4.2 to limit growth Clostridium butyricum and other potential off-flavor bacteria. Not necessary, but this is a best practice suggestion. See How to Pre-Acidify for instructions.
+    
+6. Chill the wort down to 95°f, and transfer to a CO2 purged carboy or keg. Add the 1 liter of OYL-605 Lactobacillus Blend starter. Allow it to sour for 24 hours. No external heating is required.
+    
+7. After the souring phase, chill the soured wort down to ~70°F and pitch WLP644 Trois (boiling to kill the Lactobacillus before adding the WLP644 Trois is optional; see kettle souring). You can aerate if you feel necessary. After 2 weeks a stable gravity should be reached.
+    
+8. Rack or transfer off as normal to bottles or a keg.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Floor-Malted Bohemian Wheat - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.674</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Floor-Malted Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.5727</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Omega Yeast Labs OYL-605</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>WLP644 Sacc Trois</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>88</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Berliner Weisse</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>23</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.028</OG_MIN>
+      <OG_MAX>1.032</OG_MAX>
+      <FG_MIN>1.003</FG_MIN>
+      <FG_MAX>1.006</FG_MAX>
+      <IBU_MIN>3</IBU_MIN>
+      <IBU_MAX>8</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>3</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

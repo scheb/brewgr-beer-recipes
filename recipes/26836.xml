@@ -1,0 +1,72 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Graff I (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Whitworth-Brewco (https://brewgr.com/!/Whitworth-Brewco)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>17.034353027999998</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>64</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+English inspired Graf (beer brewed with apples OR cider brewed with malt). BIAB. A Graff basically has no rules or standards. Some go for a cider that is malted, others for a sweet/tart apple beer. I've seen pale ale and even stout recipes with apples as well. I chose to go with English malt and yeast, and apple juice for its clarity as opposed to hazy cider. Recipe is brewed with maris otter, and honey malt. Pitch with English yeast. In primary, add 2 gallons of apple juice/cider to make 5 gallons. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey Malt - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>25</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Apple juice - 1 gallon</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.793786</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>108.19232267278314</YIELD>
+        <COLOR>5</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London Ale III 1318</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Specialty Cider/Perry</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>C2</CATEGORY_NUMBER>
+      <STYLE_LETTER>F</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Cider</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

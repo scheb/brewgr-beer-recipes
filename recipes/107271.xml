@@ -1,0 +1,197 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>B Sunsplit IPA Clone 11.85 gal (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 113956 (https://brewgr.com/!/Brewer 113956)</BREWER>
+    <BATCH_SIZE>44.8571296404</BATCH_SIZE>
+    <BOIL_SIZE>48.642541424399994</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Mash Volume: 34.63 L
+HLT Temp: 169 F
+
+Tap: pH 7.6 (city water alkaline 8 ph)
+Mash: pH 6.2 (after 10 ml H3P04 phosphoric acid)
+Calcium Sulphate (drier)
+High PH adds harshness / tannins
+HLT Mash Water treatment
+10 ml Phosphoric acid
+10 g Calcium Sulphate to bring ph down from 7.4 - 6.2
+HLT sparge water treatment
+6 ml Phosphoric acid (topped up to 2/3rds)
+Mash
+Mash In: 156 F
+Mash End: 148
+Vorlof / Mash off: 174 F - 
+Raise temp to 160 F top, bottom 168 F
+Scarification / breaks ends of long sugar molecules
+Initial Runnings: 4.88 gal / 18 L
+
+Sparge
+Sparge (2/3rds Keg): 8.95 g / 33.8 L
+Add 5 g  g Calcium Sulphate to HLT to adjust ph on additional water
+Calcium Chloride (softer)
+Enhances flavour
+Yeast Nutrient
+ 
+Take brix of initial runnings
+OG: 19 brix x 4 = 1,076
+Sparge
+
+Start: 2:10 pm
+End: 3:10 pm
+Check brix - initial gravity: 12 brix x 4 =1,048
+Target OG: 1,062
+
+The boil doesn't start until boil down liquid until reach target OG: 1,062
+Start (14 brix x 4 = 1,056 specific gravity)
+
+Boil
+Start: 2:47 pm
+Stop: 3:47 pm
+Treatment / hops
+10 g calcium chloride - last 15 minutes
+1st hop addition @ knockoff
+2nd hop addition @ 170 F (actual: 120 F)
+Once yeast added, can't use Brix Refractometer to measure sugar content / specific gravity
+
+Yeast: 
+Durham British Ale yeast
+Don't use Foggy London (ginger)
+
+Yeast pitch 60F / 5:15 pm
+Can pitch 80 F or cooler
+
+Dry hopping
+4 days - gravity reading 1016 dry hop addition (don't rack)
+3 days 0 Cold crash
+3 days - keg
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.113398</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra Cryo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.5</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra Cryo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>25</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>7200</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.113398</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>9.772866436</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.721552</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Acidulated Malt - DE
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1954527928</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>58.4238542433029</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Foggy London Ale</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Whirlfloc (10 mins)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

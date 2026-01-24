@@ -1,0 +1,51 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Honey Whiskey 1.0 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>3.15</BATCH_SIZE>
+    <BOIL_SIZE>3.15</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>90</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+700ml honey
+3x 800ml water bottles
+1/4 tsp HotHead Kveik Yeast
+5/15, OG: 1.093
+
+OR
+
+4x 800ml water bottles
+2 lbs DME
+OG: 1.092
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Omega Yeast Labs 057 HotHead Kveik Ale Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

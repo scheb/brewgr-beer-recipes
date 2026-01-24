@@ -1,0 +1,86 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>German Pilsner (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>jgdx4dad (https://brewgr.com/!/jgdx4dad)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>11.356235351999999</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+German Pilsner Extract Recipe:
+
+Polka Dot Pilsner, from Radical Brewing by Randy Mosher 
+(5-gallon batch)
+
+Specs 
+OG: 1.046
+FG: 1.012
+ABV: 4.4%
+IBUs: 40
+SRM: 4
+
+Ingredients
+5.5 lbs. light dry malt extract (DME)
+2.5 oz. Saaz hops at :60 (7.5 AAUs)
+2.5 oz Saaz hops at :15 (7.5 AAUs)
+1 oz. Saaz hops at flameout (3 AAUs)
+Wyeast 2278: Czech Pilsner Yeast
+
+Directions
+Mix DME with 3 gallons of hot water and bring to a boil. Boil for 60 minutes, adding hops according to schedule. Whirlpool, chill wort, and transfer to a sanitized fermenter. Add enough pre-boiled, pre-chilled water to make five gallons. Mix well and pitch yeast. Ferment at 50°F for 10-14 days. When most of the fermentation activity has stopped, transfer to a secondary fermenter. Lager at 35-40°F for 6-8 weeks. Bottle or keg for 2.5 vols. CO2.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.07087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.07087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Dry Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.4947559999999998</AMOUNT>
+        <TYPE>Dry Extract</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>8</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Czech Pils 2278</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,84 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Dark Mild Ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>tomday8 (https://brewgr.com/!/tomday8)</BREWER>
+    <BATCH_SIZE>19</BATCH_SIZE>
+    <BOIL_SIZE>24.5</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Step by Step
+Mill the grains and dough-in targeting a mash of around 1.5 quarts of water to 1 pound of grain (a liquor-to-grist ratio of about 3:1 by weight) and a temperature of 154 ?F (68 ?C). Hold the mash at 154 ?F (68 ?C) until enzymatic conversion is complete. Infuse the mash with near boiling water while stirring or with a recirculating mash system raise the temperature to mash out at 168 ?F (76 ?C). Sparge slowly with 170 ?F (77 ?C) water, collecting wort until the pre-boil kettle volume is around 5.9 gallons (22.3 L) and the gravity is 1.030 (7.6 ?P).
+
+Once the wort is boiling, add the bittering hops. The total wort boil time is 1 hour after adding the bittering hops. During that time add the Irish moss or other kettle finings with 15 minutes left in the boil. Chill the wort to 67 ?F (19 ?C) and aerate thoroughly. The proper pitch rate is 6 grams of properly rehydrated dry yeast or 1 package of liquid yeast.
+
+Ferment around 67 ?F (19 ?C) until the yeast drops clear. With healthy yeast, fermentation should be complete in a week or less. Allow the lees to settle and the brew to mature without pressure for another two days after fermentation appears finished. Rack to a keg and force carbonate or rack to a bottling bucket, add priming sugar, and bottle. Target a carbonation level of 1 to 2 volumes depending on your packaging. Serve at 50 to 55 ?F (10 to 13 ?C).
+
+NOTE: Below measurements are marked as lb, but are actually kg - Pale malt is 2.83kg...
+
+NOTE: This BG:GU of 0.42 is IBU 17.
+
+NOTE: Yeast pitch should be 6g.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.83</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.142</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 140L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.142</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>140</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black Patent Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>200</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs English Ale WLP002</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

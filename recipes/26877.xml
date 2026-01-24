@@ -1,0 +1,106 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>NB White House Honey Porter Extract minus 0.5 oz. Nugget and 2 min. Hallertau (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Shawn3997 (https://brewgr.com/!/Shawn3997)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>9.46352946</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>35</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Measured 1.060 after shaking.  Tasted pretty good - nice balance of hops to malt and good darker tones.  Pitched at about 80F.  Put in bag with 62F Caribou Slobber, was 74F and percolating already about 2 hrs. later. 
+
+10/22/2016:  Has a weird taste that is either chocolate malt or LME.  I'm guessing LME since the first Caribou Slobber I brewed turned out great.  BUT, that was after aging a few months.  Tastes like this brew ALSO needs more hops.  Under 20 IBU is WAY TOO LITTLE HOPS!  Go for mid 20's to 30's, at least for the bittering hops.  It's desperately needed for balance and complexity.  Better yet, stay around 0.5 BG:GU ratio.
+
+10/27/2016:  Starting to mellow out -- not too bad.  Might up the hops just a tiny bit.  Maybe go from 2 minutes Hallertau to 10 minutes.  S.G. measured at 1.004, which is crazy attenuation.  That makes ABV 7.3%!
+
+10/30/2016:  Still has a bit of the extract taste and needs a tiny bit more bittering hops.  Bump Hallertau to 15 minutes and do all-grain maybe?  Check all-grain Caribou Slobber first to see how the hops are working on it.  Remember hops will fade over time in the bottle.
+
+11/3/2016:  Getting smoother but needs more hops -- too sweet.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Nugget </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.6</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>2</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Cara 20L - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black Malt - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.170097</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>60.58770069675856</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.085275296</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>425</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Liquid Malt Extract - Light - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.8576296</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Danstar Nottingham</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

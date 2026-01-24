@@ -1,0 +1,84 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPL 1.0 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>13.248941244</BATCH_SIZE>
+    <BOIL_SIZE>14.19529419</BOIL_SIZE>
+    <BOIL_TIME>20</BOIL_TIME>
+    <EFFICIENCY>82</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Notes: trying higher mash temp, lower IBU, putting cryo hops in during end of boil instead of dry hop, back to Munich, doing a mini hop burst with the cryo going second for only 5 min to preserve as much of the delicate stuff. Smooth brew day. Pitch went fine. A little yeast on the top after sloshing around. By 9pm there was a 1" K and it was chugging! Much slowed by the 8th. Still inching along on the 9th, temp has stayed at 67. Lower attenuation again. Tastes fruity but a little sweet at dry hop, def clean and lager-y. Swirled on the 11th morning. Tastes awesome at kegging, slightly sweet, nice yeast presence and some hop character. 
+
+OG/pH: 10.3/5.08 (mash pH) 
+FG/pH: 6.0/4.31
+
+Pitch: 1/5 9a
+Temp: 1/8 9a
+DH: 1/10 9a
+Keg: 1/11 9p (30psi)
+
+Review: Cloudy dark yellow. Ripe mango, honeydew, and a hint of apple. Balanced, creamy, Munich toast mid-palate, lager-y yeast in the background, crisp to drying finish. Good, but not dialed yet. 
+</NOTES>
+    <IBU_METHOD>Rager</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade (cryo)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>20</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Galaxy</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.2</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>68</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,134 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>WIPA Wittja IPA (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Stefan69 (https://brewgr.com/!/Stefan69)</BREWER>
+    <BATCH_SIZE>22</BATCH_SIZE>
+    <BOIL_SIZE>28</BOIL_SIZE>
+    <BOIL_TIME>80</BOIL_TIME>
+    <EFFICIENCY>85</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+1. Heat 20 l water to 67 C.
+2. Follow the mash-steps
+3. Boil for 60 min without hops. Then add hops according to scheme.
+4. When timer is at 15 minutes, add Irish Moss and 1/2 tsp of yeast nutritient.
+5. The 0-hops goes in just before chilling or at whirlpool.
+6. Chill the wort rapidly down to 20 C
+7. Measure and note the OG
+
+Note 1. We have cut down the boil time to 60 min (instead of 80) in recent batches without any loss of quality.
+Note 2. Start racking over the wort when temp is chilled to 38 C and keep chilling when racking to save time.
+Note 3. The yeast can be put in when wort temp is below 37 C.
+Note 4. Be sure of oxygenize solution before fermentation.
+
+Next batch: Test to lower total amount to 150g Citra and 150g Cascade, and reduce boil-time to 40 min.
+
+We have added 50g of Amarillo as a dry-hop in some batches 5 days prior to racking/bottling-day with great result. This Beer is labeled WIPA Amarillo.
+
+
+History facts: 
+This was the very first beer we made. Brewed in may 2017 at Wittja Brygghus. 
+In original recipe we had 4 mash steps (1:st Mash-in at 42(?) C for X minutes, 2:nd at 62(?)C for X minutes, 3:rd  67(?) C for X minutes and 4:th mash-out at 78 C for X minutes), but two steps has been omitted in later revisions of the recipe to simplify, gain a higher OG without added sugar in boil, and save time. In original batch we also added 6ml of lacto acid in wort when temp 30 C to lower the PH, which we no longer do since our water/wort reaches acceptable PH without it (5,2-5,5).  Originally the recipe is a clone of Drakens IPA.
+An amount of 100g of suger was added to the boil in 1:st original batch to raise the OG to 1055. But you should be able to get OG up to 1060 without added sugar and an FG of 1014-1016.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.04</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.04</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.08</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.04</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.04</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.08</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Biscuit Malt - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.24</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>23</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,108 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA 1.1 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>13.248941244</BATCH_SIZE>
+    <BOIL_SIZE>6.624470622</BOIL_SIZE>
+    <BOIL_TIME>20</BOIL_TIME>
+    <EFFICIENCY>62</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Notes: More complex grain bill, longer boil, hops in boil longer, higher mash temp, first keg hop, first partial boil, no extra chill, changes to NW water profile. 
+
+Partial Boil Process
+1. Mash with 2 gallons of water, and 1g Gyps, 1g Eps, 1g CaCl (predicted pH 5.37)
+2. Bring to a boil, add hops in proper time and add 2g Gyps, 1g Eps, 1g CaCl
+3. After boil check gravity 20-21 (1.086) and add 2 gallons of cold water 
+4. That should result in 9-9.5 (1.037), and 3.5 gallons 
+
+Strike temp was 162, dropped to 155 at dough in. Low efficiency, must be slower when it's thicker. Pre-boil Brix was 14.9. Had to strain bag to get to 1.75 gallons. Definitely lower efficiency overall by a lot. Transfer and pitch went fine. Wort is very clear and darker than expected, with almost no trub in the fermenter. The water must have created significant cold break. 48hr in and it's got a big K. 1.009 (3.8) at dry hop, big hop character, maybe most ever at this stage. Dry hops floating on top. Shook on 1/28 and everything dropped. Tastes amazing. Did 1 day Keg hop, seemed to muddy the flavors. Also may be over carbonated and has a slight metallic flavor. Some bitterness that's harsh about 4 days in, seems overhopped too. Keg hop was a fail, at least with the cryo. The Centennial and Ekuanot are solid together but the Citra messed it up. Metallic note faded with lower carb and time. Took about two weeks. 
+
+OG/pH: 17.8 (pre-water), 7.4 (post-water) / 5.33 (mash and post-water) 
+FG/pH: 
+
+Pitch: 1/22 9p
+Temp: 1/26 9p
+DH: 1/27 9p
+Keg: 1/29 9p
+
+Review: Clear straw. Moderate nose, with pine, cantaloupe, navel orange, and a dank note. Light body, pretty dry and bitter on the finish. Not great, but fine once it conditioned. 
+</NOTES>
+    <IBU_METHOD>Rager</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Ekuanot</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra (cryo)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.474174</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 15 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>15</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

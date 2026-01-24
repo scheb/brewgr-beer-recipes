@@ -1,0 +1,155 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Tripel 256 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Tripel 20 liter.
+
+Moutstort:           6 kilo Pilsmout 3 ebc
+Suikerstort:         650 gram witte kristalsuiker
+
+
+Maischwater: 17 liter
+Spoelwater:   16 liter
+
+Maischschema: Temp 55-63-73-78 graden Celsius
+                       Tijd     10-45-30-5  minuten
+
+Gist:                FERMENTIS SAFBREW ABBAYE BE-256 11gram droog op het wort gestrooid.
+Vergisting:       7 dagen op 20 graden in gistemmer na overhevelen en 14 dagen op 15 graden.
+Kooktijd:         90 minuten
+
+Gewenst Start sg:         1076
+Gewenst Eind sg:          1009
+Beoogd Alc 8.9%
+
+Gebotteld met 8 gram/liter kristalsuiker.
+
+-----------------------------------------------------------------------------------------------------------
+Brouwdatum:   30-05-2022
+
+20 gram Fuggels gebruikt ipv 20 gram East-Kent Goldings op 10 min.
+
+SG na maishen:  1080
+SG na spoelen: 1053 na 16 liter gespoeld.
+SG na Suiker : 1062    (1000 gram).
+SG na koken: 1072
+Begin SG: 1080
+Aantal liter op gistvat:  18
+Eind SG:  1010
+ABV% 9.3%
+EBC 10
+
+Bottel datum:   18-06-2022
+Aantal liters: 15,5
+120 gr bottelsuiker.
+Aantal 20cc:  1
+Aantal 50cc:  30
+Volgende keer wel lageren!
+---------------------------------------------------------
+
+Brouwdatum: 7 juli 2022.
+
+69 graden 1 uur
+Gespoeld met 16 liter 90 graden
+
+BSG na maishen:  1075
+SG na spoelen: 1050 na 16 liter gespoeld.
+SG na Suiker : 1065  (1000 gram).
+SG na koken: 1065
+Begin SG: 1080
+Aantal liter op gistvat:  15
+Na 9 dagen gelagerd SG 1017
+Eind SG:  1015
+ABV     8.7 %
+EBC  10
+
+Bottel datum:   31-07-2022
+Aantal liters: 13
+104 gr bottelsuiker = 8gr p/l
+Aantal 20cc:  2
+Aantal 50cc:  24
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.024</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>0.024</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.65</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safbrew Abbaye</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>82</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Tripel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>4.5</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

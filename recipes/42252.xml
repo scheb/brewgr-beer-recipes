@@ -1,0 +1,72 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Quarter Chub V2 with Mosaic (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DasKorn (https://brewgr.com/!/DasKorn)</BREWER>
+    <BATCH_SIZE>3.785411784</BATCH_SIZE>
+    <BOIL_SIZE>6.0566588544</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brewed Quarter Chub V2 w/ Mosaic at 1 gallon AND QChub V2 Mosaic/Galaxy together using the same mash.  The following info for mash is the same for both recipes. Everything went very well, boiled at different times but accounted for that in the additions of hops.  Got a good hot break and cold break.  Vigorous boil in both kettles.  Didn't get too drunk either (bonus).  Used two sinks for cooling with extra ice and worked out very well.  Probably took about 20 mins to cool, swirled to mix the heat within wort, and let sit for 15 mins to let cold break crap fall out.  Made sure to sanitize everything because I wasn't that drunk this time.  I am a bit now though, but that's OK.  Probably should get large rubber bands for the 1 gallon carboys to avoid taping the paper towel to the fermenter and having it fall off.  Used duct tape this time and the condensation caused it to fall off after only a few minutes.
+
+Mashed at 153.8F and added 1/10 tsp of gypsum (to 1.5 gal strike water for 2 total gallons for Mosaic and Mosaic/Galaxy version)
+Ending mash temp: 151.3F
+Pre boil OG: 1.028
+After Boil OG: 1.050
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.004252425</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.00283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.0056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Vienna - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast American Ale 1056</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

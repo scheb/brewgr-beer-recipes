@@ -1,0 +1,93 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>The HEAD (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DLogue5050 (https://brewgr.com/!/DLogue5050)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+STEP BY STEP?Mash the grains at 153?F (67?C). Mash out, vorlauf, and then sparge at 170?F (77?C). Collect at least 6.5 gallons (25 L) of wort. Boil for 60 minutes, adding the hops as instructed. After the boil is complete, begin a whirlpool in the kettle and let the knockout hops rest in the hot wort for at least 30 minutes before chilling. Chill the wort, pitch the yeast, and ferment at 68?F (20?C) for 1 week. After final gravity has been achieved, add a clarifying agent such as polyclar. Three days later, add your first set of dry hops to the primary fermenter. After 7 days, rack the beer off the dry hops and yeast cake into a keg or secondary fermenter. Purge with carbon dioxide if available. Add the second set of dry hops to the keg or secondary fermenter. After 5 days, add the priming sugar and bottle or keg.
+
+EXTRACT WITH GRAINS OPTION: 
+Substitute the British 2-row pale malt with 9.9 pounds (4.5 kg) light liquid malt extract and 1 pound (0.45 kg) extra light dried malt extract. Steep the crushed grains in 2 quarts (1.9 L) water for 20 minutes at 155?F (68?C). Rinse the grain with hot water and add water to achieve 6.5 gallons (25 L) in your kettle. Turn off the heat, add the malt extract to your kettle, and stir until fully dissolved. Turn the heat back on and boil for 60 minutes, adding the hops as instructed. After the boil is complete, begin a whirlpool in the kettle and let the knockout hops rest in the hot wort for at least 30 minutes before chilling. Follow the remaining portion of the all-grain recipe.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.113398</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.1417475</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6.8038799999999995</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraVienna - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>22</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Turbinado - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast London Ale III 1318</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,149 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>English Ale V1 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DaveRussell (https://brewgr.com/!/DaveRussell)</BREWER>
+    <BATCH_SIZE>17</BATCH_SIZE>
+    <BOIL_SIZE>23</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brew No.61      Rate: 0/10 Infection! Dry Hop?
+
+DETAILS
+
+88% Maris Otter
+8% Crystal medium  (Sweetness, Body)
+4% Amber (Dry, Biscuit, Toasty)
+
+35g East Kent 60  (Floral, Honey, Earthy, Subtle Spice, Citrus)
+15g Fuggles 30  (Earthy, Elightly Floral, Subtle Mint, Wood)
+15g East Kent 15
+15g Fuggles 5
+15g East Kent - Dry Hop 
+Total 95g Hops
+
+MASHED: 67ºC    -    BOIL: 90mins
+
+S-04 - 73% Attenuated 
+
+OG: 1054  FG: 1014  - ABV: 5%
+
+WATER: AMS, DWB
+
+
+Notes: 
+_90 mins boils. Traditional British practice for more depth and caramelisation. I did this. 
+_Will top up with water to keep ABV down, but doesn't affect the flavour. I toped up 3/4 litres.
+_Higher mash temp. Sweeter. As it creates less sugars for yeast. And mouthfeel better.
+
+_Amber. Dry, biscuity, mild coffee flavour, nice amber colour. Amber mostly unfermentable (20/30%) So adds sweetness. 
+_Crystal 150 malt. Sweet. Caramel, toffee, dark fruit, burnt sugar, light roast. Crystal is mostly unfermentable (10/20%) adds head retention. 
+
+_Did dry hop
+
+_Added DWB to grains. (DWB is a mixed mineral salt blend, typically containing things like: Calcium sulfate (gypsum) Calcium chloride Magnesium sulfate (Epsom salts) Sodium chloride Possibly baking soda or chalk. Its designed to replicate the famous Burton-on-Trent water profile, ideal for hoppy, English-style ales)
+
+Next time: Not sure about Amber. Tasted a bit too Dry, Biscuit, Toasty. Maybe 2% Amber. Also 95g of hops is a lot. Also it had a big fizz, maybe dry hop infection? Ok. It took a week but infection kicked in. Threw batch away. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>East Kent Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.035</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Fuggles</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>24480</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Crisp Maris Otter</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>5</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crisp Crystal 150</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.45</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>115</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Amber - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.25</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>30</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Best Bitter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>11</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.04</OG_MIN>
+      <OG_MAX>1.048</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.012</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>16</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

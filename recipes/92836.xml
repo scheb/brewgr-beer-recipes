@@ -1,0 +1,94 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Doppelbock - Maltonator (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Hopstead (https://brewgr.com/!/Hopstead)</BREWER>
+    <BATCH_SIZE>24</BATCH_SIZE>
+    <BOIL_SIZE>30</BOIL_SIZE>
+    <BOIL_TIME>120</BOIL_TIME>
+    <EFFICIENCY>82</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Bavarian lager yeast (White Labs 833 German Bock or Wyeast 2124 Bohemian Lager)- Try with Fermentis S23
+Option A:
+Mash at 68*C
+Option B:
+Dough in with 4 gallons (15.1 L) of 100* F (38* C) water and allow to rest for 1 hour. Infuse one gallon (3.8 L) of near-boiling water every 15 minutes (6 additions total), stirring thoroughly after each addition. Mash out at 172* F (78* C). Slowly run off the sweet wort, sparging as necessary, to collect 8 gallons (30.3 L). Boil hard for 2 hours. Let wort rest 30 minutes, then rack and chill to 4550? F (710? C). Oxygenate and pitch a large starter of yeast. Ferment for two weeks or until finished. Slowly chill to 28* F (2* C), then rack again. Lager at 35* F (2* C) for 18 weeks.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.2</ALPHA>
+        <AMOUNT>0.05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.2</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Munich Light - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.1428</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 15L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2857</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>15</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich Dark - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.8571</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>32</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager S-23</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Doppelbock</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>09</CATEGORY_NUMBER>
+      <STYLE_LETTER>9A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.072</OG_MIN>
+      <OG_MAX>1.112</OG_MAX>
+      <FG_MIN>1.016</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>16</IBU_MIN>
+      <IBU_MAX>26</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>25</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,134 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>EB Belgian Triple (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>CaptainJeff (https://brewgr.com/!/CaptainJeff)</BREWER>
+    <BATCH_SIZE>34.068706055999996</BATCH_SIZE>
+    <BOIL_SIZE>37.85411784</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>83</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+http://www.theelectricbrewery.com/forum/viewtopic.php?t=28755
+
+(Scale the following recipe to 75% to reduce 12 gal post boil to 9 gal post boil)
+
+Belgian Tripel
+
+Size: 12.0 US gal (post-boil @ 68F)
+Efficiency: 93% (lower due to the high gravity)
+Attenuation: 86%
+Calories: 275 kcal per 12.0 fl oz
+
+Original Gravity: 1.084 (1.075 - 1.085)
+Terminal Gravity: 1.012 (1.008 - 1.014)
+Color: 4.7 (4.5 - 7.0)
+Alcohol: 9.5% (7.5% - 9.5%)
+Bitterness: 36 (20.0 - 40.0)
+
+Ingredients:
+24.5 lb Belgian Pilsner Malt* (83.5%)
+7 oz lb Melanoidin Malt (1.5%)
+5.5 oz German Tettnanger Hops (4.0%) - added during boil, boiled 60 min [34.3 IBU]
+1 Whirlfloc Tablet (Irish moss) - added during boil, boiled 15 min
+1.0 oz Czech Saaz Hops (3.2%) - added during boil, boiled 10 min [2.0 IBU]
+4.4 lb Regular White Table Sugar/Sucrose (15.0%) - added during boil, boiled 10 min
+6 vials White Labs WLP-530 Abbey Ale liquid yeast (or an appropriate starter**)
+- OR -
+6 packs Wyeast 3787 Trappist High Gravity liquid yeast (or an appropriate starter**)
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.1169416875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.021262125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>8.334753</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Melanoidin Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.148778176</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cane Sugar
+ - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Abbey Ale WLP530</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>86</ATTENUATION>
+      </YEAST>
+      <YEAST>
+        <NAME>Wyeast Trappist High Gravity 3787</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>86</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Whirlfloc Tablet</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.5</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Belgian Tripel</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.085</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>40</IBU_MAX>
+      <COLOR_MIN>4.5</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

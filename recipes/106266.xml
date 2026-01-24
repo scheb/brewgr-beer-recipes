@@ -1,0 +1,76 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Time Machine Bock (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beerex (https://brewgr.com/!/Beerex)</BREWER>
+    <BATCH_SIZE>15.141647136</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>180</BOIL_TIME>
+    <EFFICIENCY>55.000000000000007</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Cleaning out my grain closet. Pale base malt purchased in 2014.  The night before brew day I soaked and roasted a 250g portion to medium darkness. 
+Brewday: Sparged in 10 minutes intervals from rectangular cooler with nylon mesh after initial soak 60 minutes at 150F. 6.5 Gallons wort collected. Very long boil in aluminum cauldron on underpowered banjo burner, on flame at 4:30pm, outdoors ambient temp 40F, rolling boil finally achieved around 6pm. Flame out 8:30pm.
+Leaf Tettnang grown on my farm, frozen in August, 28g at 75 minutes from flame out, 14g at 10 minutes. no wort chiller except for 30 degree air, poured between buckets for an hour, getting late, still at 80F, left to cool overnight. 
+Pitched prestarted yeast (50F) in 35F wort next morning at 8:30am, placed in room temp 45F in barn, primary fermentor plastic gamma sealed bucket with air lock 11/20/22.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Tettnang</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>75</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6.123492</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 40L - CA</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Dunkles Bock</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>06</CATEGORY_NUMBER>
+      <STYLE_LETTER>6C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.064</OG_MIN>
+      <OG_MAX>1.072</OG_MAX>
+      <FG_MIN>1.013</FG_MIN>
+      <FG_MAX>1.019</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>27</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

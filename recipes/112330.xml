@@ -1,0 +1,96 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Mead starter (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>0.49</BATCH_SIZE>
+    <BOIL_SIZE>1</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+=== Baker's Yeast Test ===
+
+50g honey (Doi Kham brand, plastic bottle, 190B for 770g, est 250B for 1kg)
+400ml water = SG: 1.042
+1/4 tsp baker's yeast
+pinch of yeast nutes
+
+1/3, OG: 1.042, 392g(???)
+1/7, SG: 1.020
+1/15, consumed
+
+Finished in plastic bottle. Fully clear.
+Taste Test: light, mild, very minor odd taste, overall not bad!
+Aged Test: slightly carbed, less of that odd taste
+
+=======
+
+1oz(weight) honey   1cup water = 1.035(???)
+
+1/7, 400g water, 50g honey, OG: 1.035
+
+1/7, 400g water, 90g honey, OG: 1.055
+1/8, SG: 1.045
+1/14, FG: 1.005
+
+========== #2: 1/14/24 ==========
+
+  400g water
+  100g honey
+  stir
+  starter wort
+1/14, OG: 1.060
+1/28, SG: 1.040
+
+========== #3:  ==========
+
+600g water (including starter wort with yeast), 150g honey, OG: 
+* 550g water
+* 150g honey
+* 50g water   starter wort
+
+========== #4:  ==========
+800ml bottle
+
+1/28, 500g water, 100g honey, OG: 1.052, voss starter
+1/28, 500g water, 100g honey, OG: 1.052, 2g bread yeast "perfect" brand, 2/6, FG: 1.002
+1/30, 500g water, 200g honey, OG: 1.095, No Yeast
+
+========== #4:  ==========
+6L bottle
+
+1/31, 2400g water (3x 800ml), 965g honey (1x 700ml bottle), OG: 1.090 (estimated)
+
+========== #5:  ==========
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.09</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Voss Kveik Ale Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

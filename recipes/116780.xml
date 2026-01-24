@@ -1,0 +1,130 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Fullers 1845 V2 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>DaveRussell (https://brewgr.com/!/DaveRussell)</BREWER>
+    <BATCH_SIZE>18</BATCH_SIZE>
+    <BOIL_SIZE>22</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>76</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brew No.57
+
+Rate: 5/10 
+
+ABV: 6.3%
+Yeast: WHC Old English
+Attenuation: 76  80%
+My attenuation: 69%
+Aroma: Neutral. Low ester
+Recommended IBU: 30  35 
+My IBU: 48
+
+Recipe: OG: 1065  FG: 1016 ABV: 6.4%
+Achieved: OG: 1068  FG: 1020 ABV: 6.3%
+
+Notes: .
+ Recipe said Wyeast London ESB 1968.
+ Did 30mins at 64ºC last 30 at 67ºC. Accident not intended.
+ Did 1 hour boil not 90mins as ABV was high.
+ Did 100g Chocolate, Crystal 150g as sold measures and I forgot to use less.
+ Way too much Amber? Feels like 3% Amber 7% Crystal. 1% choc
+
+
+Do again: 19% Amber was a way too large amount. Some porters do 10-15%. It was a nice strong Porter. Not a ESB. No real inclination to do again. 
+
+Try:
+
+86% Golden Promise malt
+5% Amber
+8% Dark Crystal
+1% choc. 
+
+90 min boil
+5% sugar. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>East Kent Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.07</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>54</TIME>
+      </HOP>
+      <HOP>
+        <NAME>East Kent Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Golden Promise Pale Ale</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.95</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>47.604621976024582</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Amber</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.26</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>95.209243952049164</YIELD>
+        <COLOR>15</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal Medium</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.15</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>14</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>119.01155494006146</YIELD>
+        <COLOR>45</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>WHC Lab Old English</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Strong Bitter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>11</CATEGORY_NUMBER>
+      <STYLE_LETTER>C</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.048</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.016</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>50</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>18</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

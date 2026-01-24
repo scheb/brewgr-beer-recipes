@@ -1,0 +1,139 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Bohemian Pilsner 23L (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Williamcory86 (https://brewgr.com/!/Williamcory86)</BREWER>
+    <BATCH_SIZE>23</BATCH_SIZE>
+    <BOIL_SIZE>24.61</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>82</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Pre-Brew Day Prep: 
+
+Flush GF and Chiller with water. Check its clean.
+Check I have all equipment ready to use
+Empty brew Fridge and Set to 9C
+
+Brew Day:
+
+Fill GF with 15.65L Water and Set to 62C
+Boil kettle for Yeast Starter - set 200ml aside to cool
+Empty Brew Fridge - Set to 9c
+
+MASH SCHEDULE; Mash in with 1.5 qt/lb at 145F (62C). Hold it for 20 min. Raise it to 158F (70C). Hold it for 30 min. Raise it to 168F (75C). Hold it for 10 min. 
+
+5.2-5.4 Mash pH
+
+Yeast x 2 Packs - Rehydrate once Mash is on (Don't let it sit for more than 1 hour). Boil water - set 200ml in jug to cool to 35-40C. Sprinkle yeast on top and leave for 15 mins covered. Then give it a swirl to mix it all together. Put in fridge to cool to pitching temperature (9c)
+
+Clarity Ferm - Pitch vial with yeast.
+
+Brulosophy Lager Method:
+Pitching Temp -9C - Attenuate to 50% (5 Days ish)
+Ramp Temp every 12 hours till it reaches 19C (Takes 10 Days roughly)
+5 Days at 0-1C (Slowly ramp it down -  Transfer to Secondary)
+
+Secondary FV - Yes, once lagering
+
+Water Profile - Tap water is fine once treated with Campden Tab.
+
+
+
+
+----------------
+
+Fermentation - 
+
+Ramp up started at 1.025 ish - took 3-4 days to reach 20C where it stayed for at least 7 days
+
+11/5/18 Started ramp down for lager stage -4c from 20C -&gt; 16C
+Bottled on 28th May (Roughly 2 week lager)
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.4</ALPHA>
+        <AMOUNT>0.055</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.4</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.4</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Mangrove Jacks Bohemian Pilsner</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>78</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Clarity Ferm</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>primary</use>
+      </MISC>
+      <MISC>
+        <NAME>Whirlfloc</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Czech Premium Pale Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>03</CATEGORY_NUMBER>
+      <STYLE_LETTER>3B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Lager</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.06</OG_MAX>
+      <FG_MIN>1.013</FG_MIN>
+      <FG_MAX>1.017</FG_MAX>
+      <IBU_MIN>30</IBU_MIN>
+      <IBU_MAX>45</IBU_MAX>
+      <COLOR_MIN>3.5</COLOR_MIN>
+      <COLOR_MAX>6</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

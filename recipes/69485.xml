@@ -1,0 +1,157 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Pineapple Mango RAW IPA - David Heath (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>unclezoot (https://brewgr.com/!/unclezoot)</BREWER>
+    <BATCH_SIZE>14</BATCH_SIZE>
+    <BOIL_SIZE>14</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+David Heath Homebrew
+Published on 12 May 2019
+SUBSCRIBE 15K
+Pineapple Mango RAW IPA
+
+Brewfather link:- https://share.brewfather.app/YpLMskHK...
+
+Original Gravity : 1.064
+Final Gravity : 1.009
+Estimated ABV:- 7.2%
+Batch Size : 30 L
+Boil Time : 0 min (Can be brewed with a boil, just follow the rest of the recipe) 
+Brewhouse Efficiency: 72%
+Mash Efficiency : 81.6%
+
+MASH SCHEDULE
+
+Mash In @ 
+65 ?C / 149  ?F
+For 60 mins
+
+Mash Out
+75 ?C / 167 ?F
+For 10 mins
+
+FERMENTABLES
+
+Pale Ale
+5 kg / 11 lbs
+(50%)
+
+Munich Malt
+2 kg / 4.4 lbs
+(20%)
+
+Mango (Fruit)
+1 kg / 2.20 lbs
+(10%)
+
+Pineapple (Fruit)
+1 kg / 2.20 lbs
+(10%)
+
+Wheat Malt 
+1 kg / 2.20 lbs
+(10%)
+
+
+HOPS 
+
+
+Dry Hops - 4-5 days
+
+100 g - Centennial 
+100 g - Simcoe
+
+HopTea
+
+100 g - Centennial 
+100 g - Simcoe
+
+
+Yeast
+0.25 pkg - Omega HotHead Ale OYL-057
+
+Fermentation Profile
+35 ?C / 95?F -  7 days approx
+This yeast will be fine at lower temps also.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Centennial </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.0933333</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.0933333</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.3333</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.9333</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>9</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4667</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pineapple</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4667</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Mango</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4667</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>0.25 pkg - Omega HotHead Ale OYL-057</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

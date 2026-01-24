@@ -1,0 +1,126 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Cascade and Columbus IPA (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>VrolijkBrew (https://brewgr.com/!/VrolijkBrew)</BREWER>
+    <BATCH_SIZE>10.6</BATCH_SIZE>
+    <BOIL_SIZE>15</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>66</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Mout in hopzakjes gedaan. Ook de havervlokken, die klonteren alleen samen. Volgende keer de haver vermengen met de mout.
+Af en toe goed geroerd, omwentelen van de zakken. Mengen gaat lastiger dan los.
+
+Strike temp was 77 graden. Ging langzaam omlaag. Dit duurde circa 25 minuten tot 66 graden. Strike temp kan lager volgende keer.
+
+Met circa 4L heet water (60/40 kokend/koud) de zakken doorgespoeld. Ook met eigen vocht gespoeld. 
+Zak met haver was prutje. Die enigzins uitgeknepen om wat eruit te halen. Dit in pan gedaan (100ml oid)
+
+Na spoelen was start koken circa 14L
+
+SG start: 1066
+SG End: 
+Formula: (start-end)x0,136= ...% alc
+
+working temp. yeast 19-21 degrees C
+
+Na 1 week overgehelveld van fles naar vat en weer naar fels (na schoonmaken. (SG: 1017 = 6,7%). Hetgeen ik gebruikt heb voor testen van SG was van uitgeperste restjes...
+
+Na overhevelen bleef het nog rustig af en toe bubbelen., Na 7 dagen nog steeds. 1ste dry hop eruit gehaald. Nog eens 29 gr Cascade erin gedaan.
+
+
+14 augustus nog steeds bubbels, 2 per minuut.
+27 augustus nog steeds. SG: 1010,5: 7,548%
+30 augustus SG: 1010,5: 7,548%
+
+Gebotteld. Bleek toch minder volume: circa 8 L
+
+Bottelsuiker 5 gram per liter: 12L was basis, dus 60 gram. Opgelost in 200 ml water. 50 ml overgehouden. 
+Dus  - 6 gram per L bottelsuiker gebruikt.
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.8</ALPHA>
+        <AMOUNT>0.025</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.3</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.8</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.8</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>14.3</ALPHA>
+        <AMOUNT>0.03</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.029</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.25</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.35</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

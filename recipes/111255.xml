@@ -1,0 +1,90 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Smash Alesner (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 134403 (https://brewgr.com/!/Brewer 134403)</BREWER>
+    <BATCH_SIZE>6.624470622</BATCH_SIZE>
+    <BOIL_SIZE>9.2742588708</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+3rd attempt at making biab. Doing smash beer to get more acquainted with all grain brewing.
+
+1.030 pre boil gravity
+1.042 pitching gravity on 10/22/2023
+1.012 on 10/29/2023
+1.012 FG 11/11/2023
+
+3.9?V
+
+Strike water was 164°F
+
+Mash temp stayed between 148-152°F 
+Mash was 60 minutes
+
+Sparged after bag drained with 1.5 Quarts of water
+
+Boil was 90 minutes. 
+First hop addition at 60 minutes
+Second hop addition at 15 minutes
+
+Ice bath in sink with constant stirring and constantly added ice (used most of 16 lb bag of ice).
+Took about 15-20 minutes to cool the wort to pitching temp of 68°F.
+
+Pitched with Safale 05 yeast.
+
+Fermentation visible within 6-7 hours. 
+Aggressive fermentation slowed by middle of day three in primary. 
+
+*10/29/2023 - I forgot to do the second hop addition at 7 minutes instead of 15 in the boil a week ago, so this batch will be more bitter than planned. I checked the gravity and put the beer into secondary fermentation in another 2 gallon plastic bucket. Smell was good, color looked good. No issues yet.
+
+
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>7</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

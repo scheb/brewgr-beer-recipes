@@ -1,0 +1,101 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>CPC 005 Low Carb Cider AJ-Sugar Voss (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>5.2</BATCH_SIZE>
+    <BOIL_SIZE>6.125</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+6l AJ (1.045)   .25kg sugar = 1.062
+
+Boil down to 5.5l (1.069). 45m boil.
+
+9/10, OG: 1.073, ~5l
+9/11, SG: 1.068
+9/12, SG: 1.062
+9/14, SG: 1.054
+9/15, SG: 1.051
+9/16, SG: 1.049
+9/18, SG: 1.043
+9/20, SG: 1.039
+9/24, SG: 1.034
+9/30, SG: 1.030
+
+1.000 at roughly Refract 1.028
+
+10/8, Hydro FG: 1.010, 13x 330ml bottles   400ml test bottle
+
+*** Batch 2 ***
+
+6l AJ (1.045)   .25kg sugar = 1.062
+
+60m boil at 900w, 6:30 - 7:30
+10/7, 4.75l to fermentor
+Hydro OG: 1.078
+Refract OG: 1.075
+10/10, SG: 1.058
+10/16, SG: 1.043
+10/17, dry hopped 1g ekuanot
+10/18, SG: 1.037
+10/20, SG: 1.033
+10/24, SG: 1.031
+10/26, SG: 1.027
+
+FG: 1.002
+10/28, bottled
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Apple Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6.8</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>10.819232267278315</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.25</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>New World Cider</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>C1</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Cider</TYPE>
+      <OG_MIN />
+      <OG_MAX />
+      <FG_MIN />
+      <FG_MAX />
+      <IBU_MIN />
+      <IBU_MAX />
+      <COLOR_MIN />
+      <COLOR_MAX />
+    </STYLE>
+  </RECIPE>
+</RECIPES>

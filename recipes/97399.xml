@@ -1,0 +1,165 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Hazy NEIPA (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 106882 (https://brewgr.com/!/Brewer 106882)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+mash temp of 150F at ratio of 1.25 qt/lbs-grain, sparge at 169F to get 7 gal wort
+
+(5 gallons/19 L, all-grain) 
+OG = 1.060  FG = 1.012 
+IBU = 42  SRM = 4 ABV = 6.4% 
+
+Hop bill: 5oz Amarillo, 5oz Citra, 0.25 oz Columbus/tomohawk/zues, 1oz Mosaic (replaced Simcoe) 
+Using Lupomax = 70% hop use per the below recipe 
+
+Ingredients 
+11 lbs. (5 kg) 2-row pale malt 
+1.4 lbs. (0.64 kg) white wheat malt 
+1.4 lbs. (0.64 kg) flaked oats 
+60 min mash at 150F, 1.25 qt/lb-grain =(17.5 qt)
+While the runnings are being collected, add your first wort hop addition. 
+170F sparge to get 7gal wort
+4.3 AAU CTZ (Columbus/Tomahawk?/Zeus) hops (first wort hop) (0.25 oz./7 g at 17% alpha acid) add into the first runnings 
+0.5 tsp. yeast nutrient (15 min.) 
+1 tsp. Irish moss (15 min.) 
+11.1 AAU Amarillo? hops (5 min.) (1.25 oz./35 g at 8.9% alpha acid) 
+18.1 AAU Citra? hops (5 min.) (1.25 oz./35 g at 14.5% alpha acid) 
+
+After the 60-minute boil, chill the entire wort down to 185 F and add the whirlpool/hop stand addition of hops and let the wort rest for 45 minutes with the lid on. 
+1.25 oz. (35 g) Amarillo? hops (hop stand) 
+1.25 oz. (35 g) Citra? hops  (hop stand) 
+1 tsp Acsorbic acid to control oxidation -
+The Yeast Bay (Vermont Ale) or  GigaYeast GY054 (Vermont IPA) or East Coast Yeast ECY29 (North East Ale) yeast 
+2/3 cup corn sugar (if priming) 
+
+Once the whirlpool/hop stand is complete, chill your wort to yeast pitching temperature. 
+
+2.5 oz. (71 g) Amarillo? hops (dry hop) 
+2.5 oz. (71 g) Citra? hops (dry hop) 
+1 oz. (28 g) Simcoe? hops (dry hop) 
+
+Pitch your yeast as a 1.5-L yeast starter and ferment at 6470 F Fermentation should take 1014 days. Following fermentation, dry hop for five days before bottling or transferring to keg. Prime to 2.3 volumes of CO2. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Amarillo</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>9</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.9895119999999995</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.6350288</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.6350288</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>LLalamand New England Ale Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Irish Moss</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00492892</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+      <MISC>
+        <NAME>Yeast Nutrient</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.00246446</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

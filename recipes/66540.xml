@@ -1,0 +1,160 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Sancto Anno 2017 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 118283 (https://brewgr.com/!/Brewer 118283)</BREWER>
+    <BATCH_SIZE>30</BATCH_SIZE>
+    <BOIL_SIZE>36</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Agua Bioleve St Antonio 9
+3g Gypsum CaSO4
+4g Cloreto de Calcio CaCl2
+
+Strike water 35L - 1,5ml acido fosforico
+Sparge Water 6,5L - 0,5ml acido fosforico
+
+Aerar mosto (temperatura menor que 30C) por aprox 1 minuto.
+
+3 saches de levedura M76 Bavarian Lager
+Hidratacao em 300ml de agua a 20-25C, mexer por 15 min
+
+
+Fast lager:
+Inocular a 15C
+Fermantacao inicial a 11C por 10 dias
+Apos 50% de atenuacao, aumentar temperatura para 18C por mais 10 dias
+Apos isso, cold crash 2C por mais 7 dias e envasar
+
+Baixar temp de mash para 67 ou 68C, pois 69 resultou em FG mto alta (outra possibilidade de FG alta eh a nao conversao total dos acucares em fermentaveis)
+
+Diminuir um pouco a cor e o torrado!
+
+----------------------------------------------------------
+Receita original para a Grainfather 20 litros
+
+Strike water 22L
+Sparge water 8L
+
+Levedura M76 Bavarian Lager (Mangrove Jacks) - 13,5ºC (8-14ºC)
+
+4.5 kg Malte Munich (Muntons) - 6L
+1.0 kg Malte Pilsen (Swaen) - 1L
+0.5 kg Aveia Malteada (Castle Malting) - 1L
+0.5 kg Melano (Castle Malting) - 25L
+0.3 kg Malte Chocolate B (Swaen) - 338L
+
+1h30 a 2h00 min total Fervura
+-90 (1h30) min: 12g Ella (Stella)
+-15 min: whirlfloc
+
+Mash Steps:
+40ºC - 30 min
+68ºC - 1h30 min
+75ºC - 10 min
+
+Para priming 100g açúcar
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Ella</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.02</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Malte Pilsen em pó</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>0</ALPHA>
+        <AMOUNT>0.3</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Munich Light - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>6</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Malted Naked Oats - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.75</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Melanoidin Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.45</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>338</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>M76 - Bavarian Lager</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Malte Pilsen em pó (DME) para correção de OG devido a baixa Eficiência</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>Doppelbock</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>09</CATEGORY_NUMBER>
+      <STYLE_LETTER>9A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.072</OG_MIN>
+      <OG_MAX>1.112</OG_MAX>
+      <FG_MIN>1.016</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>16</IBU_MIN>
+      <IBU_MAX>26</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>25</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

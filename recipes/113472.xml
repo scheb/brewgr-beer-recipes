@@ -1,0 +1,77 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Mead 5 honey-pom-voss (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>Extract</TYPE>
+    <BREWER>Brewer 111224 (https://brewgr.com/!/Brewer 111224)</BREWER>
+    <BATCH_SIZE>9.5</BATCH_SIZE>
+    <BOIL_SIZE>9.5</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Voss Kveik yeast, Hong Thong Honey 950g (700ml), water bottle (750ml)
+
+Sterilize:
+2x bottles honey
+3x bottles water
+
+Goal:
+2x bottles honey
+10x bottles water
+1x bottle pom juice
+9.5L
+
+2x honey, 4x water, hot SG = 1.100
+2x honey, 6x water, hot SG = 1.080
+2x honey, 8x water, hot SG = 1.068
+2x honey, 10x water, hot SG = 1.058, corrected 1.063
+
+4/17/2024
+Refract OG=1.063
+Hydro OG=1.063
+
+
+***OLD***
+Bottling:
+2/28, 6x 700ml whiskey screw-top bottles, 2x 800ml plastic bottles
+
+Tasting notes:
+2/28, a bit sweet, but otherwise great
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.9</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Apple Juice</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <TYPE>Extract</TYPE>
+        <YIELD>10.819232267278315</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Voss Kveik Ale Yeast</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,137 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Festbier 2025 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>GrovertronBrewing (https://brewgr.com/!/GrovertronBrewing)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>78</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brewed 8/11/25
+Looking for malty, crisp, and dry with a medium body - pale-ish color (4-5 SRM)
+
+Shoot for low end of BJCP specs - FG 1.054-1.058, G 1.010-1.012, SRM 4-7, ABV 5.8-6.3
+   Target FG 1054, OG 1010-1012, SRM 4-5, ABV 5.6-5.8%
+
+Mash pH target of 5.2-5.3 - added 15ml of lactic acid
+   Then another 5ml to the kettle
+
+Mashed low at 146-147* for about an hour (1-2p)
+   Stuck sparge - connector to false bottom came off
+
+Single decoction of about 1.5 gallons boiled for 15 mins
+
+~90 min boil 
+
+Add 2oz Hallertau Mittelfrau (2.3%) @ 60 mins
+   Add 1 oz HM @ 30 mins
+   Should be 20-24 IBUs
+
+Add whirlfloc   yeast nutrient @ 10 mins
+   Add 6oz table sugar @ 5 mins
+   Boiled hard for the last 3-5 mins to get the volume down   gravity up
+
+Whirlpool for 10 mins
+   Immersion chiller with pre-chill on ice for about 25-30 mins
+
+Cool to about 90* with chiller then put in fridge overnight
+
+Pitched yeast in the morning after it chilled to 50-54*
+   Aerated with O2 for about 30 seconds
+   About 8-10 oz of thick, active 34/70 slurry from Sapwood
+
+OG 1.054-1.055 - perfect!
+
+Set at 46* to get it down a bit further while the yeast warms up
+   Will ferment on the low side around 48-50* until it starts to slow
+
+Got down to 1.018 in about a week - gravity read on Monday, 8/18
+
+8/27
+Transferred to a keg, added 4oz priming sugar   finings, and carbonated while doing d-rest around 60-65* for 6-7 days
+
+9/2
+Turns out the keg didn't hold pressure - added more gas, left overnight at room temp, and moved to lagering fridge
+
+Cold crashed down to 35* over 2-3 days - dropping 6-8* every 12 hours or so (room temp&gt;56&gt;48&gt;40&gt;32)
+   Started lagering at 33* on Friday 9/5
+   Will give it a week-plus then continue force carbing in serving fridge
+
+Moved to serving fridge weekend of 9/12 and started to carb
+   Initial tastes ? 
+   Final gravity?
+
+
+
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.3</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>65</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.3</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>35</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.082328</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Dark 20L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>26</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Victory Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.28576296</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs German Lager WLP830</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

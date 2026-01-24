@@ -1,0 +1,140 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>IPA INGLESA - 45 LITROS - AGO 2020 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 118172 (https://brewgr.com/!/Brewer 118172)</BREWER>
+    <BATCH_SIZE>45</BATCH_SIZE>
+    <BOIL_SIZE>62</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+- Data = 01.12.2019
+
+- Mostura = 10 kg x 3 = 30 litros de água = 
+
+- sais 3 g calcio   3 g cloreto   2 g magnesio
+
+- PH 5,3 a 5,6  e  5,5 pra lavagem
+
+         1a. Rampa a 50 graus por 15 minutos
+         2a. Rampa a 67 graus 60 min ou mais até  teste do iodo ficar ok
+         2a. Rampa a 78 graus por 15 min 
+
+- Recirculação = re-circular o mosto inicial, pelo tempo necessário, até ficar translucido.
+                        Filtrar lentamente para panela de fervura lentamente até acabar a água.
+
+- Lavagem dos Grãos =
+              - aquecer a 78 graus 50 litros de água
+              - adicionar a água na cama de grão, método Batch Sparge, reinicie  a recirculação, pelo tempo necessário, até ficar translucido.  Filtrar lentamente para panela de fervura lentamente até acabar a água 
+               - o inicio de fervura com 62 litros.
+
+- Apos lavagem antes do inicio de fervura  =  OG 1.060
+
+- Fervura =  62 litros inicial (-) 9 litros na evap. = 53 litros(-) 3,5 litros no trub finaL de fervura (-) retração do mosto no resfriamento 1 litro = final com 48 litros.
+
+- OG  = 1.052    e        FG = 1.020
+
+- Fermentação = por 7 dias a temperatura ambiente (  18 graus )
+
+- Maturação = 2 grau por 5 dias  e  1 dia temperatura ambiente
+
+- Priming = 6 g por litro 
+
+- Carbonatação = 7 dias na temperatura ambiente
+
+- Final =  45 litros na garrafa 
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.08</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Simcoe </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.07</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale Ale - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>8</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>84.390011684770855</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Melanoidin Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 50L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>50</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Malted Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.5</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.9</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American IPA</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>21</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.056</OG_MIN>
+      <OG_MAX>1.07</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>40</IBU_MIN>
+      <IBU_MAX>70</IBU_MAX>
+      <COLOR_MIN>6</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

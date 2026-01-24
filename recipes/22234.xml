@@ -1,0 +1,89 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Session Sour - 1 - Peach Wheat (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>13.248941244</BOIL_SIZE>
+    <BOIL_TIME>5</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+No Boil, no chill 
+
+Pitch - 
+Day 2 - End temp
+Day 2 - Transfer and add peaches 
+Day 5 - Dry Hop
+Day 7 - Swirl 
+Day 8 - Cold Crash 
+Day 9 - Keg (25psi, for 12hr)
+Day 9 - Reduce (10psi) 
+
+OG 6.7
+FG 
+
+Peaches were trader Joe's frozen slices, then thawed and pureed, then poured into the beer in a large secondary. Super low gravity, guessing not enough enzymes to do the job since there was so much wheat? Should be fine since it's getting fruit too. Ph was pretty much perfect. By far the most wort that I have put into a fermenter, added a blow off tube. Going after 12hr, full blast by 24hr but not blowing off. Ferm basically done after 48hr! Racked after about 60hr, the yeast were def still working. Pureed the peaches, all went well and sanitized everything. Peaches started off just making a thick layer on top. No airlock activity but the peaches are foamy and starting to fall. 4 days in secondary and it's still dropping gravity, 0.2 in the last day, despite no airlock activity or visible K. Ph was naturally at 3.7 and had a nice tartness. Realized I didn't get a gravity reading before and after the Peach additions so no idea what is happening in the secondary in terms of dryness. Down to 3.3 the next day. Then 3.2.Hoping it keeps chugging. Gonna wait to dry hop until it's stable. At 3.2 a second day, added dry hops, a little swirl helped the restof the puree sink. Added 8g of acid blend that dropped pH from around 3.8 to 3.35.  Added to bottom of fermenter then racked beer, but had to stir to get it mixed up. Next time do it on top of the beer on the keg. Not adding the sour powder may have left a halfway interesting Peach beer. 10 days in the keg and it's starting to taste like lemonade in a great way. Loving this beer after two weeks, could drink tons of it 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>74</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Acid Blend</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>8</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>bottling</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

@@ -1,0 +1,127 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>McChouffish - from ChatGPT (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>ArchbaldAleHouse (https://brewgr.com/!/ArchbaldAleHouse)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+please create a recipe for a dark malty belgain single ale, 5 gallons.  It should be similar to mcchouffe except closer to 5.5% alcohol, and should use no sugar or kandi syrup adjuncts.
+----
+Sure! Here's a recipe for a dark, malty Belgian single ale that's similar to McChouffe, but with a lower alcohol content and no sugar or kandi syrup adjuncts. This recipe is designed for a 5-gallon batch size.
+
+Ingredients:
+
+    7 lbs Belgian Pilsner malt
+    1 lb Munich malt
+    1 lb Special B malt
+    1 lb Aromatic malt
+    0.5 lb Carafa Special II malt
+    1 oz Styrian Goldings hops (4.5% alpha acid)
+    0.5 oz Saaz hops (3.5% alpha acid)
+    1 package Belgian Ardennes yeast (Wyeast 3522 or White Labs WLP550)
+
+Instructions:
+
+    Mash the grains: In a large pot or mash tun, combine the Belgian Pilsner malt, Munich malt, Special B malt, Aromatic malt, and Carafa Special II malt. Mash the grains with 3.5 gallons of water at 154?F for 60 minutes.
+
+    Sparge and boil: After the mash, sparge the grains with enough water to collect 6.5 gallons of wort. Bring the wort to a boil and add 1 oz of Styrian Goldings hops. Boil for 60 minutes.
+
+    Add finishing hops: After 60 minutes, add 0.5 oz of Saaz hops and boil for an additional 5 minutes.
+
+    Cool and ferment: After boiling, cool the wort to 70?F and transfer it to a sanitized fermenter. Pitch the Belgian Ardennes yeast and ferment at 68-72?F for 7-10 days.
+
+    Bottle or keg: After fermentation is complete, bottle or keg the beer and carbonate to 2.5-3 volumes of CO2.
+
+Enjoy your dark, malty Belgian single ale! This beer should have a rich malt flavor with notes of chocolate, caramel, and dark fruit. The hops should be balanced and subtle, providing a mild bitterness and some floral, earthy flavors.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.53592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Special B - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>64.915393603669884</YIELD>
+        <COLOR>180</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Aromatic Malt - UK
+</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafa II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>412</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Red Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Belgian Ale WLP550</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

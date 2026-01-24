@@ -1,0 +1,97 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>M - LAGER (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 118913 (https://brewgr.com/!/Brewer 118913)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>30</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+1º MOAGEM
+Moer os grãos de malte.
+2º BRASSAGEM
+ 2.1- Aquecer 12 litro de agua, elevar a rampa de temperatura para 68 °c, logo em seguida acrescentar os grãos já moídos.
+2.2- Regular a temperatura a 65°c e permanecer pelos os próximos 90 minutos(ter o cuidado para não baixar muito a temperatura e nem subir de mais).
+2.3- Após os 90 minutos fazer o teste do iodo.
+2.4- fazer o MAST OUT. elevar a temperatura a 78°c.
+2.5- filtra o mosto por 15 minutos, em seguida fazer a trasfega para a panela de fervura e reserve.
+2.6- fazer a lavagem dos grãos com 10 de água pré aquecida a 78°c. em seguida filtra por 15 minutos e transferir para o panela de fervura de forma que obtenha 27 litros de mosto.
+3° FERVURA 
+3.1- ferver o mosto e logo em seguida retirar a espuma.
+3.2- colocar 5g de lúpulo Columbus(15 minuto para o fim da fervura) e acrescentar o chile(para esterilizar)
+3.3- colocar 10g de lúpulo Tradition(5 minutos para o fim da fervura)  
+3.4- verificar a densidade da OG: 1.040  1.050 
+4° RESFRIAMENTO 
+Resfria o mosto a &lt;30°c 
+Nessa etapa já pode fazer a hidratação da levedura.
+5° TRASFERENCIA
+Transferir para o balde fermentador e logo em seguida adicionar a levedura e levar a geladeira.
+5° FERMENTAÇÃO
+Levedura - W34/70
+
+10 dias à 12ºC
+7 dias à 18ºC
+7 dias à 0ºC
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Herkules </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15.9</ALPHA>
+        <AMOUNT>0.012</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Tradition </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>6.3</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Saflager W-34/70</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>83</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>01</CATEGORY_NUMBER>
+      <STYLE_LETTER>1B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.04</OG_MIN>
+      <OG_MAX>1.05</OG_MAX>
+      <FG_MIN>1.004</FG_MIN>
+      <FG_MAX>1.01</FG_MAX>
+      <IBU_MIN>8</IBU_MIN>
+      <IBU_MAX>18</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>4</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

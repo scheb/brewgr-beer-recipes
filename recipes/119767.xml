@@ -1,0 +1,126 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>My Special Ale - Holiday Ale 2025 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>GrovertronBrewing (https://brewgr.com/!/GrovertronBrewing)</BREWER>
+    <BATCH_SIZE>17.034353027999998</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>75</BOIL_TIME>
+    <EFFICIENCY>74</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Brewed 11/23/25 (Sunday)
+   Quick turn-around before DCHB Holiday Party on 12/5
+
+Mashed at 148* for about an hour - looking to keep it dry (with low AA yeast)
+   3.5 gallons of filtered water
+   Added 6ml of Lactic Acid - should get it down to 5.2-5.3
+
+   Sparged with 4.5 gallons of filtered water
+   Added 6g CaCl and 5g Epsom (MgSO)
+   Looking for balanced water profile but accentuating malt and drying it out
+
+Whirlpool for ~10 mins to get it down to 185*   
+   Added just less than 1.5# orange blossom honey
+   Stirred in and whirlpool for another 5-10 mins
+   Chilled down to 75* in about 10-15 mins with immersion chiller
+
+OG l= 1.068
+   Higher than expected - stupid refractometer reads very low
+
+Pitched A72 (aka WY1272) San Francisco Ale yeast - slurry from Sapwood
+   Hard to know how much I pitched - yeast contained exploded everywhere
+
+Pitched around 72* then let sit outside overnight to chill further
+   Pulled inside after 8-10 hours - got down to about 60-02*
+   Already some fermentation happening
+   Pulled inside and let it warm up to 64* or so - more vigorous activity at just 12 hrs
+   Got too warm and blew off - really impressive given fermenter was 40% full
+       Got it cold again - tried to keep it around 65-67* for a few days
+   Then ramped up to 70-72* for the final few days
+       Kegged on Tuesday 12/2 after 9 days - probably close to done
+       Gravity got down to about 1.013-14 (success!)
+   Kegged with some gelatin finings and force carbed
+       Put in the serving fridge and will hopefully clarify by Friday for holiday part
+       Will keep forcing more gas into the keg at around 30 PSI
+
+   
+
+</NOTES>
+    <IBU_METHOD>Rager</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Mosaic</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8</ALPHA>
+        <AMOUNT>0.020411639999999998</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Red Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Dark 20L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>54.096161336391567</YIELD>
+        <COLOR>500</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Victory Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.113398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>28</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.6577084</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale V WLP051</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

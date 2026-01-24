@@ -1,0 +1,69 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Kettle Sour Fruit Base AG 6G (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>StantonBrew (https://brewgr.com/!/StantonBrew)</BREWER>
+    <BATCH_SIZE>23.4695530608</BATCH_SIZE>
+    <BOIL_SIZE>28.7691295584</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>73</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+7/18:
+Mashed at 165.5.
+1.056, with at least 6.2 Gallons.
+Had to boil for 45 minutes to decrease volume over the planned 30 minutes.
+Recommend to start simply at 7.2 gallons next time.
+
+pitched 6 capsules   half of goodbelly container for some pre-sour time.
+------------------------------------------------------------
+
+1 capsule per gallon (5-6 capsules for this recipe)
+Add up to 5-8 IBUs if you want, base it on a 15 minute max boil.
+Hibiscus, Orange Peel should be for 15 minutes of boil.
+Hop for 5-8 IBU will probably be less. 
+
+Try to hit 3.2 PH
+
+This is good:
+95ppm calcium
+77ppm sulfate
+110ppm chloride
+Lactic acid if needed.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.762716</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.814368</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

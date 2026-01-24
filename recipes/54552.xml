@@ -1,0 +1,124 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Buds Bohemian Pilsner (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 112514 (https://brewgr.com/!/Brewer 112514)</BREWER>
+    <BATCH_SIZE>37.85411784</BATCH_SIZE>
+    <BOIL_SIZE>49.210353192</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Based on the following 5 gal recipe: https://byo.com/recipe/pilsner-urquell-clone/
+"The traditional Pilsner Urquell utilizes an undermodified Pilsner malt that is malted by the brewery. The mash is subsequently triple decocted to help break down the protein matrix that is still present in the undermodified malts. For three reasons we have decided to change up the classic recipe. First homebrewers dont often have access to undermodified Pilsner malts these days. Second, a triple decoction means a long and rigorous brew day for the brewer. Finally adding in a protein rest could be detrimental to the beers body and head retention. So weve simplified the mash procedure and added some malts to help adjust the color and add a slight toasted character that the triple decoction should otherwise add to the beers profile. Mash grains with 15 qts. (14.2 L) soft water at 142 °F (61 °C) and hold for 30 minutes. Perform a decoction, pull 1/3 thick portion of the mash (~1.5 gallons/5.7 L) and bringing to a boil. Boil for 15 minutes being sure not to scorch the grain mix. Stir the decocted portion back into the main mash. The main mash should now settle at 155 °F (68 °C). Hold for a 30 minute rest. Mash out, vorlauf, and then sparge at 170 °F (77 °C) to collect enough wort to result in 5 gallons (19 L) after a 90-minute boil. Boil 90 minutes, adding hops at times indicated. Cool, aerate, and pitch yeast. Ferment at 50 °F (10 °C) until signs of fermentation have slowed considerably. Some diacetyl is noted in Pilsner Urqell, but if there is a strong diacetyl presence at this point, 2-4 days at 65 °F (18 °C) is advised. Rack to secondary and lager for 4-6 weeks at 40 °F (4 °C). After lagering is complete, bottle or keg as usual."
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2</ALPHA>
+        <AMOUNT>0.148834875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>80</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.2</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>45</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2</ALPHA>
+        <AMOUNT>0.077961124999999992</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>25</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.6</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>25</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Floor-Malted Bohemian Pilsner - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>8.845044</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafoam - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Czech Pils 2278</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>72</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>calcium chloride</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.015025235000000001</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Gypsum</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.009922325</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Crushed campden tab</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>mash</use>
+      </MISC>
+      <MISC>
+        <NAME>Whirlfloc tab @ 15 min</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1</AMOUNT>
+        <AMOUNT_IS_WEIGHT>false</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>boil</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

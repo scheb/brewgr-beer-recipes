@@ -1,0 +1,99 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Viking Blod Mead clone (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>HaarfagreHaandbryggeri (https://brewgr.com/!/HaarfagreHaandbryggeri)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>20</BOIL_SIZE>
+    <BOIL_TIME>15</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+"Original recipe" stitched together from various sources:
+- Water, honey, hops, dried hibiscus, spices (source https://mjod.dk/collections/frontpage/products/viking-blod-10-l) (own note: NOT heather honey)
+- There is most certainly fresh ginger in it (sensory analysis of a fresh bottle. Older bottles are much less pronounced)
+- Just under 500kg honey for 1000 liters mead (source https://www.youtube.com/watch?v=lHK7zWnPrSs)
+- Fermented for 5-6 weeks (source Youtube link above)
+- Spirits is added to bring it up to 19% (source Youtube link above)
+- I suspect this mead has been barrel aged in madeira casks (or PX?) for a certain amount of time, as the final product, esp the aged ones (over 2 years) has a madeira character to it.
+
+
+Uncertainties:
+
+Type of hops, amount and when?
+Definitely make a "humlebeit" or cold steep. 
+
+Amount of hibiscus, and when?
+Most other clones use between 50 and 200g for 20l batch. 200g is reported to be way too much: https://www.homebrewtalk.com/forum/threads/viking-blod-recipe-assistance.244915/
+
+"With boil additions [of hibiscus] weve noticed a subtle berry/fruit flavor and bitterness. Weve also noticed a darker, more vibrant pink/red color [in the beer]. With dry-hop additions, weve noticed a softer flavor and color addition, with no bitterness and a bigger hibiscus scent on the nose" source https://beerandbrewing.com/brewing-craft-beer-with-hibiscus/
+
+
+Based on visual inspection of color, clear amber/gold, it indicates a fairly low amount is used.
+
+Amount of ginger, and when?
+When fresh, the mead has a prominent flavor of fresh ginger. This settles over time.
+
+Other spices?
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Honey - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>10</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.5</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Framgarden Kveik</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>80</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Dry hibiscus</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.02</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Ginger</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.015</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+      <MISC>
+        <NAME>Sherry barrel chips</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.05</AMOUNT>
+        <AMOUNT_IS_WEIGHT>true</AMOUNT_IS_WEIGHT>
+        <TYPE>other</TYPE>
+        <use>secondary</use>
+      </MISC>
+    </MISCS>
+    <STYLE />
+  </RECIPE>
+</RECIPES>

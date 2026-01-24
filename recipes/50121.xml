@@ -1,0 +1,60 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>1 Corn3P Beer 2-2018 (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 115199 (https://brewgr.com/!/Brewer 115199)</BREWER>
+    <BATCH_SIZE>45.9927531756</BATCH_SIZE>
+    <BOIL_SIZE>52.995764976</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>21</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+The first batch went well. OG was 1.083, 12.3 gal. did a yeast starter. fermenting. Hodgson Mill cornmeal. SG of just the cornmeal was 1.023 then I added the sugar and it brought it up to 1.083. started with 11 gal water. added another 2.5 gal.  lost around 2 gal. from grains. Blended barley in a blender. 
+
+Cooked corn at 190F for 39 min. to gelatinize it (it will get thinker)(did an iodine test. proof of starches with really dark coloring). added 2 row barley (blended/crushed) at 150 degrees for 90 min. The barley will thin it out due to the Amylase Enzyme released (you can add Amylase Enzyme here if you feel the need. It would likely increase efficiency)(SG was 1.023).  Pulled the grains, pressed them, sparged them (this was a pain; not fun; took 30 min)(put a colander over a clean bucket. use a strainer to scoop out grains from pot to put into the colander/bucket. You have about 2.5 gal to sparge these grains that are in this colander into the bucket and other left over grains (don't go over 13 gal of water). Empty bucket into pot. pull brew bag and put into the colander over the bucket. sparge these. add to pot. No more grains).   add sugar while wash is still warm (you might need to warm it up a little). put in wort chiller and rest of water to get your SG where you want it. SG 1.083. at 70 degrees (not before) I aerated by pouring 6 gal. back and forth (don't aerate warm. must be 70 or less. Also, don't let wash get too cold).  pitched the yeast starter to aerated wash at 70 degrees. the yeast starter that I made about an hour or two ago (4 packets &amp; about a tbs more with 1 cup boiled water cooled down to 110 degrees. added about 2-3 tbs of cane (vegan) sugar. put in warm dark place for 2 hrs).  then aerated using the drill and a large spoon for about 3 min. siphoned into fermentation buckets (6.5 gal. each). placed at 70 degrees (69-74).  at OG 1.083=around 11% abv. 
+Use Alpha &amp; beta amlyess next time prior to adding sugar. Make sure to sparge next time. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Flaked Corn - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.53592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>9.07184</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>fleischmann yeast (2 packets per 5 gal)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>85</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

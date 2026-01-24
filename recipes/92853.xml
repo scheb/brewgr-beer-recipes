@@ -1,0 +1,105 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>PILSNER (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 123725 (https://brewgr.com/!/Brewer 123725)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+MASH IN:
+For every 1 pound (0.5 Kg) of grain heat (1.20 L) of water to 170 degrees (76?C). Pour the 170 degree (76?C) water along with the grains stirring as you go. You want to uniformly add the grain along with the water so it doesn't get too hot or form clumps. The temperature should be anywhere from 148-158 degrees (64-70?C). If it is somewhere in the middle you're golden. The beta amylase enzymes are active toward the 145 degree (63?C) end, which make fermentable sugars, making a dry beer. The alpha amylase enzymes are active toward the 160 degree (71?C) end, making unfermentable sugars, making a sweet beer. The balance -mash temperature - is up to the brewer and the type of beer you're making.
+
+- 12 Litres Heated
+*DRY BEER 
+170F or 76C (Strike) add grain bill  - Temp drops to 145F or 63C Hold for 60 min.
+SWEET BEER
+180F or 82C (Strike) add grain bill  - Temp drops to 160F or 71C Hold for 60 min.
+______________________________________________________
+STARCH CONVERSION:
+- test for starch sugar conversion 
+(If iodine is purple continue to hold) if brown starch has been converted to sugars
+_______________________________________________________
+MASH OUT:
+- Raise temp to 168F or 75.5C 15 min.
+_______________________________________________________
+SPARGE:
+- Boil 22 Litres of H2o 
+ Sparge over 1 hour collecting all sugar.
+_______________________________________________________
+HOPS:
+- Bring wort to boil then begin to add hops:
+1] 1 oz Hallertau flower at boil
+2] 1 oz Sazz pellet after 45 min
+3] 1 oz Sazz pellet flame out
+Finish boil after 90 minutes
+________________________________________________________
+CHILL:
+- Cool wort 50F degrees or 10C
+- Pitch the yeast and ferment for 10 days at 50F or 10C degrees
+- Move to secondary  Check gravity.
+ - Lager at 30 degrees for 3 weeks.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>4.5</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Saaz </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pilsner - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.628736</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Bavarian Lager 2206</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Lager</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

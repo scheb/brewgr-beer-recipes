@@ -1,0 +1,98 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>BruSho PSL Stout (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 131148 (https://brewgr.com/!/Brewer 131148)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>45</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Recipe for 5 gals (18.9L):
+-6 gals (22.7L) Water 
+-1 gal (~6.8L) Sparging water
+(adjust salt additions based on your water)
+-Gypsum, Calcium Chloride, Epsom Salt, Baking Soda
+
+To distilled water:
+Gypsum 4g
+salt .6g
+calcium chloride 3.2g
+baking soda 3.7g
+
+______________________
+-80% Halcyon [~9 lbs 12oz] Alternative: Maris Otter
+-8% Flaked Oats [~1 lbs]
+-6% Roasted Barley [~12 oz]
+-6% Chocolate Malt [~12 oz]
+______________________
+- 2oz (~57g) East Kent Goldings @45 min
+-2Tbsp (~13g) Pumpkin Spice @flameout
+______________________
+-SafAle s-04 English Ale Yeast
+______________________
+Mash @ 156?F (~69?C) for about 45 mins
+Boil for about 45 mins
+______________________
+Ferment around 67?F (~19C) for 7 Days
+______________________
+Optional: 8oz Brewed Espresso into Keg/Secondary
+______________________
+Original Gravity: 1.061
+Final Gravity: 1.012
+ABV: 6.4% 
+IBUs: ~41
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Flaked Oats - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>62.751547150214222</YIELD>
+        <COLOR>550</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.422522</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.340194</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>350</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale S-04</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

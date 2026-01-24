@@ -1,0 +1,84 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Appalachian wild ale (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Sheafification (https://brewgr.com/!/Sheafification)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>26.497882488</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Cereal Mash Crush the raw wheat as much as possible and add it to the mash tun with lots of rice hulls. Bring this mixture to a boil or add boiling water to break down and hydrate the raw grains. Once this is accomplished, add the remaining crushed malted barley (take strike water temperature into account from the boiled grains in the mash tun).
+
+Mash rest: 30 minutes. Begin vorlauf (recirculation) immediately after the 30-minute rest and vorlauf for 30 minutes, for a total of a 1-hour mash. If possible, heat the mash during vorlauf either with direct flame or by adding boiling water to achieve a mash-out temperature of 164°F (73°C). Begin run off into the kettle and immediately begin boiling in small increments to produce kettle caramelization.
+
+Boil for 90 minutes following the hops schedule.
+
+Fermentation Conduct primary fermentation with the mixed cultures and follow appropriate temperature specs. Allow the beer to fully attenuate, then transfer to an oak barrel (or onto staves or cubes) for extensive aging.
+
+Fruit After 26 months of aging in oak (or whenever the desired flavor profile is achieved), transfer the beer off of the oak and into a vessel for receiving fruit. Add fresh local fruit and allow all the sugars to ferment out. Your fruit to gallon ratio depends on the fruit you choose. For a subtle fruit character, stay on the lower side of the ratio. For fruit-juice bombs, you can go a little wild on the ratios, keeping in mind that the fruit can suck up a lot of beer! Our Rhythm Rug is fruited with local fresh strawberries at a rate of 4 lb/gallon (1.8 kg/3.8 l).
+
+Packaging After the beer has zero sugar remaining, dose with the same mixed cultures and 1 oz/gallon (25 g/3.8 l) of dextrose. Bottle condition in a warm place for 14 months. Pop bottles and enjoy!
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Aged East Kent Golding (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Aged East Kent Golding (UK)</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner (US)</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.948348</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Raw Wheat</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.360776</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Rice Hulls</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Belgian Sour Mix I</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

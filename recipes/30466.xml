@@ -1,0 +1,57 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Brew 15 - Apple Pear Pomegranate Blueberry Cider (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Shawn3997 (https://brewgr.com/!/Shawn3997)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+S.G. Measured at 1.060.  Pitched 5 grams of (mostly) re-hydrated Cote Des Blancs yeast at 64 F.  Left overnight and saw some carbonation and yeast rafts the next day -- still at 64 F.
+
+Tastes pretty good, although if I had it to do again I'd probably just use one of the Knudsen's tart juices, instead of two.  Might also up the tea bags to 7 just to see what that gives me.
+
+Used up all of my yeast nutrient -- remember to buy more.
+
+
+Recipe is:
+3.5 gallons Mott's Apple Juice plus (somewhere around 3.5 - enough to get to 5 gallons in the carboy)
+32 oz Knudsen's Pear Juice
+32 oz Knudsen's Pomegranate Juice
+32 oz Knudsen's Blueberry Juice
+5 cans Old Orchard Frozen Apple Juice Concentrate
+5 tea bags boiled in 2 cups of water
+5 teaspoons Wyeast Yeast Nutrient
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Table Sugar - Sucrose - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.948348</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Cote Des Blancs (5g) dry wine yeast (64-86F)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

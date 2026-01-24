@@ -1,0 +1,129 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Belge Zwart Bier (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 120442 (https://brewgr.com/!/Brewer 120442)</BREWER>
+    <BATCH_SIZE>17</BATCH_SIZE>
+    <BOIL_SIZE>24.6052</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+17 Liters = hl = 0.145 Fusten = 52 Flessen (x 0.33 Liters) *
+
+
+ Maisch-in op 62 °C
+Rust gedurende 50 minuten op 62 ° C
+Verhogen tot 72 °C met 1 °C/min
+Rust gedurende 20 minuten bij 72 °C en doe de jodiumtest
+Verhogen tot 78°C met 1°C/min
+Rust gedurende 2 minuten op 78°C om uit te maischen
+Als de maisch klaar is, filtreer en spoel met water van 78°C
+
+STAP 2: KOKEN
+Kook gedurende 90 min.
+Hoptoevoeging 1: Voeg na 30min 100g Pearl (21IBU) toe
+Suikertoevoeging: Voeg na 80min kandijsuiker toe.
+Hoptoevoeging 2: Voeg na 85 min 100g Pearl (4.5IBU) en 150g Cascade (4.5IBU) toe.
+
+
+STAP 3: FERMENTATIE en RIJPING
+Koel het wort af tot 16°C en voeg de gist toe.
+Vergist bij 16°C gedurende 2 dagen, daarna verhogen tot 20°C. Zodra de fermentatie is voltooid (FG bereikt en bijsmaken verwijderd - ongeveer 7 dagen), verlaagt u de temperatuur tot 8 ° C laat rusten gedurende 1 dag en verwijdert u vervolgens de gist. Verlaag de temperatuur naar 2°C en rust gedurende 7 dagen.
+
+STAP 4: KOUDE MATURATIE EN VERPAKKING Laat het bier 5 dagen koud rijpen bij -1°C, verwijder de resterende gist en carboneer tot 2,8 volumes CO2. Het bier staat nu klaar om te verpakken en te drinken. Geniet ervan! *Voor hergisting op fles, voeg brouwsuiker en SafAle F-2 toe. 
+
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Perle </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>3.4E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>2.6E-05</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.009</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Black 1400 EBC</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.799</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Cara gold</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.493</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>0</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate Wheat Malt - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.595</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>400</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Dark Candi Sugar - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.085</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>275</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale BE-256</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Dark Strong Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.11</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>12</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

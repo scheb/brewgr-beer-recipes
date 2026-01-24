@@ -1,0 +1,87 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>BJCP 1A American Ligth Lager (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 142426 (https://brewgr.com/!/Brewer 142426)</BREWER>
+    <BATCH_SIZE>20</BATCH_SIZE>
+    <BOIL_SIZE>26</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>65</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Apar?ncia:
+Cor de palha muito clara a amarelo claro. Espuma branca raramente persiste. Muito l?mpida.
+Aroma
+Baixo ou nenhum aroma de malte, embora possa ser percebido como granulado, doce ou semelhante ao milho, se presente. O aroma de l?pulo ? leve a nenhum, com um car?ter de l?pulo picante ou floral, se presente. Embora um car?ter de fermenta??o limpo seja desej?vel, uma quantidade leve de car?ter de levedura (particularmente um leve frutado de ma??) n?o ? uma falha. DMS leve n?o ? uma falha.
+Sabor
+Paladar relativamente neutro com um final crocante e seco e um sabor baixo a muito baixo de gr?os ou de milho que pode ser percebido como do?ura devido ao baixo amargor. O sabor do l?pulo varia de nenhum a n?veis baixos, e pode ter uma qualidade floral, picante ou herbal (embora raramente forte o suficiente para ser detectado). Amargor de l?pulo baixo a muito baixo. O equil?brio pode variar de levemente maltado a levemente amargo, mas ? relativamente pr?ximo do uniforme. Altos n?veis de carbonata??o podem acentuar a croc?ncia do final seco. Car?ter de fermenta??o de lager limpo.
+Sensa??o na boca
+Corpo muito leve (?s vezes aguado). Muito carbonatado com leve mordida carb?nica na l?ngua.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Columbus </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>15</ALPHA>
+        <AMOUNT>0.01</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>14</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsen - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.7</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Corn - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>81</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <NAME>Gelatin</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>other</TYPE>
+        <use>bottling</use>
+      </MISC>
+    </MISCS>
+    <STYLE>
+      <NAME>American Light Lager</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>01</CATEGORY_NUMBER>
+      <STYLE_LETTER>1A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.028</OG_MIN>
+      <OG_MAX>1.04</OG_MAX>
+      <FG_MIN>0.998</FG_MIN>
+      <FG_MAX>1.008</FG_MAX>
+      <IBU_MIN>8</IBU_MIN>
+      <IBU_MAX>12</IBU_MAX>
+      <COLOR_MIN>2</COLOR_MIN>
+      <COLOR_MAX>3</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

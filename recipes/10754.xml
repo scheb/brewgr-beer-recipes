@@ -1,0 +1,173 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>IPA (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>isaacsbrew (https://brewgr.com/!/isaacsbrew)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>32.28956251752</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>90</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Recipe Specifications
+Boil Size: 8.53 gal
+Post Boil Volume: 5.98 gal
+Batch Size (fermenter): 5.00 gal
+Bottling Volume: 3.50 gal
+Estimated OG: 1.090 SG
+Estimated Color: 9.5 SRM
+Estimated IBU: 103.0 IBUs
+Brewhouse Efficiency: 90.00 %
+Est Mash Efficiency: 103.5 %
+Boil Time: 90 Minutes
+
+Ingredients:
+Amt Name Type # %/IBU
+11 lbs 4.8 oz Pale Malt (2 Row) US (2.0 SRM) Grain 1 81.4 %
+2 lbs Caramel/Crystal Malt - 20L (20.0 SRM) Grain 2 14.4 %
+9.3 oz Caramel/Crystal Malt - 40L (40.0 SRM) Grain 3 4.2 %
+1.50 oz Nugget [12.60 %] - Boil 60.0 min Hop 4 56.6 IBUs
+1.00 oz Cascade [6.40 %] - Boil 60.0 min Hop 5 19.2 IBUs
+0.50 oz Cascade [6.40 %] - Boil 30.0 min Hop 6 7.4 IBUs
+0.50 oz Willamette [5.60 %] - Boil 30.0 min Hop 7 6.4 IBUs
+1.30 oz Cascade [6.40 %] - Boil 15.0 min Hop 8 6.2 IBUs
+0.70 oz Cascade [6.40 %] - Boil 1.0 min Hop 10 0.6 IBUs
+0.70 oz Willamette [5.60 %] - Boil 1.0 min Hop 11 0.5 IBUs
+2.0 pkg Safale American (DCL/Fermentis #US-05) Yeast 12 -
+2.00 oz Cascade [6.40 %] - Dry Hop 14.0 Days Hop 13 0.0 IBUs
+2.00 oz Willamette [5.60 %] - Dry Hop 14.0 Days Hop 14 0.0 IBUs
+
+Mash Schedule:
+Electric Brewery Mash - Medium Body
+Total Grain Weight: 13 lbs 14.1 oz
+Name Description Step Temperat Step Time
+Inital Strike Wat Add 4.56 gal of water and heat to 152.0 152.0 F 90 min
+HERMS Water Add 0.69 gal of water and heat to 154.0 154.0 F 0 min
+Mash Out Heat to 168.0 F over 20 min 168.0 F 25 min
+Sparge: Fly sparge with 5.16 gal water at 152.0 F Notes:
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Nugget </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13.3</ALPHA>
+        <AMOUNT>0.04252425</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.03685435</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.01984465</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.01984465</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>1</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Cascade</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.8</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>20160</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>20160</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>5.443104</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 20 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.907184</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 40 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.453592</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>40</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Aromatic Malt - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>20</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs California Ale WLP001</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>70</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

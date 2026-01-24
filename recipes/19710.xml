@@ -1,0 +1,97 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>iPA - 19 - Citra (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>squaremile (https://brewgr.com/!/squaremile)</BREWER>
+    <BATCH_SIZE>12.302588298</BATCH_SIZE>
+    <BOIL_SIZE>15.141647136</BOIL_SIZE>
+    <BOIL_TIME>10</BOIL_TIME>
+    <EFFICIENCY>80</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Single hop series, Citra. Boiling again (10m). First batch in new kettle and new bag, first Sacchra 50, no Whirlfloc. 
+
+Pitch - S 3/17
+Day 3 - End temp T
+Day 6 - Dry Hop F
+Day 7 - Swirl 
+Day 8 - Dry Hop U
+Day 9 - Swirl 
+Day 10 - Cold Crash T
+Day 12 - Keg (30psi, for 12hr) R
+Day 12 - Reduce (6psi) 
+
+OG 8.2
+FG 4.1
+
+158 Strike, 152 Mash in. Cold wind knocked out down to 144 by the end. Spilled some grain, but got most of it recovered. Two drops of defoamer and nice rolling boil. Bitterness could be an issue due to the hopstand at the higher temp (hops went on right at flameout). 3.4 gallons post mash. 3.25ish gallons post boil, maybe a touch less. 0.75 left in the kettle means about 2.5 in the fermenter. Took about 12m to cool to 100 degrees. Sprinkle yeast, first ferm hops went on top of the wort. Cold Crash for two days. Tastes intense, some onion and garlic, very clean, neat malt note toward the finish, nice balance. Kegging went perfectly, used a strainer bag and it picked a little bit up. The siphon was straight on the point on the bottom and worked perfect, not sure why I didn't realize that sooner! Straight up cloudy. 10 days in the keg and this thing is a beast, conditioning well, getting more balanced. Overall this beer was amazing and really settled into itself by the end. Very good citrus nose, smelled amazing until the end, balanced enough, the sacchra was solid. The onion thing was gona after a week. One of the better things I've made. 
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Mash</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.0850485</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Citra </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12</ALPHA>
+        <AMOUNT>0.056699</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Golden Promise - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.587572</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Sacchra 50</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>50</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Fermentis Safale US-05</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Dry</FORM>
+        <ATTENUATION>73</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

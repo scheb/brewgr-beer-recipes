@@ -1,0 +1,122 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Westverleteren 12 3.5 gallon (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Arbe0 (https://brewgr.com/!/Arbe0)</BREWER>
+    <BATCH_SIZE>13.248941244</BATCH_SIZE>
+    <BOIL_SIZE>17.034353027999998</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>72</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Westvleteren Water Profile from https://homebrewanswers.com/westvleteren-12-clone-recipe/
+Calcium (Ca 2): 136
+Bicarbonate (HCO3-): 364
+Magnesium (Mg 2): 5
+Sodium (Na ): 120
+Sulfate (SO4-2): 136
+Chloride (Cl-): 130 
+
+origianal 5-gallon recipe: from Candisyrup.com Category 18 E
+OG = 1.091, FG = 1.012, SRM = 33, IBU = 36 (tinseth), Volume = 5
+10 lb. Belgian pilsner, 
+5.5 lb. Belgian Pale , 
+2.5 lb D-180 Candi Syrup
+1 oz. Brewers Gold Pellet 9% at 60 minutes,,,,
+1 oz. Hallertau mittelfrueh pellet 5% at 30 minutes, 
+1 oz. Styrian Goldings 5% at 15 minutes. 
+Yeast : WY3787/WLP 530 .
+mash in at 148 f for 60 minutes, Mash out at 170 f for 15 minutes.
+
+NARRATIVE:
+90 minute boil with hops, adjuncts and nutrients as timed. Chill to 63F. Oxygenate slowly through 0.05 micron diffusion 
+for 90-120 seconds (were after 9-10 ppm O2). Ramp primary to 77F for 6-7 days. At 1.013 rack off yeast to secondary 
+and crash to 55-60F. Hold for 3-4 days until FG is reached. Dump yeast again and lower to 45F and hold for 8 weeks. 
+Bottle using heavy Belgian bottles or Champagne bottles. 
+Prime with 33g/gal Simplicity Candi Syrup and repitch ½ cup 
+fresh krausen or a 500ml stir-plate WLP 530. Let bottle carb for 14 days at 76F. Cellar for 12 months.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Galena </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>12.6</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Hallertauer Mittelfrüh</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Styrian Goldings</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>3</ALPHA>
+        <AMOUNT>0.0170097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pilsner - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.175144</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Pale Ale - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.041164</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>4</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Belgian Dark Candi Sugar - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.3175144</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>77.898472324403869</YIELD>
+        <COLOR>133</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Abbey Ale WLP530</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>77</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Dark Strong Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>26</CATEGORY_NUMBER>
+      <STYLE_LETTER>D</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.075</OG_MIN>
+      <OG_MAX>1.11</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.024</FG_MAX>
+      <IBU_MIN>20</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>12</COLOR_MIN>
+      <COLOR_MAX>22</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

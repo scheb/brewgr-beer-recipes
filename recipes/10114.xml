@@ -1,0 +1,118 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Boat Bitter Clone (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Terrapinkev (https://brewgr.com/!/Terrapinkev)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>24.605176596</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>68</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Boat Bitter
+5 gallons, All-Grain
+Target OG 1.036
+Target FB 1.008
+ABV: 3.6%
+IBU: 34-35
+
+Optional: Burtonize mash water with CaSO4 and/or MgSO4  get your local water report online, then use brewing software or an online calculator to determine additions &amp; amounts. The salt additions for this batch were definitely calculated. The target profile was Burton-on-Trent water; we used the water tool in Beersmith to calculate the amounts (in grams) needed to get there from St. Paul water, which is quite soft and neutral. How additions affect pH is always a concern for the mash in any batch, but for this particular batch we were specifically after that mineral profile as a flavor component of the finished beer.
+
+Grist
+Mashed at 152F for 60 min. [adjust grist as needed for your efficiency]
+5 lbs 12 oz Warminster floor-malted Maris Otter
+2 oz Simpsons Dark Crystal
+
+Hops
+25 grams First Gold (0.87 oz) [whole leaf, 8.6?] @ 60 minutes
+11 grams First Gold (0.37 oz) @ 15 minutes
+11 grams First Gold (0.37 oz) @ 0 minutes
+
+I used whole hops  if First Gold is unavailable use Northdown, Bodicea, or Challenger. They would all make a nice substitute
+
+Ferment with Wyeast 1026 Cask Ale at 66-68F.
+Add finings when target gravity is reached and no diacetyl.
+Then package  no secondary needed.
+
+** Wyeast 1026 British Cask Ale is a limited edition yeast strain. If it is not available when you brew this beer, considering fermenting with Wyeast 1099 Whitbread Ale.
+
+Extract version:
+Omit dark crystal malt, substitute about 5 lbs Northern Brewer Maris Otter LME)
+You could include the crystal malt if you really want to for color just steep grains in 150F water for about 20 minutes before bringing water to a boil and adding LME.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>First Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.5</ALPHA>
+        <AMOUNT>0.0248058125</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>First Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.5</ALPHA>
+        <AMOUNT>0.007087375</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>First Gold </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>7.5</ALPHA>
+        <AMOUNT>0.01417475</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>3.0844256</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Dark Crystal 80L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.0680388</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>80</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Whitbread Ale 1099</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>79</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Ordinary Bitter</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>11</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.03</OG_MIN>
+      <OG_MAX>1.039</OG_MAX>
+      <FG_MIN>1.007</FG_MIN>
+      <FG_MAX>1.011</FG_MAX>
+      <IBU_MIN>25</IBU_MIN>
+      <IBU_MAX>35</IBU_MAX>
+      <COLOR_MIN>8</COLOR_MIN>
+      <COLOR_MAX>14</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

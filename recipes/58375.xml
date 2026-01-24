@@ -1,0 +1,160 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>reddskinnfans arrogant bastard inspired recipe (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>OkeeDokee (https://brewgr.com/!/OkeeDokee)</BREWER>
+    <BATCH_SIZE>20.819764812</BATCH_SIZE>
+    <BOIL_SIZE>28.39058838</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>70</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Piecing together from this thread
+https://www.homebrewtalk.com/forum/threads/can-you-brew-it-recipe-for-stone-arrogant-bastard.176191/page-26
+
+
+Alcohol by volume (ABV): 7.20% 
+srm about 23
+
+
+Okay, I just looked at my BeerSmith 2 files. It was 13.5% CaraAroma (and 86.5% Rahr 2-row) so the drop to 12% would drop it down from 20.5 SRM to 18.5 SRM (noticeable enough to address the slightly darker color).
+
+As far as hops, here is my exact schedule and AA% (two different AA%):
+
+1.5 Chinook (14.3%) - FWH
+1.5 Chinook (14.3%) - 90
+1.0 Chinook (14.3%) - 20
+
+2 Whirfloc - 15
+
+.50 oz Chinook (9.8%) - 15
+.50 oz Chinook (9.8%) - 10
+.50 oz Chinook (9.8%) - 5
+.50 oz Chinook (9.8%) - 0
+
+WLP007 - 3.5L starter
+
+-Mike 
+
+
+Two weeks in bottle and two days in fridge soakin' up the CO2.
+
+I am absolutely convinced that CaraAroma is the malt in A.B.
+
+I just need to drop it to 12% and remember my gypsum next time!
+
+Other than that, this will be brewed again, the exact same way, in a little less than 2 months. 
+
+I'm assuming 70% efficiency (only had 68% for the stout with no acidulated)
+
+&gt;&gt;Also, I would add about Gypsum to get to 350-400 ppm. 
+
+
+Here is what my second attempt with the CaraAroma is gonna look like:
+
+22 lbs 8.0 oz Pale Malt (2 Row) US (2.0 SRM)
+2 lbs 4.0 oz CaraAroma (Weyermann) (178.0 SRM)
+4.0 oz CaraPils (Briess) (1.5 SRM)
+1.00 oz Chinook [13.00 %] - First Wort 90.0 min
+3.00 oz Chinook [13.00 %] - Boil 15.0 min
+3.00 oz Chinook [13.00 %] - Boil 10.0 min
+3.00 oz Chinook [13.00 %] - Boil 5.0 min
+2.00 oz Chinook [13.00 %] - Steep/Whirlpool for 15 mins
+1.0 pkg Dry English Ale (White Labs #WLP007)
+2 tbsp 5.2 Stabilizer
+2 tablets Whirfloc
+
+Almost forgot my 2 tsp of Gypsum in the updated recipe. 
+
+Projected SRM - 19.5
+Projected Bitterness - 90 IBU
+Projected ABV - 7% 
+
+Color is going to be sensitive to L for caraaroma.  Need the number from the batch.  Color °L  132-169.  150 is about an average.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.01757669</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>90</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.052730070000000004</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.052730070000000004</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.052730070000000004</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>5</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>13</ALPHA>
+        <AMOUNT>0.035436875</AMOUNT>
+        <USE>Flame Out</USE>
+        <TIME>0</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>6.45007824</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraAroma - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.645007824</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>150</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carapils - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.07257472</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>71.406932964036869</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Dry English ale WLP007</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

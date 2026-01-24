@@ -1,0 +1,100 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>2. Dunkel (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 111053 (https://brewgr.com/!/Brewer 111053)</BREWER>
+    <BATCH_SIZE>19.3056000984</BATCH_SIZE>
+    <BOIL_SIZE>30.283294272</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>84</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+- The 1st brew I did it had 5 lb Pale Wheat, but I actually used 4.5 of White Wheat to reduce grain for low Hop IBU.
+- The 1st brew also had Batch Size at 4.4 and Eff at 76 which had a OG of 1.050 and 14.9 IBU.
+- After 3rd brew of Saision I adjusted this to 5/84% (Ending Kettle Eff) to reflect actual 1.048 OG.  I poured the entire kettle thru bag into Ferm.
+
+Jamil is 15 IBU...which is at 1oz at 4.0; however, my Hallertau is only 2.7 so it drops so I bumped up hop boil time to 75 mins and will reduce grain bill.
+
+Pale Wheat (DE) - BH - Wheat.Weyermann Pale Wheat 2L - 2.59
+Munich (DE) - BH - Munich.Great Western Munich Malt 10L - 2.29 or Munich.Briess Bonlander® Munich Malt 10L - 1.99
+CaraMunich (BE) - BH - Carmel.Weyermann CaraMunich Type 2 42-49L- 2.09
+Carafa II (DE) - BH - Dark.Weyermann® Dehusked Carafa® II - 375-450L - 2.59
+
+Comment on Weyer Pale Wheat (since it is primary % of grist):  I too do a protein rest at 133 with this malt. The main reason to do a protein rest at 122 is to produce more amino acid (a yeast nutrient) that undermodified malts lack....it is helps with the production of FAN (free amino nitrogen). Weyermann malts aren't undermodified, so you can do the protein rest at 133. That will make sure excess protien degredation won't occur.
+</NOTES>
+    <IBU_METHOD>Brewgr</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Hallertau </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>2.7</ALPHA>
+        <AMOUNT>0.0283495</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>75</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>White Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.041164</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>86.553858138226516</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Munich - Light 10L - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>1.13398</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.226796</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>60</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Carafa II - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.077110640000000008</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>69.243086510581207</YIELD>
+        <COLOR>430</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast Weihenstephan Weizen 3068</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Dunkles Weissbier</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>10</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Wheat</TYPE>
+      <OG_MIN>1.044</OG_MIN>
+      <OG_MAX>1.056</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.014</FG_MAX>
+      <IBU_MIN>10</IBU_MIN>
+      <IBU_MAX>18</IBU_MAX>
+      <COLOR_MIN>14</COLOR_MIN>
+      <COLOR_MAX>23</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

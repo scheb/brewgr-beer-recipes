@@ -1,0 +1,112 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Red Dwarf (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Brewer 119167 (https://brewgr.com/!/Brewer 119167)</BREWER>
+    <BATCH_SIZE>20.4</BATCH_SIZE>
+    <BOIL_SIZE>26</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>72</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+lang mesk 67c i 90 min med lys malt, så 30 min til med den mørke. 17,4L meskevann. vorlauf etter svart er tilsatt.
+reg på 80c, ble 82c, lot stå til 77c. tilsatt lys malt, da 70c, tilsatt 2dl kaldt vann og rørte og resirk til 67 c midt i mek, 69c i bunn og 65c topp. lar stå. reg da på 65c og 500w. satt reg på 70c med 2kw etter ca 35 min, da temp midt i ble 63-65c. litt vanskelig å kontrollere temp. prøver å la den stå med denne justeringen etter røring og resirk, reg sier 68c. pakket inn i ulltepper etter 45 min. temp 63-65c. reg sier 72. øker reg til 80 etter 75 min. tilsetter brent malt ved 90 min. 67c ved ca 105-110 min, skrur da reg til 75c igjen. er ca 72c ved utmesking. 
+
+skyller med dørslag med 13,4L (25-(17,4-5,8)). er da ett stykke under max-merket, så tar 1 liter til. tar i bitterhumle og koker opp. kok 60 min. begynner kjøling og tar i aromahumle ved ca 75c. kjøler ca 30 min til 18 er ca 18L. topup til 20 (usikker på temp, men satte topup vann i vannbad litt sent), men står kanskje litt skjevt på bordet, så blir 20,4 når ser i kjelleren. tar OG. drysser over gjær og tar på lokk og lås. står på krakk i matkjeller ved 18c. OG ca 63.
+
+sliler raskt ved skylling, så kanskje malt litt grovt? rester fra maltrør etter skylling smaker ikke veldig søtt og klisser lite på fingrene 
+
+ristet bygg er fra castle, caramunchener fra weyermann, og resten fra TF. Gjær er 2pk lalbrew køln.
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Polaris</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>21</ALPHA>
+        <AMOUNT>0.026</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+      <HOP>
+        <NAME>Chinook</NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>11.1</ALPHA>
+        <AMOUNT>0.1</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>2</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Maris Otter Pale - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>4.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>82.226165231315179</YIELD>
+        <COLOR>3</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraMunich I - DE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>34</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Crystal 60L - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>65</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Chocolate - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.4</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>425</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Roasted Barley - UK</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>62.751547150214222</YIELD>
+        <COLOR>550</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Wyeast German Ale 1007</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>75</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>American Stout</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>20</CATEGORY_NUMBER>
+      <STYLE_LETTER>B</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.05</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.01</FG_MIN>
+      <FG_MAX>1.022</FG_MAX>
+      <IBU_MIN>35</IBU_MIN>
+      <IBU_MAX>75</IBU_MAX>
+      <COLOR_MIN>30</COLOR_MIN>
+      <COLOR_MAX>40</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>

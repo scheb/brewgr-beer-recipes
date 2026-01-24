@@ -1,0 +1,56 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>Apple Cider 3 using Cote Des Blancs wine yeast and Motts at 1.050 plus carbonation (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Shawn3997 (https://brewgr.com/!/Shawn3997)</BREWER>
+    <BATCH_SIZE>18.92705892</BATCH_SIZE>
+    <BOIL_SIZE>18.92705892</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>100</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+Used (1) one packet of Red Star's Cote Des Blancs dry wine yeast (5 grams) in 5 gallons Mott's apple juice.  
+
+Cool juice to 64 F or less before pitching yeast!  Cote Des Blansc works best with cider at 64-66F so keep cider in brew bag with (2) 2-liter bottles of frozen water at 60-64F!  Corn sugar in recipe represents Mott's S.G. and carbonation.  
+
+Using Xylitol to back-sweeten before carbonation (5 oz. corn sugar for 5 gallons).
+
+NOTES:  Pitched at 64 F or so.  Subsequently over-cooled carboy to 56-58 and all CDB yeast flocculated to the bottom of the carboy with little bubbling.  There wasn't much yeast either.  Tried to shake it to rouse the yeast but it was too full of carbonation.  Tested S.G. at 1.040.  Brought temperature back up to 64-66 F and it's been bubbling away for a couple of days, but very slowly.  Not sure what's going on -- will test again.
+
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS />
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose) - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.4493968</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Corn Sugar (Dextrose) - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1417475</AMOUNT>
+        <TYPE>Sugar</TYPE>
+        <YIELD>99.536936858960487</YIELD>
+        <COLOR>0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>Cote Des Blancs (5g) dry wine yeast (64-86F)</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>90</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE />
+  </RECIPE>
+</RECIPES>

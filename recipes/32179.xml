@@ -1,0 +1,151 @@
+<RECIPES>
+  <RECIPE>
+    <WATER />
+    <EQUIPMENT />
+    <NAME>SWMBO Slayer (exported from brewgr.com)</NAME>
+    <VERSION>1</VERSION>
+    <TYPE>All Grain</TYPE>
+    <BREWER>Beerserked (https://brewgr.com/!/Beerserked)</BREWER>
+    <BATCH_SIZE>24</BATCH_SIZE>
+    <BOIL_SIZE>28.7318</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>75</EFFICIENCY>
+    <NOTES>This recipe was exported from https://brewgr.com.  
+
+http://www.homebrewtalk.com/showthread.php?t=26599
+Recipe Type: All Grain   
+Yeast: Belgian Wit WP400   
+Yeast Starter: Yeast Cake From Prior Brew   
+Batch Size (Gallons): 5.25   
+Original Gravity: 1.057   
+Final Gravity: 1.008   
+IBU: 18.9   
+Boiling Time (Minutes): 60   
+Color: 4.9 (SRM)   
+Primary Fermentation (# of Days &amp; Temp): 14 Days (65 degrees)   
+Additional Fermentation: One week chilling in keg   
+Secondary Fermentation (# of Days &amp; Temp): 7 Days (65 degrees)   
+
+Style: Belgian Blond Ale
+TYPE: All Grain
+Taste: (45.0) 
+
+Recipe Specifications
+--------------------------
+Batch Size: 5.25 gal 
+Boil Size: 6.50 gal
+Estimated OG: 1.053 SG
+Estimated Color: 4.9 SRM
+Name:  Belgian_Blonde_Color.jpg
+Views: 32895
+Size:  873 Bytes
+Estimated IBU: 18.9 IBU
+Brewhouse Efficiency: 75.0 %
+Boil Time: 60  /- Minutes
+
+Ingredients:
+------------
+Amount Item 
+5.00 lb Pale Malt (2 Row) US (2.0 SRM)
+4.00 lb Wheat Malt, Bel (2.0 SRM)
+0.50 lb Caramel/Crystal Malt - 10L (10.0 SRM)
+0.50 lb Wheat, Flaked (1.6 SRM)
+0.25 lb Caravienne Malt (22.0 SRM)
+1.00 oz Williamette [5.50%] (60 min)
+
+1 Pkgs Belgian Wit Ale (White Labs #WLP400) Yeast-Wheat 
+
+Mash Schedule: Single Infusion, Medium Body (154-156 degrees), Batch Sparge
+Total Grain Weight: 10.25 lb
+
+NOTE:
+This is a basic Belgian Blonde AG recipe kit I got from Midwest. Awesome beer. I ended up pitching this onto a Belgian Wit (WL400) yeast cake from a prior session. This was a long primary. 14 days and very vigorous.
+
+I named it the SWMBO Slayer because it is decievingly potent. A very smooth, mellow tase with a medium body and just a hint of the fruity flavor from the yeast. Very refreshing.
+
+My SWMBO loves this beer, but one glass on an empty stomach and she was out like a light at 7:00PM. I'll definitely do this one again and may back off on the Pale by about a pound to bring the ABV down a bit.
+
+Easy recipe and one of Midwests cheapest recipe kits. ($15)
+How could she resist this:
+</NOTES>
+    <IBU_METHOD>Tinseth</IBU_METHOD>
+    <HOPS>
+      <HOP>
+        <NAME>Willamette </NAME>
+        <VERSION>1</VERSION>
+        <ALPHA>5.5</ALPHA>
+        <AMOUNT>0.0325243</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <NAME>Pale 2-Row - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.7389</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>1</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Wheat - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>2.1911</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>80.062318777859517</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>CaraVienna - BE</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.1369</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>73.570779417492531</YIELD>
+        <COLOR>22</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Caramel/Crystal 10 - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2739</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>10</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <NAME>Flaked Wheat - US</NAME>
+        <VERSION>1</VERSION>
+        <AMOUNT>0.2739</AMOUNT>
+        <TYPE>Grain</TYPE>
+        <YIELD>75.734625870948207</YIELD>
+        <COLOR>2</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <NAME>White Labs Belgian Wit Ale WLP400</NAME>
+        <VERSION>1</VERSION>
+        <TYPE>Ale</TYPE>
+        <FORM>Liquid</FORM>
+        <ATTENUATION>76</ATTENUATION>
+      </YEAST>
+    </YEASTS>
+    <MISCS />
+    <STYLE>
+      <NAME>Belgian Blond Ale</NAME>
+      <VERSION>1</VERSION>
+      <CATEGORY_NUMBER>25</CATEGORY_NUMBER>
+      <STYLE_LETTER>A</STYLE_LETTER>
+      <STYLE_GUIDE>BJCP</STYLE_GUIDE>
+      <TYPE>Ale</TYPE>
+      <OG_MIN>1.062</OG_MIN>
+      <OG_MAX>1.075</OG_MAX>
+      <FG_MIN>1.008</FG_MIN>
+      <FG_MAX>1.018</FG_MAX>
+      <IBU_MIN>15</IBU_MIN>
+      <IBU_MAX>30</IBU_MAX>
+      <COLOR_MIN>4</COLOR_MIN>
+      <COLOR_MAX>7</COLOR_MAX>
+    </STYLE>
+  </RECIPE>
+</RECIPES>
